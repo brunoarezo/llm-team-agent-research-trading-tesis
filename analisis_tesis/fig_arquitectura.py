@@ -145,10 +145,10 @@ L.leyenda("En azul, quién decide dónde buscar: es lo que distingue a los dos e
 L.guardar("fig0_arquitectura.png")
 
 # =============== Figura 2: reemplazo del líder (H3) ===============
-L = Lienzo(40, 58)
+L = Lienzo(40, 53)
 X, CW2 = 20.0, 26.0
-L.titulo(X, "Reemplazo del líder (H3)", "equipos A1 y A2, variantes del pipeline lineal")
-top = L.h - 9.0
+# Sin título dentro de la imagen: el título va en la leyenda APA de la tesis (Figura 3).
+top = L.h - 3.6
 L.caja(X, top, CW2, 5.2, "Pipeline lineal de la Figura 1\ncon memoria v2")
 bw, bdx = 12.2, 6.6
 ya = top - 11.0

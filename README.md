@@ -2,8 +2,8 @@
 
 Código, datos y resultados de la tesis de Maestría en Ciencia de Datos (Universidad de Montevideo, 2026):
 
-> **Evaluación de equipos autónomos de agentes LLM para la generación de estrategias de trading cuantitativo: organización, asignación de la búsqueda y validez estadística.**
-> Bruno Arezo da Rosa e Ivan Gonzalez. Tutor: Cesar Reyes.
+> **Evaluación de equipos autónomos de agentes LLM para la generación de estrategias de trading cuantitativo: organización, asignación de la búsqueda y validez estadística**
+> Bruno Arezo da Rosa e Iván González. Tutor: César Reyes.
 
 La tesis compara dos formas de organizar un equipo de agentes basados en modelos de lenguaje (Claude, de Anthropic) que proponen estrategias de trading, las convierten en código y las envían a un mismo laboratorio de validación:
 
@@ -99,7 +99,7 @@ Correr sesiones nuevas requiere el CLI de Claude Code (el experimento usó la ve
 
   La numeración de tablas y figuras que citan algunos scripts corresponde a versiones anteriores del documento.
 - Los comentarios citan con frecuencia `decisions/NNNN`. Es el registro interno de decisiones del proyecto, que no se publica con este repositorio.
-- Los datos de precios se incluyen solo para reproducir la investigación. Son del bróker (IC Markets, vía MetaTrader 5) y de Dukascopy, y su uso está sujeto a los términos de esos proveedores.
+- Los datos de precios se incluyen solo para reproducir la investigación. Son del bróker (descargados del terminal MetaTrader 5) y de Dukascopy, y su uso está sujeto a los términos de esos proveedores.
 - Nada de este repositorio es una recomendación de inversión: la tesis concluye que no se encontró evidencia de que las estrategias aprobadas tengan una ventaja real.
 
 ## Licencia
