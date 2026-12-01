@@ -1,6 +1,6 @@
 {
  "release": "v1.0",
- "url_base": "https://github.com/brunoarezo/tesis-mesa-autonoma-llm/releases/download/v1.0/",
+ "url_base": "https://github.com/brunoarezo/llm-team-agent-research-trading-tesis/releases/download/v1.0/",
  "archivos": [
   {
    "nombre": "precios.zip",

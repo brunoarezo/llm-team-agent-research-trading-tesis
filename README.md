@@ -35,8 +35,8 @@ Cada directorio de resultados tiene una base SQLite (`experiment.db`) con las se
 Requiere Python 3.12.
 
 ```bash
-git clone https://github.com/brunoarezo/tesis-mesa-autonoma-llm.git
-cd tesis-mesa-autonoma-llm
+git clone https://github.com/brunoarezo/llm-team-agent-research-trading-tesis.git
+cd llm-team-agent-research-trading-tesis
 python -m venv .venv && .venv/Scripts/activate   # en Linux o macOS: source .venv/bin/activate
 pip install -r requirements-dev.txt
 python descargar_datos.py
@@ -44,7 +44,7 @@ python descargar_datos.py
 
 ## Datos y resultados
 
-Los precios, las bases SQLite, las series de los backtests y las transcripciones no están en git: se publican como archivos .zip adjuntos a la [release v1.0](https://github.com/brunoarezo/tesis-mesa-autonoma-llm/releases/tag/v1.0), sin límite de descargas. `descargar_datos.py` los baja, verifica su SHA-256 contra `datos_release.json` y los descomprime en las rutas que esperan los scripts. Se puede bajar solo una parte:
+Los precios, las bases SQLite, las series de los backtests y las transcripciones no están en git: se publican como archivos .zip adjuntos a la [release v1.0](https://github.com/brunoarezo/llm-team-agent-research-trading-tesis/releases/tag/v1.0), sin límite de descargas. `descargar_datos.py` los baja, verifica su SHA-256 contra `datos_release.json` y los descomprime en las rutas que esperan los scripts. Se puede bajar solo una parte:
 
 | Grupo | Contenido | Tamaño |
 |---|---|---|
