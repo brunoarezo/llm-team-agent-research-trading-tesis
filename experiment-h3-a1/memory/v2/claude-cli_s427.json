@@ -1,0 +1,116 @@
+{
+  "team": "claude-cli",
+  "session": 427,
+  "memory_mode": "v2",
+  "terreno": "MAPA DEL TERRENO (recuentos de lo que el equipo ya envió, hasta la sesión 426; no son órdenes)\n  Por familia y timeframe — envíos→aprobadas\n    pares        4h 745→14 · 2h 646→10 · 1h 988→18 · 30min 280→0 · 15min 88→0\n    reversion    4h 272→19 · 2h 228→6 · 1h 567→8 · 30min 144→2 · 15min 55→0\n    primas       4h 314→8 · 2h 181→5 · 1h 601→32 · 30min 13→1 · 15min 4→0\n    volatilidad  4h 287→20 · 2h 284→13 · 1h 238→9 · 30min 48→1 · 15min 20→2\n    tendencia    4h 562→71 · 2h 159→20 · 1h 125→11 · 30min 22→0 · 15min 4→0\n    calendario   4h 332→18 · 2h 122→4 · 1h 373→12 · 30min 20→0 · 15min 14→0\n    intradia     4h 35→1 · 2h 35→1 · 1h 521→13 · 30min 189→1 · 15min 51→0\n    liquidez     4h 22→0 · 2h 43→0 · 1h 439→5 · 30min 95→2 · 15min 127→0\n    ruptura      4h 144→15 · 2h 79→10 · 1h 91→3 · 30min 27→0 · 15min 6→0\n    otros        4h 18→1 · 2h 4→0 · 1h 41→2 · 30min 6→0 · 15min 3→0\n  Celdas más probadas — envíos→aprobadas; dónde mueren (% de los envíos)\n    pares 2h par:fx/fx         521→10         coder 1 · optimizador 29 · evaluación 69\n    pares 4h par:fx/fx         486→12         coder 1 · optimizador 40 · evaluación 56\n    pares 1h par:fx/fx         414→2          coder 2 · optimizador 32 · evaluación 65\n    pares 1h par:acc/acc       243→16         coder 6 · optimizador 21 · evaluación 67\n    tendencia 4h xauusd        154→43         coder 1 · optimizador 25 · evaluación 46\n    pares 4h par:idx/idx       123→0          coder 4 · optimizador 13 · evaluación 83\n    pares 1h par:idx/idx       113→0          coder 5 · optimizador 21 · evaluación 73\n    pares 1h par:cri/cri       95→0           coder 0 · optimizador 64 · evaluación 36\n    pares 30min par:fx/fx      93→0           coder 1 · optimizador 47 · evaluación 52\n    primas 1h sp500            75→4           coder 8 · optimizador 36 · evaluación 51\n    pares 4h par:ene/ene       69→0           coder 3 · optimizador 42 · evaluación 55\n    intradia 1h xauusd         67→1           coder 12 · optimizador 28 · evaluación 58\n    calendario 4h xauusd       66→0           coder 6 · optimizador 36 · evaluación 58\n    pares 2h par:idx/idx       63→0           coder 0 · optimizador 13 · evaluación 87\n    tendencia 4h xtiusd        63→1           coder 0 · optimizador 29 · evaluación 70\n    volatilidad 4h xauusd      61→3           coder 7 · optimizador 30 · evaluación 59\n    calendario 1h sp500        59→2           coder 17 · optimizador 29 · evaluación 51\n    pares 1h par:ene/ene       59→0           coder 14 · optimizador 34 · evaluación 53\n    primas 4h audjpy           59→1           coder 2 · optimizador 20 · evaluación 76\n    primas 1h xauusd           56→12          coder 5 · optimizador 16 · evaluación 57\n  Poco o nada explorado (<= 4 envíos)\n    15min: aapl, jpm, msft, nzdusd, uk100, us30, xbrusd, amzn, ...\n    30min: bnbusd, uk100, ltcusd, eurjpy, aapl, eurgbp, jpm, msft, ...\n    2h: aapl, adausd, bnbusd, jpm, xrpusd, amzn, ltcusd, msft, ...\n    4h: aapl, adausd, bnbusd, jpm, ltcusd, solusd, tsla, msft, ...\nLéelo como un mapa: muchos envíos y ninguna aprobada es terreno estéril salvo razón nueva; sin explorar es una apuesta con información cero.",
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En metales preciosos fuera de 1h (xagusd 4h, xauusd 30min), la provisión de liquidez a la capitulación o al barrido de stops es frágil: solo 2-3 de 7-8 vecinos superan el piso porque el rebote cobrado depende del umbral exacto de caída, no de una prima de inventario.",
+      "scope": {
+        "symbol": "xagusd"
+      },
+      "n_support": 1,
+      "n_contradict": 3,
+      "session_added": 427
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En btcusd (1h-4h), las primas de calendario (fin de semana, franja sin banca, estacionalidad horaria) no sobreviven: el perpetuo cotiza 24/7 y no hay cierre que descontar, así que el barrido busca muestra (hold_bars) y deja DSR 0.54-0.93, meseta 0-24% o 0 de 25 rentables.",
+      "scope": {
+        "symbol": "btcusd"
+      },
+      "n_support": 4,
+      "n_contradict": 25,
+      "session_added": 427
+    },
+    {
+      "kind": "design",
+      "pattern": "En índices y megacaps a 1h-2h (ndx, msft, gdaxi), el retroceso a la media rápida dentro de tendencia no acota ni sobrevive: el óptimo de ema_fast/trend_len escapa del límite declarado y con 136 operaciones el Sharpe 0.60 cae a DSR 0.40 con meseta 20-46%.",
+      "scope": {
+        "symbol": "ndx",
+        "timeframe": "2h"
+      },
+      "n_support": 1,
+      "n_contradict": 21,
+      "session_added": 427
+    }
+  ],
+  "admitidas": [
+    {
+      "kind": "sterile",
+      "pattern": "En metales preciosos fuera de 1h (xagusd 4h, xauusd 30min), la provisión de liquidez a la capitulación o al barrido de stops es frágil: solo 2-3 de 7-8 vecinos superan el piso porque el rebote cobrado depende del umbral exacto de caída, no de una prima de inventario.",
+      "scope": {
+        "symbol": "xagusd"
+      },
+      "n_support": 1,
+      "n_contradict": 3,
+      "session_added": 427
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En btcusd (1h-4h), las primas de calendario (fin de semana, franja sin banca, estacionalidad horaria) no sobreviven: el perpetuo cotiza 24/7 y no hay cierre que descontar, así que el barrido busca muestra (hold_bars) y deja DSR 0.54-0.93, meseta 0-24% o 0 de 25 rentables.",
+      "scope": {
+        "symbol": "btcusd"
+      },
+      "n_support": 4,
+      "n_contradict": 25,
+      "session_added": 427
+    },
+    {
+      "kind": "design",
+      "pattern": "En índices y megacaps a 1h-2h (ndx, msft, gdaxi), el retroceso a la media rápida dentro de tendencia no acota ni sobrevive: el óptimo de ema_fast/trend_len escapa del límite declarado y con 136 operaciones el Sharpe 0.60 cae a DSR 0.40 con meseta 20-46%.",
+      "scope": {
+        "symbol": "ndx",
+        "timeframe": "2h"
+      },
+      "n_support": 1,
+      "n_contradict": 21,
+      "session_added": 427
+    }
+  ],
+  "desalojadas": [
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En gdaxi-sp500 1h, la reversión de spread por z-score anclada al cierre/subasta de Fráncfort no sobrevive: el corte horario deja menos de 50 operaciones en 25 ensayos o, con 99, el residuo tras descontar la beta global no cubre el doble spread de dos índices.",
+        "scope": {
+          "symbol": "gdaxi-sp500",
+          "timeframe": "1h"
+        },
+        "n_support": 3,
+        "n_contradict": 0,
+        "session_added": 16
+      },
+      "motivo": "dormida"
+    },
+    {
+      "regla": {
+        "kind": "design",
+        "pattern": "En megacaps acc (nvda, msft, amzn) 1h-4h, la prima/provisión de liquidez anclada al hueco de apertura o a la barra de ejecución forzada no sobrevive: el libro absorbe el desequilibrio en la propia barra, DSR 0.35-0.86 o ningún ensayo llega a 50 operaciones.",
+        "scope": {
+          "symbol": "nvda"
+        },
+        "n_support": 1,
+        "n_contradict": 5,
+        "session_added": 423
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En eurjpy, xagusd y usdjpy (30min-4h), la prima de volatilidad realizada y la estacionalidad intradía caen por entorno frágil: solo 0-6 de 7-8 vecinos superan el piso porque el umbral de expansión o la hora exacta del corte fija el resultado, no una prima.",
+        "scope": {
+          "symbol": "xagusd"
+        },
+        "n_support": 2,
+        "n_contradict": 3,
+        "session_added": 421
+      },
+      "motivo": "neta"
+    }
+  ],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

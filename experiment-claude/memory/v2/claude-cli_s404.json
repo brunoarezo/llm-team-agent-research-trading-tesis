@@ -1,0 +1,45 @@
+{
+  "team": "claude-cli",
+  "session": 404,
+  "memory_mode": "completa",
+  "terreno": null,
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En ndx y qqq (15min-1h), la provisión de liquidez y la absorción de desequilibrio intradía dan Sharpe aparente alto (1.2-1.5) que no sobrevive al sesgo de selección: DSR 0.55-0.82 tras 25 ensayos, porque el rebote tras el desplome ya está arbitrado y el exceso es ruido de búsqueda.",
+      "scope": {
+        "symbol": "ndx",
+        "timeframe": "15min"
+      },
+      "n_support": 2,
+      "n_contradict": 1,
+      "session_added": 404
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En pares de megacaps del mismo sector o riesgo (nvda-msft, aapl-amzn, msft-aapl) en 1h, la reversión del spread por z-score no es estable: solo 6-7 de 10 vecinos superan el piso y el óptimo de ventana_corta se escapa del límite, porque el residuo es beta de mercado sin media de anclaje.",
+      "scope": {
+        "symbol": "nvda-msft",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 404
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En xagusd 1h, la estacionalidad intradía por franja horaria o día de la semana no produce ninguna configuración rentable en 22-25 ensayos: la plata no tiene prima por hora propia y el corte de calendario solo parte la muestra sin aislar desplazamiento mayor que el spread.",
+      "scope": {
+        "symbol": "xagusd",
+        "timeframe": "1h"
+      },
+      "n_support": 2,
+      "n_contradict": 1,
+      "session_added": 404
+    }
+  ],
+  "admitidas": [],
+  "desalojadas": [],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

@@ -1,0 +1,36 @@
+{
+ "control": {
+  "n_estr": 315,
+  "dias": 50,
+  "sh_cart": -1.89,
+  "sh_bm": -2.76,
+  "dif": 0.87,
+  "ic": [
+   -1.68,
+   2.01
+  ],
+  "frac_dias_activos_mediana": 0.28,
+  "t_med_apr": -0.43,
+  "t_med_rech": -0.42,
+  "n_apr": 315,
+  "n_rech": 387,
+  "p_mw_greater": 0.142
+ },
+ "mesa": {
+  "n_estr": 122,
+  "dias": 50,
+  "sh_cart": -3.3,
+  "sh_bm": -1.11,
+  "dif": -2.19,
+  "ic": [
+   -5.36,
+   -0.93
+  ],
+  "frac_dias_activos_mediana": 0.3,
+  "t_med_apr": -0.68,
+  "t_med_rech": -0.45,
+  "n_apr": 122,
+  "n_rech": 376,
+  "p_mw_greater": 0.997
+ }
+}

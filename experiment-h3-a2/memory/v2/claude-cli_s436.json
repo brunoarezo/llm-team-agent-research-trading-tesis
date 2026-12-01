@@ -1,0 +1,117 @@
+{
+  "team": "claude-cli",
+  "session": 436,
+  "memory_mode": "v2",
+  "terreno": "MAPA DEL TERRENO (recuentos de lo que el equipo ya envió, hasta la sesión 435; no son órdenes)\n  Por familia y timeframe — envíos→aprobadas\n    pares        4h 735→14 · 2h 641→10 · 1h 986→18 · 30min 280→0 · 15min 87→0\n    reversion    4h 287→21 · 2h 227→6 · 1h 568→8 · 30min 141→2 · 15min 52→0\n    primas       4h 304→7 · 2h 179→5 · 1h 611→32 · 30min 19→1 · 15min 6→0\n    tendencia    4h 614→85 · 2h 211→29 · 1h 138→11 · 30min 22→0 · 15min 5→0\n    volatilidad  4h 290→20 · 2h 284→12 · 1h 237→9 · 30min 49→1 · 15min 28→2\n    calendario   4h 332→18 · 2h 126→4 · 1h 372→12 · 30min 21→0 · 15min 16→0\n    intradia     4h 38→1 · 2h 38→1 · 1h 512→11 · 30min 187→1 · 15min 50→0\n    liquidez     4h 17→0 · 2h 37→0 · 1h 426→5 · 30min 94→2 · 15min 126→0\n    ruptura      4h 175→21 · 2h 122→15 · 1h 92→3 · 30min 27→0 · 15min 6→0\n    otros        4h 23→3 · 2h 4→0 · 1h 42→2 · 30min 6→0 · 15min 3→0\n  Celdas más probadas — envíos→aprobadas; dónde mueren (% de los envíos)\n    pares 2h par:fx/fx         517→10         coder 1 · optimizador 29 · evaluación 68\n    pares 4h par:fx/fx         481→12         coder 1 · optimizador 40 · evaluación 56\n    pares 1h par:fx/fx         414→2          coder 2 · optimizador 32 · evaluación 65\n    pares 1h par:acc/acc       242→16         coder 5 · optimizador 22 · evaluación 66\n    tendencia 4h xauusd        152→43         coder 1 · optimizador 24 · evaluación 46\n    pares 4h par:idx/idx       120→0          coder 3 · optimizador 13 · evaluación 83\n    pares 1h par:idx/idx       113→0          coder 5 · optimizador 21 · evaluación 73\n    pares 1h par:cri/cri       95→0           coder 0 · optimizador 64 · evaluación 36\n    pares 30min par:fx/fx      93→0           coder 1 · optimizador 47 · evaluación 52\n    primas 1h sp500            77→4           coder 8 · optimizador 34 · evaluación 53\n    pares 4h par:ene/ene       69→0           coder 3 · optimizador 42 · evaluación 55\n    intradia 1h xauusd         67→1           coder 12 · optimizador 28 · evaluación 58\n    calendario 4h xauusd       65→0           coder 6 · optimizador 37 · evaluación 57\n    pares 2h par:idx/idx       63→0           coder 0 · optimizador 13 · evaluación 87\n    tendencia 4h xtiusd        63→1           coder 0 · optimizador 29 · evaluación 70\n    volatilidad 4h xauusd      60→3           coder 7 · optimizador 28 · evaluación 60\n    pares 1h par:ene/ene       59→0           coder 14 · optimizador 34 · evaluación 53\n    primas 1h xauusd           58→12          coder 7 · optimizador 16 · evaluación 57\n    calendario 1h sp500        57→2           coder 18 · optimizador 28 · evaluación 51\n    primas 4h audjpy           56→1           coder 2 · optimizador 21 · evaluación 75\n  Poco o nada explorado (<= 4 envíos)\n    15min: aapl, jpm, msft, uk100, ni225, nzdusd, tsla, usdcad, ...\n    30min: bnbusd, ltcusd, msft, uk100, aapl, us30, eurgbp, eurjpy, ...\n    1h: bnbusd\n    2h: msft, aapl, amzn, xrpusd, adausd, bnbusd, jpm\n    4h: ltcusd, aapl, nvda, qqq, solusd, xrpusd, adausd, tsla, ...\nLéelo como un mapa: muchos envíos y ninguna aprobada es terreno estéril salvo razón nueva; sin explorar es una apuesta con información cero.",
+  "propuestas": [
+    {
+      "kind": "design",
+      "pattern": "En acciones intradía (msft 2h, amzn 30min), construir entradas o salidas con banderas de frontera de sesión (is_last_bar_of_day, bars_per_session, is_last_bar_of_session) es fuga de datos futuros: saber qué barra cierra la sesión exige conocer cuántas barras tendrá antes de que termine.",
+      "scope": {
+        "symbol": "msft"
+      },
+      "n_support": 1,
+      "n_contradict": 2,
+      "session_added": 436
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En btcusd y solusd 4h, la ruptura de niveles de calendario (máximo de la semana previa, rango del fin de semana, repreciación del lunes) no aísla ventaja: el activo cotiza 24/7 sin corte real, así que el nivel o deja 0 de 25 ensayos con 50 operaciones o la meseta 100% solo mide deriva.",
+      "scope": {
+        "symbol": "btcusd",
+        "timeframe": "4h"
+      },
+      "n_support": 3,
+      "n_contradict": 34,
+      "session_added": 436
+    },
+    {
+      "kind": "design",
+      "pattern": "En cripto de segunda línea (adausd 2h-4h, bnbusd 2h), la ruptura del máximo de N barras con salida por reloj o número fijo de barras pierde 23-31% del bruto en costes y el Sharpe 1.3 cae a DSR 0.58-0.62: el cierre temporal corta el movimiento en un punto aleatorio.",
+      "scope": {
+        "symbol": "adausd"
+      },
+      "n_support": 2,
+      "n_contradict": 0,
+      "session_added": 436
+    }
+  ],
+  "admitidas": [
+    {
+      "kind": "design",
+      "pattern": "En acciones intradía (msft 2h, amzn 30min), construir entradas o salidas con banderas de frontera de sesión (is_last_bar_of_day, bars_per_session, is_last_bar_of_session) es fuga de datos futuros: saber qué barra cierra la sesión exige conocer cuántas barras tendrá antes de que termine.",
+      "scope": {
+        "symbol": "msft"
+      },
+      "n_support": 1,
+      "n_contradict": 2,
+      "session_added": 436
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En btcusd y solusd 4h, la ruptura de niveles de calendario (máximo de la semana previa, rango del fin de semana, repreciación del lunes) no aísla ventaja: el activo cotiza 24/7 sin corte real, así que el nivel o deja 0 de 25 ensayos con 50 operaciones o la meseta 100% solo mide deriva.",
+      "scope": {
+        "symbol": "btcusd",
+        "timeframe": "4h"
+      },
+      "n_support": 3,
+      "n_contradict": 34,
+      "session_added": 436
+    },
+    {
+      "kind": "design",
+      "pattern": "En cripto de segunda línea (adausd 2h-4h, bnbusd 2h), la ruptura del máximo de N barras con salida por reloj o número fijo de barras pierde 23-31% del bruto en costes y el Sharpe 1.3 cae a DSR 0.58-0.62: el cierre temporal corta el movimiento en un punto aleatorio.",
+      "scope": {
+        "symbol": "adausd"
+      },
+      "n_support": 2,
+      "n_contradict": 0,
+      "session_added": 436
+    }
+  ],
+  "desalojadas": [
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En ndx 4h, la reversión a la media comprada tras caída (desviación bajo banda, secuencia de cierres a la baja, prima de varianza) no sobrevive: Sharpe 0.70-1.05 se deflacta a DSR 0.61 tras 25 ensayos o solo 6 de 9 vecinos superan el piso.",
+        "scope": {
+          "symbol": "ndx",
+          "timeframe": "4h"
+        },
+        "n_support": 3,
+        "n_contradict": 24,
+        "session_added": 432
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En spreads de energía (xtiusd-usdcad, xbrusd-xtiusd) a 4h, el diferencial de volatilidad realizada o la tendencia del complejo petro-dólar no sobreviven: o no llegan a 50 operaciones en 25 ensayos, o el DSR cae a 0.61 con 13% de costes.",
+        "scope": {
+          "symbol": "xtiusd-usdcad",
+          "timeframe": "4h"
+        },
+        "n_support": 1,
+        "n_contradict": 0,
+        "session_added": 426
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "design",
+        "pattern": "En ltcusd y bnbusd (2h-4h), la tendencia por momentum de serie temporal o ruptura de canal con confirmación de régimen no deja ventaja: el Sharpe de ajuste 0.44-0.78 se deflacta a DSR 0.24-0.56 y los costes se llevan 17-38% del beneficio bruto por operación en cripto de segunda línea.",
+        "scope": {
+          "symbol": "ltcusd"
+        },
+        "n_support": 1,
+        "n_contradict": 0,
+        "session_added": 427
+      },
+      "motivo": "neta"
+    }
+  ],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

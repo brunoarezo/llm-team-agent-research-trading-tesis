@@ -1,0 +1,45 @@
+{
+  "team": "claude-cli",
+  "session": 398,
+  "memory_mode": "completa",
+  "terreno": null,
+  "propuestas": [
+    {
+      "kind": "design",
+      "pattern": "En qqq 1h, la prima de iliquidez/overnight construida sobre el cierre de contado del ETF usa agregados de la sesión en curso (es_ultima_barra_sesion, retorno de sesión) y resulta en datos futuros: el ETF no publica su cierre hasta que la barra termina.",
+      "scope": {
+        "symbol": "qqq",
+        "timeframe": "1h"
+      },
+      "n_support": 2,
+      "n_contradict": 0,
+      "session_added": 398
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En mean_reversion_intraday sobre megacaps 1h (jpm, msft, qqq, ndx), el Sharpe de ajuste de 2.0-2.4 no sobrevive al sesgo de selección: DSR 0.41-0.77 tras 25 ensayos, porque la banda intradía se ajusta al umbral de z y no a una prima estable.",
+      "scope": {
+        "symbol": "msft",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 2,
+      "session_added": 398
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En intraday_seasonality sobre divisas y metales 1h (eurjpy, nzdusd, xauusd, uk100), el corte por hora o día deja un desplazamiento tan pequeño que los costes se llevan 41-53% del beneficio bruto y el Sharpe con costes x2 cae a 0.24 o negativo.",
+      "scope": {
+        "symbol": "eurjpy",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 1,
+      "session_added": 398
+    }
+  ],
+  "admitidas": [],
+  "desalojadas": [],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

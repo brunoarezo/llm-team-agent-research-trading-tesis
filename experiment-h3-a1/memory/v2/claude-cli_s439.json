@@ -1,0 +1,119 @@
+{
+  "team": "claude-cli",
+  "session": 439,
+  "memory_mode": "v2",
+  "terreno": "MAPA DEL TERRENO (recuentos de lo que el equipo ya envió, hasta la sesión 438; no son órdenes)\n  Por familia y timeframe — envíos→aprobadas\n    pares        4h 758→15 · 2h 654→11 · 1h 999→18 · 30min 280→0 · 15min 88→0\n    reversion    4h 280→20 · 2h 235→7 · 1h 569→8 · 30min 146→2 · 15min 56→0\n    primas       4h 330→11 · 2h 187→5 · 1h 619→33 · 30min 13→1 · 15min 5→0\n    volatilidad  4h 304→24 · 2h 289→13 · 1h 240→9 · 30min 48→1 · 15min 21→2\n    tendencia    4h 569→71 · 2h 163→20 · 1h 127→11 · 30min 22→0 · 15min 4→0\n    calendario   4h 339→20 · 2h 126→4 · 1h 383→12 · 30min 20→0 · 15min 14→0\n    intradia     4h 35→1 · 2h 38→1 · 1h 547→16 · 30min 193→2 · 15min 54→0\n    liquidez     4h 36→1 · 2h 49→0 · 1h 467→8 · 30min 100→2 · 15min 133→0\n    ruptura      4h 150→16 · 2h 85→10 · 1h 96→4 · 30min 29→0 · 15min 6→0\n    otros        4h 28→6 · 2h 4→0 · 1h 41→2 · 30min 6→0 · 15min 3→0\n  Celdas más probadas — envíos→aprobadas; dónde mueren (% de los envíos)\n    pares 2h par:fx/fx         525→11         coder 1 · optimizador 28 · evaluación 69\n    pares 4h par:fx/fx         494→13         coder 1 · optimizador 40 · evaluación 56\n    pares 1h par:fx/fx         414→2          coder 2 · optimizador 32 · evaluación 65\n    pares 1h par:acc/acc       252→16         coder 6 · optimizador 21 · evaluación 67\n    tendencia 4h xauusd        156→43         coder 1 · optimizador 25 · evaluación 46\n    pares 4h par:idx/idx       124→0          coder 4 · optimizador 13 · evaluación 83\n    pares 1h par:idx/idx       113→0          coder 5 · optimizador 21 · evaluación 73\n    pares 1h par:cri/cri       95→0           coder 0 · optimizador 64 · evaluación 36\n    pares 30min par:fx/fx      93→0           coder 1 · optimizador 47 · evaluación 52\n    primas 1h sp500            78→4           coder 8 · optimizador 36 · evaluación 51\n    intradia 1h xauusd         70→1           coder 11 · optimizador 30 · evaluación 57\n    pares 4h par:ene/ene       69→0           coder 3 · optimizador 42 · evaluación 55\n    calendario 4h xauusd       66→0           coder 6 · optimizador 36 · evaluación 58\n    pares 2h par:idx/idx       63→0           coder 0 · optimizador 13 · evaluación 87\n    tendencia 4h xtiusd        63→1           coder 0 · optimizador 29 · evaluación 70\n    primas 4h audjpy           61→1           coder 2 · optimizador 20 · evaluación 77\n    volatilidad 4h xauusd      61→3           coder 7 · optimizador 30 · evaluación 59\n    calendario 1h sp500        59→2           coder 17 · optimizador 29 · evaluación 51\n    pares 1h par:ene/ene       59→0           coder 14 · optimizador 34 · evaluación 53\n    intradia 1h gdaxi          56→1           coder 25 · optimizador 41 · evaluación 32\n  Poco o nada explorado (<= 4 envíos)\n    15min: aapl, jpm, uk100, xbrusd, msft, tsla, us30, usdcad, ...\n    30min: bnbusd, uk100, ltcusd, eurjpy, aapl, jpm, us30, usdcad\n    2h: aapl, bnbusd, xrpusd, adausd, solusd, jpm, qqq, tsla, ...\n    4h: adausd, bnbusd, ltcusd, solusd, aapl, jpm, msft, nvda, ...\nLéelo como un mapa: muchos envíos y ninguna aprobada es terreno estéril salvo razón nueva; sin explorar es una apuesta con información cero.",
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En pares de megacaps de EE.UU. a 1h (aapl-msft, msft-amzn, nvda-tsla), la reversión del ratio con meseta 83-100% y costes de solo 7-12% del bruto no sobrevive: la meseta casi plana delata que se cobra el beta común del cesto tecnológico, no el residuo (Sharpe 2.2-3.4 → DSR 0.55-0.95).",
+      "scope": {
+        "symbol": "aapl-msft",
+        "timeframe": "1h"
+      },
+      "n_support": 2,
+      "n_contradict": 2,
+      "session_added": 439
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En pares de divisas a 4h que comparten pata (audjpy-eurjpy, gbpjpy-audjpy) o bloque macro (eurusd-audusd), la reversión del spread por z-score no sobrevive: el residuo es el cruce cruzado (euraud, gbpaud) de pocos pips, los costes se llevan 16-22% del bruto y el DSR cae a 0.26-0.62.",
+      "scope": {
+        "symbol": "audjpy-eurjpy",
+        "timeframe": "4h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 439
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En cripto (ltcusd 4h, btcusd 1h, ethusd 1h), proveer liquidez a la cascada de liquidaciones no deja prima: exigir caída y volumen simultáneos o nunca dispara, o el óptimo de drop_bars se escapa del rango, y con muestra los costes se llevan 30% del bruto (DSR 0.50).",
+      "scope": {
+        "symbol": "ltcusd"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 439
+    }
+  ],
+  "admitidas": [
+    {
+      "kind": "sterile",
+      "pattern": "En pares de megacaps de EE.UU. a 1h (aapl-msft, msft-amzn, nvda-tsla), la reversión del ratio con meseta 83-100% y costes de solo 7-12% del bruto no sobrevive: la meseta casi plana delata que se cobra el beta común del cesto tecnológico, no el residuo (Sharpe 2.2-3.4 → DSR 0.55-0.95).",
+      "scope": {
+        "symbol": "aapl-msft",
+        "timeframe": "1h"
+      },
+      "n_support": 2,
+      "n_contradict": 2,
+      "session_added": 439
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En pares de divisas a 4h que comparten pata (audjpy-eurjpy, gbpjpy-audjpy) o bloque macro (eurusd-audusd), la reversión del spread por z-score no sobrevive: el residuo es el cruce cruzado (euraud, gbpaud) de pocos pips, los costes se llevan 16-22% del bruto y el DSR cae a 0.26-0.62.",
+      "scope": {
+        "symbol": "audjpy-eurjpy",
+        "timeframe": "4h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 439
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En cripto (ltcusd 4h, btcusd 1h, ethusd 1h), proveer liquidez a la cascada de liquidaciones no deja prima: exigir caída y volumen simultáneos o nunca dispara, o el óptimo de drop_bars se escapa del rango, y con muestra los costes se llevan 30% del bruto (DSR 0.50).",
+      "scope": {
+        "symbol": "ltcusd"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 439
+    }
+  ],
+  "desalojadas": [
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En btcusd-ethusd 1h, la reversión del spread por z-score no sobrevive en ninguna variante (dislocación, bases, capitalización): ambas cripto comparten el mismo beta de mercado y el residuo no cubre el doble spread; 23-25 configuraciones sin rentabilidad o sin 50 operaciones.",
+        "scope": {
+          "symbol": "btcusd-ethusd",
+          "timeframe": "1h"
+        },
+        "n_support": 3,
+        "n_contradict": 0,
+        "session_added": 319
+      },
+      "motivo": "dormida"
+    },
+    {
+      "regla": {
+        "kind": "design",
+        "pattern": "En sp500 4h (y ndx/nvda 2h), el retroceso en tendencia justificado por rebalanceo mecánico o reposición de fondos de volatilidad no aísla nada: meseta 87-100% con costes de 3-5% del bruto delata que lo cobrado es la deriva larga del índice; Sharpe 1.5-2.5 cae a DSR 0.77-0.91.",
+        "scope": {
+          "symbol": "sp500",
+          "timeframe": "4h"
+        },
+        "n_support": 1,
+        "n_contradict": 25,
+        "session_added": 435
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "design",
+        "pattern": "En xagusd (2h-4h), vender prima de volatilidad tras un shock o por normalización del percentil no deja ventaja: sin opciones solo se cobra reversión del rango, el umbral de volatilidad fija el punto de entrada (Sharpe 0.27, DSR 0.36) y los costes se llevan 32% del bruto.",
+        "scope": {
+          "symbol": "xagusd"
+        },
+        "n_support": 1,
+        "n_contradict": 3,
+        "session_added": 435
+      },
+      "motivo": "neta"
+    }
+  ],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

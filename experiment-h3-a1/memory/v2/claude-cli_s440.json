@@ -1,0 +1,122 @@
+{
+  "team": "claude-cli",
+  "session": 440,
+  "memory_mode": "v2",
+  "terreno": "MAPA DEL TERRENO (recuentos de lo que el equipo ya envió, hasta la sesión 439; no son órdenes)\n  Por familia y timeframe — envíos→aprobadas\n    pares        4h 761→15 · 2h 654→11 · 1h 1004→18 · 30min 280→0 · 15min 88→0\n    reversion    4h 282→21 · 2h 235→7 · 1h 569→8 · 30min 147→2 · 15min 56→0\n    primas       4h 331→11 · 2h 187→5 · 1h 621→33 · 30min 13→1 · 15min 5→0\n    volatilidad  4h 304→24 · 2h 289→13 · 1h 240→9 · 30min 48→1 · 15min 21→2\n    tendencia    4h 569→71 · 2h 163→20 · 1h 127→11 · 30min 22→0 · 15min 4→0\n    calendario   4h 339→20 · 2h 126→4 · 1h 383→12 · 30min 20→0 · 15min 14→0\n    intradia     4h 35→1 · 2h 38→1 · 1h 549→16 · 30min 193→2 · 15min 54→0\n    liquidez     4h 37→1 · 2h 49→0 · 1h 469→8 · 30min 101→2 · 15min 133→0\n    ruptura      4h 150→16 · 2h 86→10 · 1h 97→4 · 30min 29→0 · 15min 6→0\n    otros        4h 28→6 · 2h 5→0 · 1h 41→2 · 30min 6→0 · 15min 3→0\n  Celdas más probadas — envíos→aprobadas; dónde mueren (% de los envíos)\n    pares 2h par:fx/fx         525→11         coder 1 · optimizador 28 · evaluación 69\n    pares 4h par:fx/fx         497→13         coder 1 · optimizador 39 · evaluación 57\n    pares 1h par:fx/fx         414→2          coder 2 · optimizador 32 · evaluación 65\n    pares 1h par:acc/acc       257→16         coder 5 · optimizador 21 · evaluación 68\n    tendencia 4h xauusd        156→43         coder 1 · optimizador 25 · evaluación 46\n    pares 4h par:idx/idx       124→0          coder 4 · optimizador 13 · evaluación 83\n    pares 1h par:idx/idx       113→0          coder 5 · optimizador 21 · evaluación 73\n    pares 1h par:cri/cri       95→0           coder 0 · optimizador 64 · evaluación 36\n    pares 30min par:fx/fx      93→0           coder 1 · optimizador 47 · evaluación 52\n    primas 1h sp500            78→4           coder 8 · optimizador 36 · evaluación 51\n    intradia 1h xauusd         70→1           coder 11 · optimizador 30 · evaluación 57\n    pares 4h par:ene/ene       69→0           coder 3 · optimizador 42 · evaluación 55\n    calendario 4h xauusd       66→0           coder 6 · optimizador 36 · evaluación 58\n    pares 2h par:idx/idx       63→0           coder 0 · optimizador 13 · evaluación 87\n    tendencia 4h xtiusd        63→1           coder 0 · optimizador 29 · evaluación 70\n    primas 4h audjpy           61→1           coder 2 · optimizador 20 · evaluación 77\n    volatilidad 4h xauusd      61→3           coder 7 · optimizador 30 · evaluación 59\n    calendario 1h sp500        59→2           coder 17 · optimizador 29 · evaluación 51\n    pares 1h par:ene/ene       59→0           coder 14 · optimizador 34 · evaluación 53\n    intradia 1h gdaxi          56→1           coder 25 · optimizador 41 · evaluación 32\n  Poco o nada explorado (<= 4 envíos)\n    15min: aapl, jpm, uk100, xbrusd, msft, tsla, us30, usdcad, ...\n    30min: bnbusd, uk100, ltcusd, eurjpy, aapl, jpm, us30, usdcad\n    2h: aapl, bnbusd, xrpusd, adausd, solusd, jpm, qqq, tsla, ...\n    4h: adausd, bnbusd, solusd, aapl, jpm, ltcusd, msft, nvda, ...\nLéelo como un mapa: muchos envíos y ninguna aprobada es terreno estéril salvo razón nueva; sin explorar es una apuesta con información cero.",
+  "propuestas": [
+    {
+      "kind": "design",
+      "pattern": "En 4h sobre energía y cripto (xbrusd, btcusd, ethusd), la prima de traspaso de fin de semana (comprar el viernes, reapertura del lunes, cargar riesgo el sábado) no está acotada: el óptimo de hold_bars/prev_bars se escapa del rango y 3 de 10 vecinos caen bajo el piso; se cobra deriva, no prima.",
+      "scope": {
+        "symbol": "ethusd",
+        "timeframe": "4h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 440
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En usdjpy 1h y xauusd 2h, anclar la entrada a un fix horario (Gotobi/fix de Tokio, London PM hacia Asia) no deja ventaja: el flujo es programado y se ejecuta en subasta, así que trocear la hora solo suma ensayos: Sharpe 0.82-1.00 cae a DSR 0.15-0.62 con 17-45% del bruto en costes.",
+      "scope": {
+        "symbol": "usdjpy",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 3,
+      "session_added": 440
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En xtiusd 1h, cobrar prima de liquidez en una ventana de flujo del crudo (informe de inventarios, horas finas antes de Nueva York) es frágil: solo 3 de 7-8 vecinos superan el piso y la meseta baja al 4%; el resultado cuelga de la hora exacta del corte, no de inventario pagado (DSR 0.41).",
+      "scope": {
+        "symbol": "xtiusd",
+        "timeframe": "1h"
+      },
+      "n_support": 2,
+      "n_contradict": 3,
+      "session_added": 440
+    }
+  ],
+  "admitidas": [
+    {
+      "kind": "design",
+      "pattern": "En 4h sobre energía y cripto (xbrusd, btcusd, ethusd), la prima de traspaso de fin de semana (comprar el viernes, reapertura del lunes, cargar riesgo el sábado) no está acotada: el óptimo de hold_bars/prev_bars se escapa del rango y 3 de 10 vecinos caen bajo el piso; se cobra deriva, no prima.",
+      "scope": {
+        "symbol": "ethusd",
+        "timeframe": "4h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 440
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En usdjpy 1h y xauusd 2h, anclar la entrada a un fix horario (Gotobi/fix de Tokio, London PM hacia Asia) no deja ventaja: el flujo es programado y se ejecuta en subasta, así que trocear la hora solo suma ensayos: Sharpe 0.82-1.00 cae a DSR 0.15-0.62 con 17-45% del bruto en costes.",
+      "scope": {
+        "symbol": "usdjpy",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 3,
+      "session_added": 440
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En xtiusd 1h, cobrar prima de liquidez en una ventana de flujo del crudo (informe de inventarios, horas finas antes de Nueva York) es frágil: solo 3 de 7-8 vecinos superan el piso y la meseta baja al 4%; el resultado cuelga de la hora exacta del corte, no de inventario pagado (DSR 0.41).",
+      "scope": {
+        "symbol": "xtiusd",
+        "timeframe": "1h"
+      },
+      "n_support": 2,
+      "n_contradict": 3,
+      "session_added": 440
+    }
+  ],
+  "desalojadas": [
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En gdaxi a 1h-4h, las construcciones de volatilidad (prima por percentil, reposición tras aplastamiento, ruptura de rango comprimido o de canal) no sobreviven al sesgo de selección: DSR 0.34-0.64 con meseta 40-72%, porque el umbral de volatilidad fija el resultado en vez de capturar prima.",
+        "scope": {
+          "symbol": "gdaxi",
+          "timeframe": "4h"
+        },
+        "n_support": 3,
+        "n_contradict": 3,
+        "session_added": 429
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En nvda 1h, los patrones intradía anclados a un tramo horario (continuación de la última hora, hueco de liquidez de mediodía) son estériles: la condición de tramo más el filtro de flujo se contradicen, así que la señal nunca dispara o ningún ensayo de 25 llega a 50 operaciones.",
+        "scope": {
+          "symbol": "nvda",
+          "timeframe": "1h"
+        },
+        "n_support": 2,
+        "n_contradict": 6,
+        "session_added": 436
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En metales preciosos a 4h (xauusd, xagusd), el retroceso dentro de tendencia por banda inferior o mínimo de N barras es frágil o estéril: 5 de 8 vecinos sobre el piso y 0 de 9 configuraciones rentables, porque el retroceso del metal se confunde con el giro de la propia tendencia.",
+        "scope": {
+          "symbol": "xagusd",
+          "timeframe": "4h"
+        },
+        "n_support": 1,
+        "n_contradict": 0,
+        "session_added": 429
+      },
+      "motivo": "neta"
+    }
+  ],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

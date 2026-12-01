@@ -1,0 +1,122 @@
+{
+  "team": "claude-cli",
+  "session": 434,
+  "memory_mode": "v2",
+  "terreno": "MAPA DEL TERRENO (recuentos de lo que el equipo ya envió, hasta la sesión 433; no son órdenes)\n  Por familia y timeframe — envíos→aprobadas\n    pares        4h 735→14 · 2h 641→10 · 1h 985→18 · 30min 280→0 · 15min 87→0\n    reversion    4h 285→21 · 2h 226→6 · 1h 568→8 · 30min 141→2 · 15min 52→0\n    primas       4h 304→7 · 2h 178→5 · 1h 610→32 · 30min 19→1 · 15min 6→0\n    tendencia    4h 603→83 · 2h 205→29 · 1h 134→11 · 30min 22→0 · 15min 5→0\n    volatilidad  4h 287→20 · 2h 284→12 · 1h 237→9 · 30min 48→1 · 15min 26→2\n    calendario   4h 332→18 · 2h 125→4 · 1h 372→12 · 30min 20→0 · 15min 16→0\n    intradia     4h 38→1 · 2h 38→1 · 1h 512→11 · 30min 186→1 · 15min 50→0\n    liquidez     4h 17→0 · 2h 37→0 · 1h 426→5 · 30min 94→2 · 15min 126→0\n    ruptura      4h 169→19 · 2h 120→14 · 1h 91→3 · 30min 27→0 · 15min 6→0\n    otros        4h 22→3 · 2h 4→0 · 1h 42→2 · 30min 6→0 · 15min 3→0\n  Celdas más probadas — envíos→aprobadas; dónde mueren (% de los envíos)\n    pares 2h par:fx/fx         517→10         coder 1 · optimizador 29 · evaluación 68\n    pares 4h par:fx/fx         481→12         coder 1 · optimizador 40 · evaluación 56\n    pares 1h par:fx/fx         414→2          coder 2 · optimizador 32 · evaluación 65\n    pares 1h par:acc/acc       241→16         coder 5 · optimizador 22 · evaluación 66\n    tendencia 4h xauusd        152→43         coder 1 · optimizador 24 · evaluación 46\n    pares 4h par:idx/idx       120→0          coder 3 · optimizador 13 · evaluación 83\n    pares 1h par:idx/idx       113→0          coder 5 · optimizador 21 · evaluación 73\n    pares 1h par:cri/cri       95→0           coder 0 · optimizador 64 · evaluación 36\n    pares 30min par:fx/fx      93→0           coder 1 · optimizador 47 · evaluación 52\n    primas 1h sp500            76→4           coder 8 · optimizador 34 · evaluación 53\n    pares 4h par:ene/ene       69→0           coder 3 · optimizador 42 · evaluación 55\n    intradia 1h xauusd         67→1           coder 12 · optimizador 28 · evaluación 58\n    calendario 4h xauusd       65→0           coder 6 · optimizador 37 · evaluación 57\n    pares 2h par:idx/idx       63→0           coder 0 · optimizador 13 · evaluación 87\n    tendencia 4h xtiusd        63→1           coder 0 · optimizador 29 · evaluación 70\n    volatilidad 4h xauusd      60→3           coder 7 · optimizador 28 · evaluación 60\n    pares 1h par:ene/ene       59→0           coder 14 · optimizador 34 · evaluación 53\n    primas 1h xauusd           58→12          coder 7 · optimizador 16 · evaluación 57\n    calendario 1h sp500        57→2           coder 18 · optimizador 28 · evaluación 51\n    primas 4h audjpy           56→1           coder 2 · optimizador 21 · evaluación 75\n  Poco o nada explorado (<= 4 envíos)\n    15min: aapl, jpm, msft, uk100, ni225, nzdusd, tsla, usdcad, ...\n    30min: bnbusd, ltcusd, msft, uk100, aapl, eurjpy, us30, eurgbp, ...\n    1h: bnbusd\n    2h: msft, xrpusd, aapl, amzn, adausd, bnbusd, jpm, nvda, ...\n    4h: ltcusd, aapl, bnbusd, nvda, qqq, solusd, tsla, xrpusd, ...\nLéelo como un mapa: muchos envíos y ninguna aprobada es terreno estéril salvo razón nueva; sin explorar es una apuesta con información cero.",
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En btcusd 4h, la tendencia definida por una medida continua de pendiente (regresión, VWAP, semivarianza, retroceso superficial) es frágil: solo 4-6 de 7-10 vecinos superan el piso y la meseta 100% delata exposición casi permanente a la deriva, no ventaja propia.",
+      "scope": {
+        "symbol": "btcusd",
+        "timeframe": "4h"
+      },
+      "n_support": 5,
+      "n_contradict": 33,
+      "session_added": 434
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En 1h sobre us30 y msft, la deriva comprada por persistencia del signo de cierres o cruce de medias sin filtros da Sharpe 1.2-1.7 con meseta 81-100% y se deflacta a DSR 0.66-0.79 tras 25 ensayos: la señal replica el índice y el resto es selección.",
+      "scope": {
+        "symbol": "us30",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 434
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En bnbusd 1h y ltcusd 2h, las construcciones con 70-180 operaciones (ruptura de compresión, carry por funding proxy) pierden 13-22% del bruto en costes y el Sharpe 0.67-1.12 cae a DSR 0.59-0.62: la muestra corta no paga el spread de cripto de segunda línea.",
+      "scope": {
+        "symbol": "bnbusd",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 434
+    }
+  ],
+  "admitidas": [
+    {
+      "kind": "sterile",
+      "pattern": "En btcusd 4h, la tendencia definida por una medida continua de pendiente (regresión, VWAP, semivarianza, retroceso superficial) es frágil: solo 4-6 de 7-10 vecinos superan el piso y la meseta 100% delata exposición casi permanente a la deriva, no ventaja propia.",
+      "scope": {
+        "symbol": "btcusd",
+        "timeframe": "4h"
+      },
+      "n_support": 5,
+      "n_contradict": 33,
+      "session_added": 434
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En 1h sobre us30 y msft, la deriva comprada por persistencia del signo de cierres o cruce de medias sin filtros da Sharpe 1.2-1.7 con meseta 81-100% y se deflacta a DSR 0.66-0.79 tras 25 ensayos: la señal replica el índice y el resto es selección.",
+      "scope": {
+        "symbol": "us30",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 434
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En bnbusd 1h y ltcusd 2h, las construcciones con 70-180 operaciones (ruptura de compresión, carry por funding proxy) pierden 13-22% del bruto en costes y el Sharpe 0.67-1.12 cae a DSR 0.59-0.62: la muestra corta no paga el spread de cripto de segunda línea.",
+      "scope": {
+        "symbol": "bnbusd",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 434
+    }
+  ],
+  "desalojadas": [
+    {
+      "regla": {
+        "kind": "design",
+        "pattern": "En qqq 15min, las construcciones de varianza intradía (normalización del choque de volatilidad, exposición gestionada por varianza) no sobreviven: o choque y normalización se contradicen y la señal nunca dispara, o el Sharpe se deflacta a ~0.96 y los costes se llevan 14%.",
+        "scope": {
+          "symbol": "qqq",
+          "timeframe": "15min"
+        },
+        "n_support": 2,
+        "n_contradict": 1,
+        "session_added": 425
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En bnbusd y xrpusd 1h-2h, las rupturas y ventanas horarias con menos de 100 operaciones no sobreviven: el Sharpe 0.45-1.00 se deflacta a DSR 0.34-0.40 tras 25 ensayos y los costes se llevan 16-37% del beneficio bruto por operación.",
+        "scope": {
+          "symbol": "bnbusd",
+          "timeframe": "2h"
+        },
+        "n_support": 1,
+        "n_contradict": 0,
+        "session_added": 426
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "design",
+        "pattern": "En cripto mayor a 2h (btcusd, solusd, ethusd), la tendencia o ruptura con meseta 88-100% y DSR 0.88-0.98 sobre 80-173 operaciones cae igual en evaluación: el ajuste mide la deriva alcista del tramo y la exposición casi permanente, no una señal con ventaja propia.",
+        "scope": {
+          "symbol": "btcusd",
+          "timeframe": "2h"
+        },
+        "n_support": 2,
+        "n_contradict": 11,
+        "session_added": 430
+      },
+      "motivo": "neta"
+    }
+  ],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

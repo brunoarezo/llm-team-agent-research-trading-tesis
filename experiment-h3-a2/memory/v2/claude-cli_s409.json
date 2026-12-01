@@ -1,0 +1,44 @@
+{
+  "team": "claude-cli",
+  "session": 409,
+  "memory_mode": "completa",
+  "terreno": null,
+  "propuestas": [
+    {
+      "kind": "design",
+      "pattern": "En eurjpy y gbpjpy (1h-4h), la prima de carry comprada en el retroceso es inestable o no acota: el retroceso del cruce mezcla arrastre nocturno del yen y riesgo global, así que el óptimo cuelga del atr_len/umbral exacto y solo 6 de 9 vecinos superan el piso.",
+      "scope": {
+        "symbol": "eurjpy"
+      },
+      "n_support": 2,
+      "n_contradict": 4,
+      "session_added": 409
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En solusd, ltcusd y adausd 15min, la prima de iliquidez por dislocación de precio no sobrevive: el spread y las comisiones de la altcoin se llevan 26-86% del beneficio bruto por operación, y con 4 de 9 vecinos sobre el piso el DSR cae a 0.49 tras 25 ensayos.",
+      "scope": {
+        "symbol": "solusd",
+        "timeframe": "15min"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 409
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En nvda, amzn y qqq 1h, la provisión de liquidez al desequilibrio de inventario no sobrevive: el libro de la megacap absorbe el desbalance en minutos, así que ninguno de 25 ensayos llega a 50 operaciones o el DSR se queda en 0.27 con Sharpe bruto 0.91.",
+      "scope": {
+        "symbol": "nvda",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 4,
+      "session_added": 409
+    }
+  ],
+  "admitidas": [],
+  "desalojadas": [],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

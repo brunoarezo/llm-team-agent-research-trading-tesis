@@ -1,0 +1,45 @@
+{
+  "team": "claude-cli",
+  "session": 406,
+  "memory_mode": "completa",
+  "terreno": null,
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En audjpy (1h y 4h), el carry del diferencial de tipos no sobrevive ni acota: el arrastre del yen ya está en el precio spot intradía, así que el Sharpe se desinfla al descontar ensayos o el rango horario declarado no cubre el óptimo y solo parte la muestra.",
+      "scope": {
+        "symbol": "audjpy",
+        "timeframe": "4h"
+      },
+      "n_support": 1,
+      "n_contradict": 2,
+      "session_added": 406
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En las megacaps (msft, nvda, jpm) en 1h, la provisión de liquidez al desequilibrio de apertura o rebalanceo de cierre no sobrevive: el libro absorbe el desequilibrio en la propia subasta, y lo que queda es DSR 0.26 tras 25 ensayos o 2-4 de 6-8 vecinos sobre el piso.",
+      "scope": {
+        "symbol": "msft",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 2,
+      "session_added": 406
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En xauusd 4h, us30 4h y gdaxi 4h, la venta de prima de volatilidad realizada (compra de la reversión tras expansión de rango) no produce configuraciones rentables ni estables: el índice y el oro prolongan la expansión, dejando meseta 0-4% o DSR 0.16-0.70.",
+      "scope": {
+        "symbol": "gdaxi",
+        "timeframe": "4h"
+      },
+      "n_support": 1,
+      "n_contradict": 1,
+      "session_added": 406
+    }
+  ],
+  "admitidas": [],
+  "desalojadas": [],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

@@ -1,0 +1,348 @@
+{
+ "aapl": {
+  "anexado_el": "2026-11-29T23:41:56+00:00",
+  "filas": 175388,
+  "filas_base": 171699,
+  "huella_base": "c611ada8763fc0db087e0aa5793c773843c27eb5c80a4c4f951a363a48473c12",
+  "revisado_y_forzado": false,
+  "ultima_barra": "2026-11-27T19:50:00",
+  "ultima_barra_base": "2026-09-18T22:45:00"
+ },
+ "adausd": {
+  "anexado_el": "2026-11-29T23:41:59+00:00",
+  "filas": 533613,
+  "filas_base": 513498,
+  "huella_base": "6209554102f4fcbfe84b29cfdb523fdecfe2acd0548c4cae2927798f9a2c115e",
+  "revisado_y_forzado": false,
+  "ultima_barra": "2026-11-30T01:35:00",
+  "ultima_barra_base": "2026-09-20T16:45:00"
+ },
+ "amzn": {
+  "anexado_el": "2026-11-29T23:41:29+00:00",
+  "filas": 175383,
+  "filas_base": 171694,
+  "huella_base": "1ec11c0c0d2025a0b72628de380cd711207082268621803586114f36efd95542",
+  "revisado_y_forzado": false,
+  "ultima_barra": "2026-11-27T19:50:00",
+  "ultima_barra_base": "2026-09-18T22:45:00"
+ },
+ "audjpy": {
+  "anexado_el": "2026-11-29T23:41:21+00:00",
+  "filas": 789862,
+  "filas_base": 745480,
+  "huella_base": "611dc7e21de9e8790aa111accffe4d2dc702e81836e6c906efe890a6045b4ee2",
+  "revisado_y_forzado": false,
+  "ultima_barra": "2026-11-30T01:35:00",
+  "ultima_barra_base": "2026-04-27T21:45:00"
+ },
+ "audusd": {
+  "anexado_el": "2026-11-29T23:41:51+00:00",
+  "filas": 789844,
+  "filas_base": 745454,
+  "huella_base": "3dd1cc34f0a3cc661fdbc033450e432f7278d25045d05bbf0731c1dd9e73e485",
+  "revisado_y_forzado": false,
+  "ultima_barra": "2026-11-30T01:35:00",
+  "ultima_barra_base": "2026-04-27T21:35:00"
+ },
+ "bnbusd": {
+  "anexado_el": "2026-11-29T23:41:59+00:00",
+  "filas": 533343,
+  "filas_base": 513242,
+  "huella_base": "1a9d948405f4586f54c1c3c9e538a5237f7f18eda3c44198afe8cd72927dc62a",
+  "revisado_y_forzado": false,
+  "ultima_barra": "2026-11-30T01:35:00",
+  "ultima_barra_base": "2026-09-20T16:45:00"
+ },
+ "btcusd": {
+  "anexado_el": "2026-11-29T23:41:57+00:00",
+  "filas": 890313,
+  "filas_base": 871932,
+  "huella_base": "33486abd6d5ce849e292b8c252a9b0873c1729f37fbc77cb540015023bad21a0",
+  "revisado_y_forzado": false,
+  "revisiones_recientes_aceptadas": [
+   {
+    "barras": 1,
+    "fecha": "2026-11-29T23:41:56+00:00",
+    "primera": "2026-11-28T06:20:00"
+   }
+  ],
+  "ultima_barra": "2026-11-30T01:35:00",
+  "ultima_barra_base": "2026-09-20T16:35:00"
+ },
+ "ethusd": {
+  "anexado_el": "2026-11-29T23:41:57+00:00",
+  "filas": 623348,
+  "filas_base": 603221,
+  "huella_base": "216d9c19b880bd5ffcde9efd595e5e696fce83bdd7221943ebeec33aa2d13d3a",
+  "revisado_y_forzado": false,
+  "revisiones_recientes_aceptadas": [
+   {
+    "barras": 1,
+    "fecha": "2026-10-11T21:44:51+00:00",
+    "primera": "2026-10-11T21:25:00"
+   },
+   {
+    "barras": 1,
+    "fecha": "2026-10-23T03:06:27+00:00",
+    "primera": "2026-10-11T21:25:00"
+   },
+   {
+    "barras": 1,
+    "fecha": "2026-10-23T03:06:54+00:00",
+    "primera": "2026-10-11T21:25:00"
+   }
+  ],
+  "ultima_barra": "2026-11-30T01:35:00",
+  "ultima_barra_base": "2026-09-20T16:45:00"
+ },
+ "eurgbp": {
+  "anexado_el": "2026-11-29T23:41:52+00:00",
+  "filas": 789795,
+  "filas_base": 745402,
+  "huella_base": "89eab2cef32549089fc2cac7ed1c43ca92e8b3f310f86ef6d1e6a47f540ef8f6",
+  "revisado_y_forzado": false,
+  "ultima_barra": "2026-11-30T01:35:00",
+  "ultima_barra_base": "2026-04-27T21:35:00"
+ },
+ "eurjpy": {
+  "anexado_el": "2026-11-29T23:41:20+00:00",
+  "filas": 789877,
+  "filas_base": 745487,
+  "huella_base": "8cf2934eaded30928ffa00a61eb2ceeeb2026b5277263508d948970a70698015",
+  "revisado_y_forzado": false,
+  "ultima_barra": "2026-11-30T01:35:00",
+  "ultima_barra_base": "2026-04-27T21:35:00"
+ },
+ "eurusd": {
+  "anexado_el": "2026-11-29T23:41:48+00:00",
+  "filas": 789892,
+  "filas_base": 745520,
+  "huella_base": "d3177dd40025583386efb0bb9cac8f42b5239d0b75bc6a4f8d67990a8f0490e3",
+  "revisado_y_forzado": false,
+  "ultima_barra": "2026-11-27T23:50:00",
+  "ultima_barra_base": "2026-04-27T21:35:00"
+ },
+ "gbpjpy": {
+  "anexado_el": "2026-11-29T23:41:20+00:00",
+  "filas": 789856,
+  "filas_base": 745469,
+  "huella_base": "90d2c08ee1692d2f3f39baf8cf54f5c3e0d63a2295ad1f27b3deb8a50cb72959",
+  "revisado_y_forzado": false,
+  "ultima_barra": "2026-11-30T01:35:00",
+  "ultima_barra_base": "2026-04-27T21:35:00"
+ },
+ "gbpusd": {
+  "anexado_el": "2026-11-29T23:41:49+00:00",
+  "filas": 789810,
+  "filas_base": 745447,
+  "huella_base": "a3714c57de225ae78d3780f9a0ea79c597678185143344459a24996473809dff",
+  "revisado_y_forzado": false,
+  "ultima_barra": "2026-11-27T23:50:00",
+  "ultima_barra_base": "2026-04-27T21:35:00"
+ },
+ "gdaxi": {
+  "anexado_el": "2026-11-29T23:41:54+00:00",
+  "filas": 665424,
+  "filas_base": 625244,
+  "huella_base": "bf1fea5c081429ac9fae810e5fbed76d35f2cb38937462d5c1e7640b5c5aec2d",
+  "revisado_y_forzado": false,
+  "ultima_barra": "2026-11-30T01:35:00",
+  "ultima_barra_base": "2026-04-27T21:40:00"
+ },
+ "jpm": {
+  "anexado_el": "2026-11-29T23:41:56+00:00",
+  "filas": 175445,
+  "filas_base": 171756,
+  "huella_base": "b25d202df430413fa9b4128badaa241afea8f8c2adda6b15a354df8dd4a4dddb",
+  "revisado_y_forzado": false,
+  "ultima_barra": "2026-11-27T19:50:00",
+  "ultima_barra_base": "2026-09-18T22:45:00"
+ },
+ "ltcusd": {
+  "anexado_el": "2026-11-29T23:41:58+00:00",
+  "filas": 624400,
+  "filas_base": 604279,
+  "huella_base": "5823abb884db10d11c29ca136e990c362752ad04d9d7e7e02d333e1ea2858e24",
+  "revisado_y_forzado": false,
+  "ultima_barra": "2026-11-30T01:35:00",
+  "ultima_barra_base": "2026-09-20T16:40:00"
+ },
+ "msft": {
+  "anexado_el": "2026-11-29T23:41:28+00:00",
+  "filas": 175385,
+  "filas_base": 171695,
+  "huella_base": "0768f0e8cac29d67b941d2cfc41e03899bf12ddd376e084ab564122c8c3379b2",
+  "revisado_y_forzado": false,
+  "ultima_barra": "2026-11-27T19:55:00",
+  "ultima_barra_base": "2026-09-18T22:45:00"
+ },
+ "ndx": {
+  "anexado_el": "2026-11-29T23:41:53+00:00",
+  "filas": 679300,
+  "filas_base": 637045,
+  "huella_base": "9662261c3e29efab4659b54c483f7c4102bb7e1408a3a0a4d1980829b3cdb7b1",
+  "revisado_y_forzado": false,
+  "ultima_barra": "2026-11-30T01:35:00",
+  "ultima_barra_base": "2026-04-27T21:35:00"
+ },
+ "ni225": {
+  "anexado_el": "2026-11-29T23:41:25+00:00",
+  "filas": 679683,
+  "filas_base": 637465,
+  "huella_base": "6c98a32c58818977b7d65321d736701bd003d681c392d66394501a025cb1be11",
+  "revisado_y_forzado": false,
+  "ultima_barra": "2026-11-30T01:35:00",
+  "ultima_barra_base": "2026-04-27T21:35:00"
+ },
+ "nvda": {
+  "anexado_el": "2026-11-29T23:41:28+00:00",
+  "filas": 175392,
+  "filas_base": 171703,
+  "huella_base": "95d57384788a99d9c437764c1edc22d6d986ac3755e08814db1bb45fcd33b303",
+  "revisado_y_forzado": false,
+  "ultima_barra": "2026-11-27T19:50:00",
+  "ultima_barra_base": "2026-09-18T22:45:00"
+ },
+ "nzdusd": {
+  "anexado_el": "2026-11-29T23:41:51+00:00",
+  "filas": 789761,
+  "filas_base": 745369,
+  "huella_base": "e4183dd8b2b920c97534f4d0632cf27ee3faec8ce71cabbf5eb56cec6eec4e0f",
+  "revisado_y_forzado": false,
+  "ultima_barra": "2026-11-30T01:35:00",
+  "ultima_barra_base": "2026-04-27T21:35:00"
+ },
+ "qqq": {
+  "anexado_el": "2026-11-29T23:41:30+00:00",
+  "filas": 163219,
+  "filas_base": 159530,
+  "huella_base": "ebc3364ea1ddb6444e48ececfbcd11adb7c4e23d39cc99edb9e85f4093cf140f",
+  "revisado_y_forzado": false,
+  "ultima_barra": "2026-11-27T19:50:00",
+  "ultima_barra_base": "2026-09-18T22:45:00"
+ },
+ "solusd": {
+  "anexado_el": "2026-11-29T23:42:00+00:00",
+  "filas": 478009,
+  "filas_base": 457889,
+  "huella_base": "928b8aeb370034c30741d632e6c667dc0dc1916a1d3ebcc46d3a552a3d6ed212",
+  "revisado_y_forzado": false,
+  "revisiones_recientes_aceptadas": [
+   {
+    "barras": 1,
+    "fecha": "2026-10-23T03:06:56+00:00",
+    "primera": "2026-10-12T01:10:00"
+   }
+  ],
+  "ultima_barra": "2026-11-30T01:35:00",
+  "ultima_barra_base": "2026-09-20T16:45:00"
+ },
+ "sp500": {
+  "anexado_el": "2026-11-29T23:41:53+00:00",
+  "filas": 679630,
+  "filas_base": 637403,
+  "huella_base": "b53111f007fde2ad3224ddb76c944947ac06e47533948325b29087be3415c51c",
+  "revisado_y_forzado": false,
+  "ultima_barra": "2026-11-30T01:35:00",
+  "ultima_barra_base": "2026-04-27T21:35:00"
+ },
+ "tsla": {
+  "anexado_el": "2026-11-29T23:41:29+00:00",
+  "filas": 175372,
+  "filas_base": 171683,
+  "huella_base": "cf87927bc9d163b25515e43abc52b2aff459503a3f817cc551d5de0f1e1bb4d1",
+  "revisado_y_forzado": false,
+  "ultima_barra": "2026-11-27T19:50:00",
+  "ultima_barra_base": "2026-09-18T22:45:00"
+ },
+ "uk100": {
+  "anexado_el": "2026-11-29T23:42:01+00:00",
+  "filas": 669617,
+  "filas_base": 655938,
+  "huella_base": "d9d808f169d46f92940e782ea8bb2abea79c1cf6a0687f12b7e4a6a94ff9d3c9",
+  "revisado_y_forzado": false,
+  "ultima_barra": "2026-11-30T01:35:00",
+  "ultima_barra_base": "2026-09-18T22:50:00"
+ },
+ "us30": {
+  "anexado_el": "2026-11-29T23:42:00+00:00",
+  "filas": 686942,
+  "filas_base": 673226,
+  "huella_base": "62ad8fe28be00b3564282b28268f9d66f75d6ece66755ea22bdeca0306a4df1d",
+  "revisado_y_forzado": false,
+  "ultima_barra": "2026-11-30T01:35:00",
+  "ultima_barra_base": "2026-09-18T23:50:00"
+ },
+ "usdcad": {
+  "anexado_el": "2026-11-29T23:41:50+00:00",
+  "filas": 789813,
+  "filas_base": 745426,
+  "huella_base": "ee5b9e7605520d1f58f0996da81c8f0d8a5090420877c50a151b45467e40b737",
+  "revisado_y_forzado": false,
+  "ultima_barra": "2026-11-30T01:35:00",
+  "ultima_barra_base": "2026-04-27T21:35:00"
+ },
+ "usdchf": {
+  "anexado_el": "2026-11-29T23:41:50+00:00",
+  "filas": 789640,
+  "filas_base": 745299,
+  "huella_base": "73ad2ec3aca297cd1d17e709ef486bbe947cf100221fcb3e56d91df8fea426d8",
+  "revisado_y_forzado": false,
+  "ultima_barra": "2026-11-27T23:50:00",
+  "ultima_barra_base": "2026-04-27T23:55:00"
+ },
+ "usdjpy": {
+  "anexado_el": "2026-11-29T23:41:49+00:00",
+  "filas": 789801,
+  "filas_base": 745415,
+  "huella_base": "dedefcffc8fa0e7fe52d47588fc0b8bb0f7ba8253e7ddab344eed555fc2e49e3",
+  "revisado_y_forzado": false,
+  "ultima_barra": "2026-11-30T01:35:00",
+  "ultima_barra_base": "2026-04-27T21:35:00"
+ },
+ "xagusd": {
+  "anexado_el": "2026-11-29T23:41:55+00:00",
+  "filas": 653564,
+  "filas_base": 611819,
+  "huella_base": "52153179587e11eed194ad8e1c1f61ae97aca50fceb49c3923c2fa8808c26fda",
+  "revisado_y_forzado": false,
+  "ultima_barra": "2026-11-30T01:35:00",
+  "ultima_barra_base": "2026-04-30T01:00:00"
+ },
+ "xauusd": {
+  "anexado_el": "2026-11-29T23:41:25+00:00",
+  "filas": 606666,
+  "filas_base": 566744,
+  "huella_base": "73b43e595b6c78dabcdf67d350ee697b9c55fb1829719d3bba4bd7d4f28cfcf9",
+  "revisado_y_forzado": false,
+  "ultima_barra": "2026-11-30T01:35:00",
+  "ultima_barra_base": "2026-05-08T15:05:00"
+ },
+ "xbrusd": {
+  "anexado_el": "2026-11-29T23:41:55+00:00",
+  "filas": 671003,
+  "filas_base": 632677,
+  "huella_base": "92c4f299cfe1528e93ee15ae79bffe8fb8bde6f23ca0d092841bce3d35dbc42d",
+  "revisado_y_forzado": false,
+  "ultima_barra": "2026-11-30T01:35:00",
+  "ultima_barra_base": "2026-05-01T23:55:00"
+ },
+ "xrpusd": {
+  "anexado_el": "2026-11-29T23:41:58+00:00",
+  "filas": 622282,
+  "filas_base": 602162,
+  "huella_base": "39f7229c966b61d4706524cca7ca822c03efc75e4989c3d6321ca8adff98d586",
+  "revisado_y_forzado": false,
+  "ultima_barra": "2026-11-30T01:35:00",
+  "ultima_barra_base": "2026-09-20T16:45:00"
+ },
+ "xtiusd": {
+  "anexado_el": "2026-11-29T23:41:56+00:00",
+  "filas": 692335,
+  "filas_base": 650011,
+  "huella_base": "5554615af9c6b73d3b33a37b434e4db9d5b8dab8e1a4b00041b920669799942c",
+  "revisado_y_forzado": false,
+  "ultima_barra": "2026-11-30T01:35:00",
+  "ultima_barra_base": "2026-04-27T21:40:00"
+ }
+}

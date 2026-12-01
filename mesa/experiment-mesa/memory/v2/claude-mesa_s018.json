@@ -1,0 +1,122 @@
+{
+  "team": "claude-mesa",
+  "session": 18,
+  "memory_mode": "v2",
+  "terreno": "MAPA DEL TERRENO (recuentos de lo ya enviado: el equipo de control hasta su sesión 416, más las sesiones propias hasta la 17; no son órdenes)\n  Por familia y timeframe — envíos→aprobadas\n    pares        4h 728→13 · 2h 642→10 · 1h 974→18 · 30min 279→0 · 15min 86→0\n    reversion    4h 349→42 · 2h 237→6 · 1h 567→8 · 30min 140→2 · 15min 52→0\n    primas       4h 301→7 · 2h 177→4 · 1h 599→35 · 30min 13→1 · 15min 11→0\n    tendencia    4h 628→88 · 2h 176→22 · 1h 128→12 · 30min 22→0 · 15min 9→1\n    volatilidad  4h 283→20 · 2h 282→13 · 1h 239→9 · 30min 54→2 · 15min 21→2\n    calendario   4h 327→18 · 2h 121→4 · 1h 371→12 · 30min 20→0 · 15min 14→0\n    intradia     4h 43→3 · 2h 39→1 · 1h 502→10 · 30min 182→1 · 15min 50→0\n    liquidez     4h 14→0 · 2h 35→0 · 1h 406→5 · 30min 89→2 · 15min 120→0\n    ruptura      4h 199→28 · 2h 105→13 · 1h 93→3 · 30min 27→0 · 15min 10→0\n    otros        4h 15→0 · 2h 4→0 · 1h 41→2 · 30min 6→0 · 15min 3→0\n  Celdas más probadas — envíos→aprobadas; dónde mueren (% de los envíos)\n    pares 2h par:fx/fx         519→10         coder 1 · optimizador 29 · evaluación 68\n    pares 4h par:fx/fx         477→11         coder 1 · optimizador 40 · evaluación 56\n    pares 1h par:fx/fx         412→2          coder 2 · optimizador 32 · evaluación 65\n    pares 1h par:acc/acc       234→16         coder 5 · optimizador 22 · evaluación 66\n    tendencia 4h xauusd        187→54         coder 2 · optimizador 23 · evaluación 46\n    pares 4h par:idx/idx       120→0          coder 3 · optimizador 13 · evaluación 83\n    pares 1h par:idx/idx       112→0          coder 5 · optimizador 21 · evaluación 73\n    pares 1h par:cri/cri       94→0           coder 0 · optimizador 65 · evaluación 35\n    pares 30min par:fx/fx      93→0           coder 1 · optimizador 47 · evaluación 52\n    ruptura 4h xauusd          81→22          coder 4 · optimizador 31 · evaluación 38\n    primas 1h sp500            74→4           coder 8 · optimizador 35 · evaluación 51\n    reversion 4h ndx           73→27          coder 1 · optimizador 14 · evaluación 48\n    pares 4h par:ene/ene       68→0           coder 3 · optimizador 43 · evaluación 54\n    intradia 1h xauusd         65→1           coder 12 · optimizador 29 · evaluación 57\n    calendario 4h xauusd       64→0           coder 6 · optimizador 36 · evaluación 58\n    primas 1h xauusd           63→14          coder 5 · optimizador 17 · evaluación 56\n    tendencia 4h xtiusd        63→1           coder 0 · optimizador 29 · evaluación 70\n    pares 2h par:idx/idx       62→0           coder 0 · optimizador 11 · evaluación 89\n    volatilidad 4h xauusd      60→3           coder 7 · optimizador 30 · evaluación 58\n    pares 1h par:ene/ene       59→0           coder 14 · optimizador 34 · evaluación 53\n  Poco o nada explorado (<= 4 envíos)\n    15min: aapl, nzdusd, uk100, us30, xbrusd, audusd, jpm, ni225, ...\n    30min: bnbusd, msft, uk100, eurjpy, ltcusd, aapl, us30, usdcad, ...\n    1h: bnbusd\n    2h: adausd, bnbusd, aapl, ltcusd, jpm, msft, solusd, xrpusd, ...\n    4h: adausd, bnbusd, solusd, jpm, ltcusd, xrpusd, aapl, msft, ...\nLéelo como un mapa: muchos envíos y ninguna aprobada es terreno estéril salvo razón nueva; sin explorar es una apuesta con información cero.",
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En us30 30min, la prima del fin de semana sin cotización (viernes→lunes) no es medible: un evento por semana da 79-93 operaciones con meseta 90-100%, y los ejes de varianza u hora de entrada solo recortan aforo sin condicionar el signo (Sharpe 1.70-1.85 → DSR 0.82-0.90).",
+      "scope": {
+        "symbol": "us30",
+        "timeframe": "30min"
+      },
+      "n_support": 4,
+      "n_contradict": 0,
+      "session_added": 18
+    },
+    {
+      "kind": "design",
+      "pattern": "En us30 30min, el fin de la tormenta de varianza como cruce a la baja de un cociente varianza corta/larga no dispara o deja meseta 4%: el umbral reasigna qué episodios entran en la muestra en vez de modular un edge, y recalibrarlo no ensancha la región.",
+      "scope": {
+        "symbol": "us30",
+        "timeframe": "30min"
+      },
+      "n_support": 4,
+      "n_contradict": 0,
+      "session_added": 18
+    },
+    {
+      "kind": "design",
+      "pattern": "En xauusd 4h tendencia, añadir un filtro escalar de calidad de ruta (eficiencia, escalera de mínimos, deriva por mínimos cuadrados) no selecciona: el óptimo huye al nivel de paseo aleatorio y queda el cruce desnudo, con DSR 0.61-0.67 tras 25 ensayos pese a Sharpe 0.88-1.15.",
+      "scope": {
+        "symbol": "xauusd",
+        "timeframe": "4h"
+      },
+      "n_support": 5,
+      "n_contradict": 81,
+      "session_added": 18
+    }
+  ],
+  "admitidas": [
+    {
+      "kind": "sterile",
+      "pattern": "En us30 30min, la prima del fin de semana sin cotización (viernes→lunes) no es medible: un evento por semana da 79-93 operaciones con meseta 90-100%, y los ejes de varianza u hora de entrada solo recortan aforo sin condicionar el signo (Sharpe 1.70-1.85 → DSR 0.82-0.90).",
+      "scope": {
+        "symbol": "us30",
+        "timeframe": "30min"
+      },
+      "n_support": 4,
+      "n_contradict": 0,
+      "session_added": 18
+    },
+    {
+      "kind": "design",
+      "pattern": "En us30 30min, el fin de la tormenta de varianza como cruce a la baja de un cociente varianza corta/larga no dispara o deja meseta 4%: el umbral reasigna qué episodios entran en la muestra en vez de modular un edge, y recalibrarlo no ensancha la región.",
+      "scope": {
+        "symbol": "us30",
+        "timeframe": "30min"
+      },
+      "n_support": 4,
+      "n_contradict": 0,
+      "session_added": 18
+    },
+    {
+      "kind": "design",
+      "pattern": "En xauusd 4h tendencia, añadir un filtro escalar de calidad de ruta (eficiencia, escalera de mínimos, deriva por mínimos cuadrados) no selecciona: el óptimo huye al nivel de paseo aleatorio y queda el cruce desnudo, con DSR 0.61-0.67 tras 25 ensayos pese a Sharpe 0.88-1.15.",
+      "scope": {
+        "symbol": "xauusd",
+        "timeframe": "4h"
+      },
+      "n_support": 5,
+      "n_contradict": 81,
+      "session_added": 18
+    }
+  ],
+  "desalojadas": [
+    {
+      "regla": {
+        "kind": "design",
+        "pattern": "En 4h, declarar grillas de salida (hold_max, w_exit) sin presupuesto de ciclo empuja el óptimo fuera del tope en sp500, aapl y xauusd: el optimizador maximiza Sharpe alargando la tenencia sin término de muestra, y el tope del grid acaba siendo la variable medida.",
+        "scope": {
+          "symbol": "sp500",
+          "timeframe": "4h"
+        },
+        "n_support": 2,
+        "n_contradict": 30,
+        "session_added": 6
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En sp500 4h, declarar el disparador como estadístico de orden (máximo ordinal de mechas o cierres) con la posición expresada en conteo absoluto sobre una ventana cuya longitud también se optimiza acopla laxitud y tamaño: el óptimo huye fuera del tope del grid y el rango queda mal especificado.",
+        "scope": {
+          "symbol": "sp500",
+          "timeframe": "4h"
+        },
+        "n_support": 3,
+        "n_contradict": 30,
+        "session_added": 14
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En sp500 4h, rankear la deriva del tramo nocturno por percentil para comprarla o venderla en la sesión siguiente no deja Sharpe separable: el hueco llega ya en precio, con 101-107 operaciones el Sharpe ajustado es 0.35, meseta 26-68% y los costes se llevan 13-15% del bruto.",
+        "scope": {
+          "symbol": "sp500",
+          "timeframe": "4h"
+        },
+        "n_support": 4,
+        "n_contradict": 30,
+        "session_added": 7
+      },
+      "motivo": "neta"
+    }
+  ],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

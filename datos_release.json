@@ -1,0 +1,38 @@
+{
+ "release": "v1.0",
+ "url_base": "https://github.com/brunoarezo/tesis-mesa-autonoma-llm/releases/download/v1.0/",
+ "archivos": [
+  {
+   "nombre": "precios.zip",
+   "grupo": "precios",
+   "descripcion": "Barras de 5 minutos de los 35 instrumentos (bróker y Dukascopy)",
+   "n_archivos": 64,
+   "bytes": 858286767,
+   "sha256": "88d9575efd1360746a970c51a00b6c2d5c98a9c4d60e7a1f41bd1f283984488d"
+  },
+  {
+   "nombre": "pipeline-lineal-parte1.zip",
+   "grupo": "pipeline-lineal",
+   "descripcion": "Resultados del pipeline lineal: base de datos y series de los backtests (parte 1 de 2)",
+   "n_archivos": 11095,
+   "bytes": 1226808038,
+   "sha256": "8af8583e6e57980f23b3076fcad2d70bb3ce2625b6c54b32fcc6d91ab6fa736b"
+  },
+  {
+   "nombre": "pipeline-lineal-parte2.zip",
+   "grupo": "pipeline-lineal",
+   "descripcion": "Resultados del pipeline lineal: base de datos y series de los backtests (parte 2 de 2)",
+   "n_archivos": 10918,
+   "bytes": 1055135492,
+   "sha256": "9dd246f360d8b308a870dcbcac4ed62ded1d2cfb2c424c92314cc325f9c1177e"
+  },
+  {
+   "nombre": "mesa-h2-h3.zip",
+   "grupo": "mesa-h2-h3",
+   "descripcion": "Resultados de la mesa autónoma (con transcripciones), H2 sin memoria, H3 (A1 y A2) y la re-ejecución hacia adelante de H4",
+   "n_archivos": 5321,
+   "bytes": 500770683,
+   "sha256": "5421cac6df27c7aa70a1ceef5a2d1e425e68198fcfe94c4c1f80de2378c73738"
+  }
+ ]
+}

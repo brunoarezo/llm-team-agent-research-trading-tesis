@@ -1,0 +1,78 @@
+{
+  "team": "claude-cli",
+  "session": 418,
+  "memory_mode": "completa",
+  "terreno": null,
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En xtiusd y usdchf 1h, la provisión de liquidez al desequilibrio de inventario no sobrevive: los costes se llevan 29-80% del beneficio bruto por operación y con 576-624 operaciones el Sharpe cae a 0.28/-0.61 al doble de costes.",
+      "scope": {
+        "symbol": "xtiusd",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 3,
+      "session_added": 418
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En pairs_mean_reversion 1h entre megacaps correlacionadas (msft-qqq, nvda-tsla, amzn-aapl), el z-score del spread no sobrevive al sesgo de selección: DSR 0.33-0.61 tras 25 ensayos porque el componente comparte beta con su cesta y el residuo es ruido.",
+      "scope": {
+        "symbol": "msft-qqq",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 418
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En intraday_pattern sobre índices (gdaxi 30min, sp500 30min, ni225 1h), la absorción del barrido del mínimo de la primera hora no sobrevive al sesgo de selección: DSR 0.46-0.69 tras 25 ensayos pese a 138-657 operaciones y meseta 64-88%.",
+      "scope": {
+        "symbol": "gdaxi",
+        "timeframe": "30min"
+      },
+      "n_support": 2,
+      "n_contradict": 0,
+      "session_added": 418
+    },
+    {
+      "kind": "design",
+      "pattern": "En liquidity_premium sobre xagusd y uk100 1h, declarar hora_ini en rangos estrechos (18,25) rompe la cobertura de la idea o deja 8 configuraciones sin rentabilidad: materializar la hora como constante en lugar de parámetro a optimizar.",
+      "scope": {
+        "symbol": "uk100",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 418
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En cripto de 15-30min (ethusd, xrpusd), la provisión de liquidez a la liquidación o la prima de inmediatez por tramo horario es frágil: solo 6-7 de 8-10 vecinos superan el piso porque el corte horario no aísla prima en un mercado 24/7.",
+      "scope": {
+        "symbol": "ethusd",
+        "timeframe": "30min"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 418
+    },
+    {
+      "kind": "design",
+      "pattern": "En amzn y gdaxi (1h y 30min), condicionar a bar_position_in_range, bars_remaining, min_rango o agregados diarios introduce datos futuros: esos campos miran la barra o el día en curso ya cerrado y no están disponibles en la entrada.",
+      "scope": {
+        "symbol": "amzn",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 2,
+      "session_added": 418
+    }
+  ],
+  "admitidas": [],
+  "desalojadas": [],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

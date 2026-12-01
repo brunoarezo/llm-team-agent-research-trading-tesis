@@ -1,0 +1,120 @@
+{
+  "team": "claude-cli",
+  "session": 432,
+  "memory_mode": "v2",
+  "terreno": "MAPA DEL TERRENO (recuentos de lo que el equipo ya envió, hasta la sesión 431; no son órdenes)\n  Por familia y timeframe — envíos→aprobadas\n    pares        4h 735→14 · 2h 641→10 · 1h 984→18 · 30min 280→0 · 15min 87→0\n    reversion    4h 280→21 · 2h 226→6 · 1h 568→8 · 30min 141→2 · 15min 52→0\n    primas       4h 304→7 · 2h 178→5 · 1h 606→32 · 30min 19→1 · 15min 5→0\n    tendencia    4h 593→80 · 2h 198→27 · 1h 134→11 · 30min 22→0 · 15min 5→0\n    volatilidad  4h 286→20 · 2h 284→12 · 1h 237→9 · 30min 48→1 · 15min 24→2\n    calendario   4h 330→18 · 2h 123→4 · 1h 372→12 · 30min 20→0 · 15min 15→0\n    intradia     4h 36→1 · 2h 38→1 · 1h 512→11 · 30min 186→1 · 15min 50→0\n    liquidez     4h 17→0 · 2h 37→0 · 1h 426→5 · 30min 93→2 · 15min 126→0\n    ruptura      4h 169→19 · 2h 114→13 · 1h 91→3 · 30min 27→0 · 15min 6→0\n    otros        4h 21→3 · 2h 4→0 · 1h 42→2 · 30min 6→0 · 15min 3→0\n  Celdas más probadas — envíos→aprobadas; dónde mueren (% de los envíos)\n    pares 2h par:fx/fx         517→10         coder 1 · optimizador 29 · evaluación 68\n    pares 4h par:fx/fx         481→12         coder 1 · optimizador 40 · evaluación 56\n    pares 1h par:fx/fx         414→2          coder 2 · optimizador 32 · evaluación 65\n    pares 1h par:acc/acc       240→16         coder 5 · optimizador 22 · evaluación 66\n    tendencia 4h xauusd        152→43         coder 1 · optimizador 24 · evaluación 46\n    pares 4h par:idx/idx       120→0          coder 3 · optimizador 13 · evaluación 83\n    pares 1h par:idx/idx       113→0          coder 5 · optimizador 21 · evaluación 73\n    pares 1h par:cri/cri       95→0           coder 0 · optimizador 64 · evaluación 36\n    pares 30min par:fx/fx      93→0           coder 1 · optimizador 47 · evaluación 52\n    primas 1h sp500            75→4           coder 8 · optimizador 35 · evaluación 52\n    pares 4h par:ene/ene       69→0           coder 3 · optimizador 42 · evaluación 55\n    intradia 1h xauusd         67→1           coder 12 · optimizador 28 · evaluación 58\n    calendario 4h xauusd       65→0           coder 6 · optimizador 37 · evaluación 57\n    pares 2h par:idx/idx       63→0           coder 0 · optimizador 13 · evaluación 87\n    tendencia 4h xtiusd        63→1           coder 0 · optimizador 29 · evaluación 70\n    volatilidad 4h xauusd      60→3           coder 7 · optimizador 28 · evaluación 60\n    pares 1h par:ene/ene       59→0           coder 14 · optimizador 34 · evaluación 53\n    calendario 1h sp500        57→2           coder 18 · optimizador 28 · evaluación 51\n    primas 1h xauusd           57→12          coder 7 · optimizador 16 · evaluación 56\n    primas 4h audjpy           56→1           coder 2 · optimizador 21 · evaluación 75\n  Poco o nada explorado (<= 4 envíos)\n    15min: aapl, jpm, msft, uk100, ni225, nzdusd, tsla, us30, ...\n    30min: bnbusd, ltcusd, msft, uk100, aapl, eurjpy, us30, usdcad, ...\n    1h: bnbusd\n    2h: adausd, msft, solusd, xrpusd, aapl, amzn, bnbusd, jpm, ...\n    4h: amzn, ltcusd, nvda, tsla, aapl, bnbusd, qqq, solusd, ...\nLéelo como un mapa: muchos envíos y ninguna aprobada es terreno estéril salvo razón nueva; sin explorar es una apuesta con información cero.",
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En ndx 4h, la reversión a la media comprada tras caída (desviación bajo banda, secuencia de cierres a la baja, prima de varianza) no sobrevive: Sharpe 0.70-1.05 se deflacta a DSR 0.61 tras 25 ensayos o solo 6 de 9 vecinos superan el piso.",
+      "scope": {
+        "symbol": "ndx",
+        "timeframe": "4h"
+      },
+      "n_support": 3,
+      "n_contradict": 24,
+      "session_added": 432
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En us30 (15min y 4h), la prima por ventana de calendario o exposición gestionada por varianza no aísla ventaja: Sharpe 0.58-1.66 cae a DSR 0.57-0.61 tras 25 ensayos; el corte horario solo parte la muestra de un índice que cotiza en continuo.",
+      "scope": {
+        "symbol": "us30"
+      },
+      "n_support": 2,
+      "n_contradict": 0,
+      "session_added": 432
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En nvda 4h, la tendencia por cercanía al máximo de 52 semanas deja la muestra seca: 0 de 25 ensayos alcanzan 50 operaciones porque la ventana anual sobre pocas barras diarias reduce las entradas a un puñado de episodios.",
+      "scope": {
+        "symbol": "nvda",
+        "timeframe": "4h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 432
+    }
+  ],
+  "admitidas": [
+    {
+      "kind": "sterile",
+      "pattern": "En ndx 4h, la reversión a la media comprada tras caída (desviación bajo banda, secuencia de cierres a la baja, prima de varianza) no sobrevive: Sharpe 0.70-1.05 se deflacta a DSR 0.61 tras 25 ensayos o solo 6 de 9 vecinos superan el piso.",
+      "scope": {
+        "symbol": "ndx",
+        "timeframe": "4h"
+      },
+      "n_support": 3,
+      "n_contradict": 24,
+      "session_added": 432
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En us30 (15min y 4h), la prima por ventana de calendario o exposición gestionada por varianza no aísla ventaja: Sharpe 0.58-1.66 cae a DSR 0.57-0.61 tras 25 ensayos; el corte horario solo parte la muestra de un índice que cotiza en continuo.",
+      "scope": {
+        "symbol": "us30"
+      },
+      "n_support": 2,
+      "n_contradict": 0,
+      "session_added": 432
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En nvda 4h, la tendencia por cercanía al máximo de 52 semanas deja la muestra seca: 0 de 25 ensayos alcanzan 50 operaciones porque la ventana anual sobre pocas barras diarias reduce las entradas a un puñado de episodios.",
+      "scope": {
+        "symbol": "nvda",
+        "timeframe": "4h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 432
+    }
+  ],
+  "desalojadas": [
+    {
+      "regla": {
+        "kind": "design",
+        "pattern": "En btcusd 4h (y repetido en ndx, audjpy, gbpusd 4h), declarar la ventana de medición de régimen (vol_window, vol_corta, mean_len, hold_bars) con techo corto hace que el óptimo escape del límite: la ventana no aísla prima, solo alarga la muestra hasta suavizar el ruido.",
+        "scope": {
+          "symbol": "btcusd",
+          "timeframe": "4h"
+        },
+        "n_support": 6,
+        "n_contradict": 28,
+        "session_added": 428
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "design",
+        "pattern": "En ndx 4h, exigir en la misma barra caída con choque de volatilidad y cinta delgada (volumen o actividad por debajo de lo normal) deja la señal sin disparar: la dislocación del índice llega con expansión de volumen, así que ambas condiciones se excluyen por construcción.",
+        "scope": {
+          "symbol": "ndx",
+          "timeframe": "4h"
+        },
+        "n_support": 2,
+        "n_contradict": 24,
+        "session_added": 428
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En xauusd y audjpy 2h, la ruptura de canal o de expansión de rango con confirmación de volumen/participación de cinta no sobrevive al sesgo de selección: 105-172 operaciones dan DSR 0.59-0.67 tras 25 ensayos y los costes se llevan 8-13% del bruto por operación.",
+        "scope": {
+          "symbol": "xauusd",
+          "timeframe": "2h"
+        },
+        "n_support": 1,
+        "n_contradict": 12,
+        "session_added": 428
+      },
+      "motivo": "neta"
+    }
+  ],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

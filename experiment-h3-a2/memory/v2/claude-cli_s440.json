@@ -1,0 +1,121 @@
+{
+  "team": "claude-cli",
+  "session": 440,
+  "memory_mode": "v2",
+  "terreno": "MAPA DEL TERRENO (recuentos de lo que el equipo ya envió, hasta la sesión 439; no son órdenes)\n  Por familia y timeframe — envíos→aprobadas\n    pares        4h 736→14 · 2h 641→10 · 1h 988→18 · 30min 280→0 · 15min 87→0\n    reversion    4h 288→21 · 2h 227→6 · 1h 568→8 · 30min 141→2 · 15min 52→0\n    primas       4h 304→7 · 2h 180→5 · 1h 614→32 · 30min 20→1 · 15min 7→0\n    tendencia    4h 629→86 · 2h 221→32 · 1h 141→11 · 30min 22→0 · 15min 6→0\n    volatilidad  4h 290→20 · 2h 285→12 · 1h 237→9 · 30min 50→1 · 15min 32→2\n    calendario   4h 332→18 · 2h 126→4 · 1h 373→12 · 30min 21→0 · 15min 17→0\n    intradia     4h 38→1 · 2h 39→1 · 1h 512→11 · 30min 187→1 · 15min 50→0\n    liquidez     4h 17→0 · 2h 38→0 · 1h 427→5 · 30min 94→2 · 15min 126→0\n    ruptura      4h 185→21 · 2h 137→17 · 1h 93→3 · 30min 28→0 · 15min 6→0\n    otros        4h 24→4 · 2h 4→0 · 1h 42→2 · 30min 6→0 · 15min 3→0\n  Celdas más probadas — envíos→aprobadas; dónde mueren (% de los envíos)\n    pares 2h par:fx/fx         517→10         coder 1 · optimizador 29 · evaluación 68\n    pares 4h par:fx/fx         481→12         coder 1 · optimizador 40 · evaluación 56\n    pares 1h par:fx/fx         414→2          coder 2 · optimizador 32 · evaluación 65\n    pares 1h par:acc/acc       243→16         coder 6 · optimizador 22 · evaluación 66\n    tendencia 4h xauusd        152→43         coder 1 · optimizador 24 · evaluación 46\n    pares 4h par:idx/idx       120→0          coder 3 · optimizador 13 · evaluación 83\n    pares 1h par:idx/idx       113→0          coder 5 · optimizador 21 · evaluación 73\n    pares 1h par:cri/cri       95→0           coder 0 · optimizador 64 · evaluación 36\n    pares 30min par:fx/fx      93→0           coder 1 · optimizador 47 · evaluación 52\n    primas 1h sp500            78→4           coder 8 · optimizador 35 · evaluación 53\n    pares 4h par:ene/ene       69→0           coder 3 · optimizador 42 · evaluación 55\n    intradia 1h xauusd         67→1           coder 12 · optimizador 28 · evaluación 58\n    calendario 4h xauusd       65→0           coder 6 · optimizador 37 · evaluación 57\n    tendencia 4h btcusd        65→25          coder 5 · optimizador 26 · evaluación 31\n    pares 2h par:idx/idx       63→0           coder 0 · optimizador 13 · evaluación 87\n    tendencia 4h xtiusd        63→1           coder 0 · optimizador 29 · evaluación 70\n    volatilidad 4h xauusd      60→3           coder 7 · optimizador 28 · evaluación 60\n    pares 1h par:ene/ene       59→0           coder 14 · optimizador 34 · evaluación 53\n    primas 1h xauusd           58→12          coder 7 · optimizador 16 · evaluación 57\n    calendario 1h sp500        57→2           coder 18 · optimizador 28 · evaluación 51\n  Poco o nada explorado (<= 4 envíos)\n    15min: aapl, jpm, msft, uk100, ni225, tsla, usdcad, amzn, ...\n    30min: bnbusd, msft, uk100, aapl, ltcusd, us30, eurgbp, eurjpy, ...\n    1h: bnbusd\n    2h: aapl, xrpusd, amzn, jpm, msft, adausd, bnbusd\n    4h: ltcusd, nvda, xrpusd, aapl, qqq, tsla, adausd, bnbusd, ...\nLéelo como un mapa: muchos envíos y ninguna aprobada es terreno estéril salvo razón nueva; sin explorar es una apuesta con información cero.",
+  "propuestas": [
+    {
+      "kind": "design",
+      "pattern": "En audjpy 15min (y lo mismo en jpm 15min y uk100 30min), narrar el reapalancamiento mecánico de gestores con objetivo de volatilidad usando varianza realizada o histéresis no aísla prima: el rebalanceo no es observable en OHLC y el óptimo cuelga del umbral (4-5 de 8 vecinos, DSR 0.43).",
+      "scope": {
+        "symbol": "audjpy",
+        "timeframe": "15min"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 440
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En solusd 4h y adausd 30min, el carry por proxy de funding (ventana de liquidación, funding negativo) no deja ventaja: el proxy se construye con OHLC y no observa la tasa, así que 19 configuraciones no son rentables y los costes se llevan 29% del bruto con Sharpe 0.84→DSR 0.56.",
+      "scope": {
+        "symbol": "solusd",
+        "timeframe": "4h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 440
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En eurusd 15min y xbrusd 2h, proveer liquidez al vacío bajo el mercado o al vaciado de oferta para cobrar la normalización del rango no deja configuración rentable (24 configs, DSR 0.39): se entra cuando el spread está más ancho y el rebote de pocos pips no lo cubre.",
+      "scope": {
+        "symbol": "eurusd",
+        "timeframe": "15min"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 440
+    }
+  ],
+  "admitidas": [
+    {
+      "kind": "design",
+      "pattern": "En audjpy 15min (y lo mismo en jpm 15min y uk100 30min), narrar el reapalancamiento mecánico de gestores con objetivo de volatilidad usando varianza realizada o histéresis no aísla prima: el rebalanceo no es observable en OHLC y el óptimo cuelga del umbral (4-5 de 8 vecinos, DSR 0.43).",
+      "scope": {
+        "symbol": "audjpy",
+        "timeframe": "15min"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 440
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En solusd 4h y adausd 30min, el carry por proxy de funding (ventana de liquidación, funding negativo) no deja ventaja: el proxy se construye con OHLC y no observa la tasa, así que 19 configuraciones no son rentables y los costes se llevan 29% del bruto con Sharpe 0.84→DSR 0.56.",
+      "scope": {
+        "symbol": "solusd",
+        "timeframe": "4h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 440
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En eurusd 15min y xbrusd 2h, proveer liquidez al vacío bajo el mercado o al vaciado de oferta para cobrar la normalización del rango no deja configuración rentable (24 configs, DSR 0.39): se entra cuando el spread está más ancho y el rebote de pocos pips no lo cubre.",
+      "scope": {
+        "symbol": "eurusd",
+        "timeframe": "15min"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 440
+    }
+  ],
+  "desalojadas": [
+    {
+      "regla": {
+        "kind": "design",
+        "pattern": "En tsla (2h y 4h), la continuación de tendencia justificada por flujo de dealer o gamma (máximo de cierres, hueco de apertura) da Sharpe 3.7 con meseta 100% y DSR 0.99 y aun así cae en evaluación: el ajuste mide la deriva de la megacap, no una ventaja del mecanismo narrado.",
+        "scope": {
+          "symbol": "tsla"
+        },
+        "n_support": 2,
+        "n_contradict": 8,
+        "session_added": 435
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En btcusd 4h, la ruptura de máximos o de rango estrecho con bracket de ATR (Donchian, frecuencia de nuevos máximos, expansión de rango estrecho, banda con histéresis) no deja ventaja: meseta 100% con DSR 0.78-0.94 o 0 de 25 ensayos con 50 operaciones.",
+        "scope": {
+          "symbol": "btcusd",
+          "timeframe": "4h"
+        },
+        "n_support": 4,
+        "n_contradict": 35,
+        "session_added": 435
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En spreads índice/índice a 4h (gdaxi-sp500), la reversión de la dislocación por cierre no sincrónico es frágil: solo 8 de 10 vecinos superan el piso porque la reapertura ya repreciá el hueco y el residuo cuelga del umbral de z exacto; 120 envíos en la celda y 0 aprobadas.",
+        "scope": {
+          "symbol": "gdaxi-sp500",
+          "timeframe": "4h"
+        },
+        "n_support": 1,
+        "n_contradict": 0,
+        "session_added": 429
+      },
+      "motivo": "neta"
+    }
+  ],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

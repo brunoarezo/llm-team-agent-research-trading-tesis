@@ -1,0 +1,45 @@
+{
+  "team": "claude-cli",
+  "session": 408,
+  "memory_mode": "completa",
+  "terreno": null,
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En amzn 1h, la provisión de liquidez a la cola de ventas o al desequilibrio de inventario no opera: el libro de la megacap de comercio absorbe el desequilibrio en la propia barra, ninguno de 25 ensayos llega a 50 operaciones y la condición de cierre de subasta mete datos futuros.",
+      "scope": {
+        "symbol": "amzn",
+        "timeframe": "1h"
+      },
+      "n_support": 3,
+      "n_contradict": 2,
+      "session_added": 408
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En liquidity_provision sobre metales (xauusd 1h-2h, xagusd 4h), el Sharpe no sobrevive al sesgo de selección: DSR 0.44-0.58 con 83-153 operaciones y los costes se comen 8-27% del beneficio bruto, porque el rebote tras la barra extrema es del tamaño del spread.",
+      "scope": {
+        "symbol": "xauusd",
+        "timeframe": "2h"
+      },
+      "n_support": 1,
+      "n_contradict": 12,
+      "session_added": 408
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En pairs_mean_reversion entre dos megacaps tecnológicas (nvda-amzn 30min, nvda-msft 2h), el spread por z-score no sobrevive: DSR 0.38 tras 25 ensayos y 5 de 10 vecinos bajo el piso, porque el residuo es idiosincrático y no cubre el doble cruce de dos acciones.",
+      "scope": {
+        "symbol": "nvda-amzn",
+        "timeframe": "30min"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 408
+    }
+  ],
+  "admitidas": [],
+  "desalojadas": [],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

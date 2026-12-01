@@ -1,0 +1,34 @@
+{
+  "team": "claude-cli",
+  "session": 394,
+  "memory_mode": "completa",
+  "terreno": null,
+  "propuestas": [
+    {
+      "kind": "design",
+      "pattern": "La provisión de liquidez al desequilibrio de cierre o de inventario en qqq, amzn y gdaxi 1h es frágil: solo 5 de 8-10 vecinos superan el piso y la meseta cae al 4-27%, porque el umbral de desequilibrio aísla episodios aislados, no una prima repetible del libro.",
+      "scope": {
+        "symbol": "qqq",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 394
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En xbrusd-xtiusd 30min, la reversión del spread normalizada genera muestra abundante (995 operaciones) pero el edge es puro ruido de microestructura: los costes se llevan el 325% del beneficio bruto por operación y el Sharpe pasa a -0.22 al doble de costes.",
+      "scope": {
+        "symbol": "xbrusd-xtiusd",
+        "timeframe": "30min"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 394
+    }
+  ],
+  "admitidas": [],
+  "desalojadas": [],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

@@ -1,0 +1,119 @@
+{
+  "team": "claude-cli",
+  "session": 438,
+  "memory_mode": "v2",
+  "terreno": "MAPA DEL TERRENO (recuentos de lo que el equipo ya envió, hasta la sesión 437; no son órdenes)\n  Por familia y timeframe — envíos→aprobadas\n    pares        4h 757→15 · 2h 654→11 · 1h 999→18 · 30min 280→0 · 15min 88→0\n    reversion    4h 280→20 · 2h 235→7 · 1h 567→8 · 30min 146→2 · 15min 55→0\n    primas       4h 330→11 · 2h 186→5 · 1h 618→33 · 30min 13→1 · 15min 5→0\n    volatilidad  4h 304→24 · 2h 289→13 · 1h 240→9 · 30min 48→1 · 15min 20→2\n    tendencia    4h 569→71 · 2h 163→20 · 1h 127→11 · 30min 22→0 · 15min 4→0\n    calendario   4h 338→20 · 2h 126→4 · 1h 382→12 · 30min 20→0 · 15min 14→0\n    intradia     4h 35→1 · 2h 38→1 · 1h 544→16 · 30min 192→2 · 15min 53→0\n    liquidez     4h 36→1 · 2h 49→0 · 1h 466→8 · 30min 100→2 · 15min 130→0\n    ruptura      4h 150→16 · 2h 82→10 · 1h 96→4 · 30min 27→0 · 15min 6→0\n    otros        4h 28→6 · 2h 4→0 · 1h 41→2 · 30min 6→0 · 15min 3→0\n  Celdas más probadas — envíos→aprobadas; dónde mueren (% de los envíos)\n    pares 2h par:fx/fx         525→11         coder 1 · optimizador 28 · evaluación 69\n    pares 4h par:fx/fx         494→13         coder 1 · optimizador 40 · evaluación 56\n    pares 1h par:fx/fx         414→2          coder 2 · optimizador 32 · evaluación 65\n    pares 1h par:acc/acc       252→16         coder 6 · optimizador 21 · evaluación 67\n    tendencia 4h xauusd        156→43         coder 1 · optimizador 25 · evaluación 46\n    pares 4h par:idx/idx       123→0          coder 4 · optimizador 13 · evaluación 83\n    pares 1h par:idx/idx       113→0          coder 5 · optimizador 21 · evaluación 73\n    pares 1h par:cri/cri       95→0           coder 0 · optimizador 64 · evaluación 36\n    pares 30min par:fx/fx      93→0           coder 1 · optimizador 47 · evaluación 52\n    primas 1h sp500            78→4           coder 8 · optimizador 36 · evaluación 51\n    intradia 1h xauusd         70→1           coder 11 · optimizador 30 · evaluación 57\n    pares 4h par:ene/ene       69→0           coder 3 · optimizador 42 · evaluación 55\n    calendario 4h xauusd       66→0           coder 6 · optimizador 36 · evaluación 58\n    pares 2h par:idx/idx       63→0           coder 0 · optimizador 13 · evaluación 87\n    tendencia 4h xtiusd        63→1           coder 0 · optimizador 29 · evaluación 70\n    primas 4h audjpy           61→1           coder 2 · optimizador 20 · evaluación 77\n    volatilidad 4h xauusd      61→3           coder 7 · optimizador 30 · evaluación 59\n    calendario 1h sp500        59→2           coder 17 · optimizador 29 · evaluación 51\n    pares 1h par:ene/ene       59→0           coder 14 · optimizador 34 · evaluación 53\n    intradia 1h gdaxi          56→1           coder 25 · optimizador 41 · evaluación 32\n  Poco o nada explorado (<= 4 envíos)\n    15min: aapl, jpm, msft, uk100, xbrusd, amzn, nzdusd, tsla, ...\n    30min: bnbusd, uk100, ltcusd, eurjpy, aapl, jpm, us30, usdcad\n    2h: aapl, bnbusd, xrpusd, adausd, solusd, jpm, ltcusd, msft, ...\n    4h: adausd, bnbusd, ltcusd, solusd, aapl, jpm, msft, nvda, ...\nLéelo como un mapa: muchos envíos y ninguna aprobada es terreno estéril salvo razón nueva; sin explorar es una apuesta con información cero.",
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En xtiusd 15min, absorber o romper el exceso de liquidez del crudo (ventana de inventarios, cierre de liquidación, expansión tras compresión) es frágil o se desinfla: meseta 32-64%, 2 de 7-10 vecinos bajo el piso y los costes se llevan 45% del bruto.",
+      "scope": {
+        "symbol": "xtiusd",
+        "timeframe": "15min"
+      },
+      "n_support": 3,
+      "n_contradict": 0,
+      "session_added": 438
+    },
+    {
+      "kind": "design",
+      "pattern": "En msft y amzn (15min-2h), el hueco de apertura o la ruptura con confirmación de actividad dan Sharpe inflado 1.5-3.5 que cae a DSR 0.67-0.87 con meseta 94-96%: la meseta casi plana delata que se cobra la deriva de la megacap, no el hueco.",
+      "scope": {
+        "symbol": "msft"
+      },
+      "n_support": 2,
+      "n_contradict": 2,
+      "session_added": 438
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En btcusd 1h, los patrones intradía anclados al tramo asiático o a la reparación del arrastre nocturno no sobreviven: con 256 operaciones el Sharpe 0.67 cae a DSR 0.40 y meseta 44%, y el óptimo del corte horario se escapa del rango declarado.",
+      "scope": {
+        "symbol": "btcusd",
+        "timeframe": "1h"
+      },
+      "n_support": 2,
+      "n_contradict": 5,
+      "session_added": 438
+    }
+  ],
+  "admitidas": [
+    {
+      "kind": "sterile",
+      "pattern": "En xtiusd 15min, absorber o romper el exceso de liquidez del crudo (ventana de inventarios, cierre de liquidación, expansión tras compresión) es frágil o se desinfla: meseta 32-64%, 2 de 7-10 vecinos bajo el piso y los costes se llevan 45% del bruto.",
+      "scope": {
+        "symbol": "xtiusd",
+        "timeframe": "15min"
+      },
+      "n_support": 3,
+      "n_contradict": 0,
+      "session_added": 438
+    },
+    {
+      "kind": "design",
+      "pattern": "En msft y amzn (15min-2h), el hueco de apertura o la ruptura con confirmación de actividad dan Sharpe inflado 1.5-3.5 que cae a DSR 0.67-0.87 con meseta 94-96%: la meseta casi plana delata que se cobra la deriva de la megacap, no el hueco.",
+      "scope": {
+        "symbol": "msft"
+      },
+      "n_support": 2,
+      "n_contradict": 2,
+      "session_added": 438
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En btcusd 1h, los patrones intradía anclados al tramo asiático o a la reparación del arrastre nocturno no sobreviven: con 256 operaciones el Sharpe 0.67 cae a DSR 0.40 y meseta 44%, y el óptimo del corte horario se escapa del rango declarado.",
+      "scope": {
+        "symbol": "btcusd",
+        "timeframe": "1h"
+      },
+      "n_support": 2,
+      "n_contradict": 5,
+      "session_added": 438
+    }
+  ],
+  "desalojadas": [
+    {
+      "regla": {
+        "kind": "design",
+        "pattern": "En eurgbp (30min y 1h), la reversión intradía o de rango (empujón de la tarde de Londres, freno de tesorería, sin repreciar) no sobrevive al sesgo de selección: Sharpe 1.08-1.61 cae a DSR 0.34-0.77 en 25 ensayos y los costes se llevan 14-17% del bruto, porque el cruce atado mueve pocos pips.",
+        "scope": {
+          "symbol": "eurgbp"
+        },
+        "n_support": 3,
+        "n_contradict": 6,
+        "session_added": 434
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En pares de megacaps estadounidenses a 1h-2h (aapl-msft, nvda-msft, nvda-tsla, amzn-aapl), la reversión del spread por z-score no sobrevive: el Sharpe alto (1.5-2.2) se desinfla a DSR 0.44-0.47 en 25 ensayos y los costes se llevan 12-34% del bruto porque el residuo es ruido de flujo pasivo común.",
+        "scope": {
+          "symbol": "nvda-msft",
+          "timeframe": "1h"
+        },
+        "n_support": 1,
+        "n_contradict": 0,
+        "session_added": 429
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En btcusd 1h, proveer liquidez a la cascada de liquidaciones (comprar la capitulación, absorber el desapalancamiento forzado) no deja prima: con 578 operaciones el Sharpe 0.48 cae a DSR 0.32 y los costes se llevan 36% del bruto, porque la cascada prolonga el desequilibrio.",
+        "scope": {
+          "symbol": "btcusd",
+          "timeframe": "1h"
+        },
+        "n_support": 1,
+        "n_contradict": 5,
+        "session_added": 434
+      },
+      "motivo": "neta"
+    }
+  ],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

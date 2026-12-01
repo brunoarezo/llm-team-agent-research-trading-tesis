@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+*api_key*
+*.db-shm
+*.db-wal
+*.db-journal
+.vscode/
+.DS_Store
+
+# Datos y resultados: se publican como .zip en la release y se bajan con descargar_datos.py
+*.parquet
+*.db
+*.jsonl
+*.pkl
+.descargas/

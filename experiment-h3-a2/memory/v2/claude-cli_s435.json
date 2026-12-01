@@ -1,0 +1,117 @@
+{
+  "team": "claude-cli",
+  "session": 435,
+  "memory_mode": "v2",
+  "terreno": "MAPA DEL TERRENO (recuentos de lo que el equipo ya envió, hasta la sesión 434; no son órdenes)\n  Por familia y timeframe — envíos→aprobadas\n    pares        4h 735→14 · 2h 641→10 · 1h 986→18 · 30min 280→0 · 15min 87→0\n    reversion    4h 287→21 · 2h 227→6 · 1h 568→8 · 30min 141→2 · 15min 52→0\n    primas       4h 304→7 · 2h 179→5 · 1h 610→32 · 30min 19→1 · 15min 6→0\n    tendencia    4h 611→85 · 2h 207→29 · 1h 136→11 · 30min 22→0 · 15min 5→0\n    volatilidad  4h 288→20 · 2h 284→12 · 1h 237→9 · 30min 48→1 · 15min 26→2\n    calendario   4h 332→18 · 2h 125→4 · 1h 372→12 · 30min 20→0 · 15min 16→0\n    intradia     4h 38→1 · 2h 38→1 · 1h 512→11 · 30min 186→1 · 15min 50→0\n    liquidez     4h 17→0 · 2h 37→0 · 1h 426→5 · 30min 94→2 · 15min 126→0\n    ruptura      4h 172→20 · 2h 120→14 · 1h 92→3 · 30min 27→0 · 15min 6→0\n    otros        4h 23→3 · 2h 4→0 · 1h 42→2 · 30min 6→0 · 15min 3→0\n  Celdas más probadas — envíos→aprobadas; dónde mueren (% de los envíos)\n    pares 2h par:fx/fx         517→10         coder 1 · optimizador 29 · evaluación 68\n    pares 4h par:fx/fx         481→12         coder 1 · optimizador 40 · evaluación 56\n    pares 1h par:fx/fx         414→2          coder 2 · optimizador 32 · evaluación 65\n    pares 1h par:acc/acc       242→16         coder 5 · optimizador 22 · evaluación 66\n    tendencia 4h xauusd        152→43         coder 1 · optimizador 24 · evaluación 46\n    pares 4h par:idx/idx       120→0          coder 3 · optimizador 13 · evaluación 83\n    pares 1h par:idx/idx       113→0          coder 5 · optimizador 21 · evaluación 73\n    pares 1h par:cri/cri       95→0           coder 0 · optimizador 64 · evaluación 36\n    pares 30min par:fx/fx      93→0           coder 1 · optimizador 47 · evaluación 52\n    primas 1h sp500            76→4           coder 8 · optimizador 34 · evaluación 53\n    pares 4h par:ene/ene       69→0           coder 3 · optimizador 42 · evaluación 55\n    intradia 1h xauusd         67→1           coder 12 · optimizador 28 · evaluación 58\n    calendario 4h xauusd       65→0           coder 6 · optimizador 37 · evaluación 57\n    pares 2h par:idx/idx       63→0           coder 0 · optimizador 13 · evaluación 87\n    tendencia 4h xtiusd        63→1           coder 0 · optimizador 29 · evaluación 70\n    volatilidad 4h xauusd      60→3           coder 7 · optimizador 28 · evaluación 60\n    pares 1h par:ene/ene       59→0           coder 14 · optimizador 34 · evaluación 53\n    primas 1h xauusd           58→12          coder 7 · optimizador 16 · evaluación 57\n    calendario 1h sp500        57→2           coder 18 · optimizador 28 · evaluación 51\n    primas 4h audjpy           56→1           coder 2 · optimizador 21 · evaluación 75\n  Poco o nada explorado (<= 4 envíos)\n    15min: aapl, jpm, msft, uk100, ni225, nzdusd, tsla, usdcad, ...\n    30min: bnbusd, ltcusd, msft, uk100, aapl, eurjpy, us30, eurgbp, ...\n    1h: bnbusd\n    2h: msft, aapl, amzn, xrpusd, adausd, bnbusd, jpm, nvda\n    4h: ltcusd, aapl, nvda, qqq, solusd, tsla, xrpusd, adausd, ...\nLéelo como un mapa: muchos envíos y ninguna aprobada es terreno estéril salvo razón nueva; sin explorar es una apuesta con información cero.",
+  "propuestas": [
+    {
+      "kind": "design",
+      "pattern": "En tsla (2h y 4h), la continuación de tendencia justificada por flujo de dealer o gamma (máximo de cierres, hueco de apertura) da Sharpe 3.7 con meseta 100% y DSR 0.99 y aun así cae en evaluación: el ajuste mide la deriva de la megacap, no una ventaja del mecanismo narrado.",
+      "scope": {
+        "symbol": "tsla"
+      },
+      "n_support": 2,
+      "n_contradict": 4,
+      "session_added": 435
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En btcusd 4h, la ruptura de máximos o de rango estrecho con bracket de ATR (Donchian, frecuencia de nuevos máximos, expansión de rango estrecho, banda con histéresis) no deja ventaja: meseta 100% con DSR 0.78-0.94 o 0 de 25 ensayos con 50 operaciones.",
+      "scope": {
+        "symbol": "btcusd",
+        "timeframe": "4h"
+      },
+      "n_support": 4,
+      "n_contradict": 34,
+      "session_added": 435
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En spreads índice/índice a 2h (ndx-sp500, gdaxi-uk100), el momentum relativo del spread no aísla ventaja: DSR 0.11 con Sharpe 0.26 y meseta 28-32%, porque el residuo entre dos índices del mismo ciclo es ruido que no cubre el doble coste de las dos patas.",
+      "scope": {
+        "symbol": "ndx-sp500",
+        "timeframe": "2h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 435
+    }
+  ],
+  "admitidas": [
+    {
+      "kind": "design",
+      "pattern": "En tsla (2h y 4h), la continuación de tendencia justificada por flujo de dealer o gamma (máximo de cierres, hueco de apertura) da Sharpe 3.7 con meseta 100% y DSR 0.99 y aun así cae en evaluación: el ajuste mide la deriva de la megacap, no una ventaja del mecanismo narrado.",
+      "scope": {
+        "symbol": "tsla"
+      },
+      "n_support": 2,
+      "n_contradict": 4,
+      "session_added": 435
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En btcusd 4h, la ruptura de máximos o de rango estrecho con bracket de ATR (Donchian, frecuencia de nuevos máximos, expansión de rango estrecho, banda con histéresis) no deja ventaja: meseta 100% con DSR 0.78-0.94 o 0 de 25 ensayos con 50 operaciones.",
+      "scope": {
+        "symbol": "btcusd",
+        "timeframe": "4h"
+      },
+      "n_support": 4,
+      "n_contradict": 34,
+      "session_added": 435
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En spreads índice/índice a 2h (ndx-sp500, gdaxi-uk100), el momentum relativo del spread no aísla ventaja: DSR 0.11 con Sharpe 0.26 y meseta 28-32%, porque el residuo entre dos índices del mismo ciclo es ruido que no cubre el doble coste de las dos patas.",
+      "scope": {
+        "symbol": "ndx-sp500",
+        "timeframe": "2h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 435
+    }
+  ],
+  "desalojadas": [
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En btcusd 2h y 4h, la tendencia con filtro de régimen (eficiencia de Kaufman, t-stat de regresión, participación de cinta, horario institucional) cae en evaluación con meseta 100% y DSR 0.89-0.99 sobre 190-365 operaciones: mide la deriva del tramo, no ventaja.",
+        "scope": {
+          "symbol": "btcusd"
+        },
+        "n_support": 7,
+        "n_contradict": 50,
+        "session_added": 431
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En rupturas de rango de sesión o hueco sobre ethusd 2h, gbpjpy 2h, aapl 4h y ndx 4h, con 56-80 operaciones el Sharpe 0.92-2.21 se deflacta a DSR 0.58-0.65 tras 25 ensayos: el corte horario parte la muestra y el resto es selección.",
+        "scope": {
+          "symbol": "ethusd"
+        },
+        "n_support": 1,
+        "n_contradict": 4,
+        "session_added": 431
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En msft 1h-2h y bnbusd 1h, el momentum de serie temporal normalizado por volatilidad con 71-154 operaciones no deja ventaja: Sharpe 1.35-1.90 se deflacta a 0.75-0.84 y los costes se llevan 6-9% del bruto por operación.",
+        "scope": {
+          "symbol": "msft"
+        },
+        "n_support": 2,
+        "n_contradict": 2,
+        "session_added": 431
+      },
+      "motivo": "neta"
+    }
+  ],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

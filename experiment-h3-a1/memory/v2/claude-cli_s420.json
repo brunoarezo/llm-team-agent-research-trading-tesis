@@ -1,0 +1,45 @@
+{
+  "team": "claude-cli",
+  "session": 420,
+  "memory_mode": "completa",
+  "terreno": null,
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En adausd, ethusd, solusd y jpm (15min y 1h), la provisión de liquidez al desplome no sobrevive al doble de costes: el rebote tras la cascada es de pocos puntos básicos y los costes se llevan 18-58% del beneficio bruto por operación, con Sharpe -0.38 a 0.22.",
+      "scope": {
+        "symbol": "ethusd",
+        "timeframe": "15min"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 420
+    },
+    {
+      "kind": "design",
+      "pattern": "En pairs_mean_reversion sobre patas del mismo sector o mismo financiador (nvda-msft, us30-sp500, xrpusd-ltcusd, eurjpy-gbpjpy) en 1h-4h, el z-score del spread da Sharpe 1.0-1.25 pero DSR 0.46-0.54 en 25 ensayos: el residuo no tiene prima propia, solo ruido ajustado.",
+      "scope": {
+        "symbol": "nvda-msft",
+        "timeframe": "4h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 420
+    },
+    {
+      "kind": "design",
+      "pattern": "En sp500, ndx y nvda (30min-4h), la mean_reversion construida como prima de cola de la distribución (barra extrema, cola corta) no llega a evaluarse: las condiciones de extremo se contradicen, usan la barra en curso (is_last_bar) o ninguna de 22 configuraciones es rentable.",
+      "scope": {
+        "symbol": "sp500",
+        "timeframe": "4h"
+      },
+      "n_support": 2,
+      "n_contradict": 24,
+      "session_added": 420
+    }
+  ],
+  "admitidas": [],
+  "desalojadas": [],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

@@ -1,0 +1,34 @@
+{
+  "team": "claude-cli",
+  "session": 401,
+  "memory_mode": "completa",
+  "terreno": null,
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En pairs_mean_reversion entre patas de índices o megacaps correlacionadas (sp500-us30, ndx-sp500, amzn-aapl) en 1h, el z-score del spread no sobrevive: el residuo tras la beta común es tan fino que el doble spread se lleva 16-268% del beneficio bruto por operación.",
+      "scope": {
+        "symbol": "sp500-us30",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 401
+    },
+    {
+      "kind": "open_frontier",
+      "pattern": "En calendar_pattern y breakout_intraday sobre btcusd 4h y usdjpy 1h, parametrizar la permanencia o el día (hold_bars, entry_dow) deja el óptimo pegado al límite declarado: el corte no aísla prima, solo busca muestra, y el rango siempre se escapa por arriba.",
+      "scope": {
+        "symbol": "btcusd",
+        "timeframe": "4h"
+      },
+      "n_support": 1,
+      "n_contradict": 10,
+      "session_added": 401
+    }
+  ],
+  "admitidas": [],
+  "desalojadas": [],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

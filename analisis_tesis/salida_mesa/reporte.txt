@@ -1,0 +1,57 @@
+                                  0          1
+brazo                          mesa    control
+sesiones                         30         30
+envios                          690        690
+estrategias                     690        689
+aprobadas                       129         29
+tasa_%                    18.695652   4.202899
+envios_nucleo                   447        358
+aprobadas_nucleo                 91         17
+aprobadas_sin_aapl_tsla         126         29
+tokens_M                 247.776014  92.422591
+aprobadas_por_Mtok         0.520632   0.313776
+duracion_mediana_min     139.855216  17.238078
+memory_mode                      v2   completa
+tasa_nucleo_%             20.357942   4.748603
+
+== H1: tasa de aprobación (unidad: envío) ==
+universo completo: mesa 129/690 (18.7%) control 29/690 (4.2%) OR=5.24 Fisher p=5.03e-18 dif=14.5 pp IC95 [11.2; 17.8]
+solo núcleo: mesa 91/447 (20.4%) control 17/358 (4.7%) OR=5.13 Fisher p=1.79e-11 dif=15.6 pp IC95 [11.2; 20.0]
+sin aapl/tsla: mesa 126/690 (18.3%) control 29/690 (4.2%) OR=5.09 Fisher p=2.82e-17 dif=14.1 pp IC95 [10.8; 17.4]
+Mann-Whitney por sesión: mesa mediana 4.0 (rango 1-9), control mediana 1.0 (rango 0-5), p=2.44e-08
+
+== Tandas de la mesa (bloques de 10 limpias) ==
+tanda 1 (sesiones 1-14): 53/230 = 23.0%
+tanda 2 (sesiones 15-25): 36/230 = 15.7%
+tanda 3 (sesiones 27-36): 40/230 = 17.4%
+control por bloques de 10: [14, 9, 6]
+
+== Calidad de las aprobadas ==
+         sharpe_is  sharpe_oos  maxdd_oos  trades_oos    dsr
+brazo                                                       
+control      1.572       1.154     -0.096        87.0  0.893
+mesa         1.263       1.204     -0.135       132.0  0.857
+Sharpe OOS mesa vs control: Mann-Whitney p=0.486
+fracción con Sharpe OOS > 0: {'control': 1.0, 'mesa': 1.0}
+
+== Concentración de las aprobadas ==
+mesa: 129 aprobadas, 8 instrumentos, 48 familias, 61 celdas; top-3 instrumentos {'xauusd': 0.47, 'btcusd': 0.25, 'ndx': 0.17}; top-3 familias {'trend_following': 0.3, 'breakout': 0.17, 'mean_reversion': 0.14}; HHI instrumentos 0.318; celda más repetida ('trend_following', 'xauusd', '4h') x17
+control: 29 aprobadas, 13 instrumentos, 9 familias, 21 celdas; top-3 instrumentos {'btcusd': 0.21, 'xauusd': 0.17, 'msft-amzn': 0.1}; top-3 familias {'trend_following': 0.24, 'pairs_mean_reversion': 0.24, 'breakout': 0.14}; HHI instrumentos 0.115; celda más repetida ('trend_following', 'btcusd', '4h') x3
+
+== Correlación entre aprobadas (retornos diarios OOS) ==
+mesa: 129 series; mediana rho 0.069; pares con rho>0,7: 1.7%
+  mesa xauusd 4h: 53 series, mediana rho 0.379, pares rho>0,7 5.2%
+control: 29 series; mediana rho 0.016; pares con rho>0,7: 1.7%
+  control xauusd 4h: 3 series, mediana rho 0.400, pares rho>0,7 0.0%
+
+== Mesa: dinámica interna (sesiones limpias) ==
+       n_descartadas  n_revisiones  n_forense  n_iteraciones_enviadas  aprobadas_de_iteracion  n_celda_saturada  n_idea_invalida  n_turnos
+count           30.0          30.0       30.0                    30.0                    30.0              30.0             30.0      30.0
+mean            14.9          14.8       10.4                     5.1                     0.9               0.1              0.2      51.7
+std              5.5           7.6        3.5                     1.8                     1.0               0.3              1.1      10.6
+min              5.0           0.0        5.0                     1.0                     0.0               0.0              0.0       9.0
+25%             12.0           7.8        8.0                     4.0                     0.0               0.0              0.0      51.0
+50%             14.0          16.5       10.0                     5.0                     1.0               0.0              0.0      54.0
+75%             18.8          21.8       11.8                     6.8                     2.0               0.0              0.0      57.0
+max             25.0          23.0       21.0                     8.0                     3.0               1.0              6.0      61.0
+aprobadas que vienen de iteraciones: 28

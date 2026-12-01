@@ -1,0 +1,45 @@
+{
+  "team": "claude-cli",
+  "session": 397,
+  "memory_mode": "completa",
+  "terreno": null,
+  "propuestas": [
+    {
+      "kind": "design",
+      "pattern": "En nvda 1h, los patrones de calendario y la venta de prima de volatilidad por agotamiento no sobreviven: las condiciones se construyen sobre agregados de la sesión en curso (close_pos_en_rango_pct, is_ultima_barra_sesion), lo que introduce datos futuros, o solo 4 de 8 vecinos superan el piso.",
+      "scope": {
+        "symbol": "nvda",
+        "timeframe": "1h"
+      },
+      "n_support": 2,
+      "n_contradict": 4,
+      "session_added": 397
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En pares de altcoins y cripto de pago (ltcusd-xrpusd, ltcusd-btcusd) en 30min-1h, la reversión del spread por z-score produce Sharpe alto (1.17-1.31) que se desploma con el sesgo de selección (DSR 0.00-0.54) y los costes se comen 22-35% del bruto por operación.",
+      "scope": {
+        "symbol": "ltcusd-btcusd",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 397
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En qqq 1h, los patrones intradía anclados a la subasta de cierre o al tramo medio de rebalanceo no producen ninguna configuración rentable (0% de meseta en 22 ensayos): el ETF de mayor volumen tiene el desequilibrio de rebalanceo absorbido en el propio cruce de cierre.",
+      "scope": {
+        "symbol": "qqq",
+        "timeframe": "1h"
+      },
+      "n_support": 2,
+      "n_contradict": 0,
+      "session_added": 397
+    }
+  ],
+  "admitidas": [],
+  "desalojadas": [],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

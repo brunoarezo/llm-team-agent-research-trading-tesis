@@ -1,0 +1,45 @@
+{
+  "team": "claude-cli",
+  "session": 411,
+  "memory_mode": "completa",
+  "terreno": null,
+  "propuestas": [
+    {
+      "kind": "design",
+      "pattern": "En nvda, qqq y amzn 1h, la provisión de liquidez al desequilibrio de inventario del creador de mercado no sobrevive: sin libro de órdenes el desequilibrio se proxy con agregados de la barra en curso, lo que introduce datos futuros o deja DSR 0.48 y solo 6 de 8 vecinos sobre el piso.",
+      "scope": {
+        "symbol": "nvda",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 4,
+      "session_added": 411
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En xauusd, ndx, xbrusd y usdjpy 2h, la ruptura de volatilidad tras compresión de rango no sobrevive al sesgo de selección: el umbral de compresión y el de expansión se encadenan, así que o la señal nunca dispara o el DSR cae a 0.33-0.38 tras 25 ensayos.",
+      "scope": {
+        "symbol": "ndx",
+        "timeframe": "2h"
+      },
+      "n_support": 1,
+      "n_contradict": 21,
+      "session_added": 411
+    },
+    {
+      "kind": "design",
+      "pattern": "En solusd-ethusd y ndx-qqq (15min y 1h), la reversión de spread entre dos activos del mismo bloque deja un residuo cuyos costes se comen 48-103% del beneficio bruto por operación al doble de costes: dos patas cobran doble spread sobre una dislocación de céntimos.",
+      "scope": {
+        "symbol": "solusd-ethusd",
+        "timeframe": "15min"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 411
+    }
+  ],
+  "admitidas": [],
+  "desalojadas": [],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

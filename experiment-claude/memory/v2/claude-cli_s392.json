@@ -1,0 +1,33 @@
+{
+  "team": "claude-cli",
+  "session": 392,
+  "memory_mode": "completa",
+  "terreno": null,
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En ndx (1h, 2h y 4h), el seguimiento de tendencia con filtro de retroceso o persistencia de cierres no sobrevive al sesgo de selección: el Sharpe alto del tramo de ajuste se desinfla al deflactarlo por 25 ensayos porque el filtro de retroceso solo recorta muestra sin añadir prima.",
+      "scope": {
+        "symbol": "ndx"
+      },
+      "n_support": 4,
+      "n_contradict": 57,
+      "session_added": 392
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En volatility_premium sobre índices y oro (sp500 1h, ndx 2h, us30 2h, xauusd 2h), la venta de la expansión de rango no sobrevive al deflactado: el DSR cae a 0.29-0.84 tras 25 ensayos porque el umbral de expansión fija la muestra, no una prima estable.",
+      "scope": {
+        "symbol": "sp500",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 15,
+      "session_added": 392
+    }
+  ],
+  "admitidas": [],
+  "desalojadas": [],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

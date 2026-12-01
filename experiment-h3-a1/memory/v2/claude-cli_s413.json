@@ -1,0 +1,45 @@
+{
+  "team": "claude-cli",
+  "session": 413,
+  "memory_mode": "completa",
+  "terreno": null,
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En us30 1h, las construcciones intradía ancladas al primer tramo o al cierre de la sesión americana (reversión del rango de la primera hora, calendario horario de rebalanceo) no sobreviven: en 22 configuraciones ninguna es rentable y el resto cae en evaluación.",
+      "scope": {
+        "symbol": "us30",
+        "timeframe": "1h"
+      },
+      "n_support": 2,
+      "n_contradict": 0,
+      "session_added": 413
+    },
+    {
+      "kind": "sterile",
+      "pattern": "La estacionalidad horaria en cruces del yen y el franco (eurjpy, usdjpy, usdchf) en 1h no sobrevive: el desplazamiento del traspaso de sesión es de pocos pips, los costes se llevan >50% del beneficio bruto y solo 4-6 de 10 vecinos superan el piso.",
+      "scope": {
+        "symbol": "usdjpy",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 2,
+      "session_added": 413
+    },
+    {
+      "kind": "design",
+      "pattern": "La provisión de liquidez a liquidaciones o desequilibrios de inventario en 15min-30min (ethusd, btcusd, eurusd) es frágil: el umbral de desplome o de desequilibrio parte la muestra y solo 4-5 de 8-10 vecinos superan el piso, señal de ajuste al umbral.",
+      "scope": {
+        "symbol": "ethusd",
+        "timeframe": "15min"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 413
+    }
+  ],
+  "admitidas": [],
+  "desalojadas": [],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

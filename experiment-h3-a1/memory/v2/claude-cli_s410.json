@@ -1,0 +1,45 @@
+{
+  "team": "claude-cli",
+  "session": 410,
+  "memory_mode": "completa",
+  "terreno": null,
+  "propuestas": [
+    {
+      "kind": "design",
+      "pattern": "En xauusd 4h y ndx 2h, las construcciones de prima de volatilidad (compra del retroceso tras compresión, venta de la cola) alcanzan Sharpe 1.5 y meseta alta pero caen en evaluación: el filtro de volatilidad reetiqueta el mismo beta direccional ya en precio.",
+      "scope": {
+        "symbol": "xauusd",
+        "timeframe": "4h"
+      },
+      "n_support": 1,
+      "n_contradict": 59,
+      "session_added": 410
+    },
+    {
+      "kind": "design",
+      "pattern": "En audusd-usdcad, audjpy-eurjpy y usdchf (1h-2h), la prima de carry construida como reversión/retroceso es inestable: solo 5-7 de 8-10 vecinos superan el piso porque el diferencial de tipos no se mueve en barras intradía y el resultado cuelga del umbral de entrada.",
+      "scope": {
+        "symbol": "audusd-usdcad",
+        "timeframe": "2h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 410
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En xagusd y xbrusd 1h, la prima de liquidez por dislocación o desplazamiento sin confirmación de participación nunca dispara: exigir dislocación extrema y ausencia simultánea de volumen/tics son condiciones que se contradicen en el mismo horizonte.",
+      "scope": {
+        "symbol": "xagusd",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 1,
+      "session_added": 410
+    }
+  ],
+  "admitidas": [],
+  "desalojadas": [],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

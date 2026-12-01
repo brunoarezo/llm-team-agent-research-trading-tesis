@@ -1,0 +1,121 @@
+{
+  "team": "claude-cli",
+  "session": 425,
+  "memory_mode": "v2",
+  "terreno": "MAPA DEL TERRENO (recuentos de lo que el equipo ya envió, hasta la sesión 424; no son órdenes)\n  Por familia y timeframe — envíos→aprobadas\n    pares        4h 742→14 · 2h 645→10 · 1h 987→18 · 30min 280→0 · 15min 88→0\n    reversion    4h 268→19 · 2h 227→6 · 1h 566→8 · 30min 142→2 · 15min 55→0\n    primas       4h 312→7 · 2h 179→5 · 1h 600→32 · 30min 13→1 · 15min 4→0\n    volatilidad  4h 286→20 · 2h 283→13 · 1h 237→9 · 30min 48→1 · 15min 19→2\n    tendencia    4h 558→70 · 2h 159→20 · 1h 124→11 · 30min 22→0 · 15min 4→0\n    calendario   4h 330→18 · 2h 122→4 · 1h 372→12 · 30min 20→0 · 15min 14→0\n    intradia     4h 35→1 · 2h 35→1 · 1h 516→12 · 30min 189→1 · 15min 50→0\n    liquidez     4h 20→0 · 2h 41→0 · 1h 436→5 · 30min 95→2 · 15min 127→0\n    ruptura      4h 143→15 · 2h 78→10 · 1h 91→3 · 30min 27→0 · 15min 6→0\n    otros        4h 17→0 · 2h 4→0 · 1h 41→2 · 30min 6→0 · 15min 3→0\n  Celdas más probadas — envíos→aprobadas; dónde mueren (% de los envíos)\n    pares 2h par:fx/fx         520→10         coder 1 · optimizador 29 · evaluación 69\n    pares 4h par:fx/fx         483→12         coder 1 · optimizador 40 · evaluación 56\n    pares 1h par:fx/fx         414→2          coder 2 · optimizador 32 · evaluación 65\n    pares 1h par:acc/acc       242→16         coder 6 · optimizador 21 · evaluación 67\n    tendencia 4h xauusd        153→43         coder 1 · optimizador 25 · evaluación 46\n    pares 4h par:idx/idx       123→0          coder 4 · optimizador 13 · evaluación 83\n    pares 1h par:idx/idx       113→0          coder 5 · optimizador 21 · evaluación 73\n    pares 1h par:cri/cri       95→0           coder 0 · optimizador 64 · evaluación 36\n    pares 30min par:fx/fx      93→0           coder 1 · optimizador 47 · evaluación 52\n    primas 1h sp500            75→4           coder 8 · optimizador 36 · evaluación 51\n    pares 4h par:ene/ene       69→0           coder 3 · optimizador 42 · evaluación 55\n    intradia 1h xauusd         67→1           coder 12 · optimizador 28 · evaluación 58\n    calendario 4h xauusd       66→0           coder 6 · optimizador 36 · evaluación 58\n    pares 2h par:idx/idx       63→0           coder 0 · optimizador 13 · evaluación 87\n    tendencia 4h xtiusd        63→1           coder 0 · optimizador 29 · evaluación 70\n    volatilidad 4h xauusd      61→3           coder 7 · optimizador 30 · evaluación 59\n    pares 1h par:ene/ene       59→0           coder 14 · optimizador 34 · evaluación 53\n    calendario 1h sp500        58→2           coder 17 · optimizador 29 · evaluación 50\n    primas 4h audjpy           58→1           coder 2 · optimizador 21 · evaluación 76\n    primas 1h xauusd           56→12          coder 5 · optimizador 16 · evaluación 57\n  Poco o nada explorado (<= 4 envíos)\n    15min: aapl, jpm, msft, nzdusd, uk100, us30, xbrusd, amzn, ...\n    30min: bnbusd, uk100, ltcusd, aapl, eurjpy, msft, eurgbp, jpm, ...\n    2h: aapl, adausd, bnbusd, jpm, xrpusd, amzn, ltcusd, msft, ...\n    4h: aapl, adausd, bnbusd, jpm, ltcusd, solusd, tsla, amzn, ...\nLéelo como un mapa: muchos envíos y ninguna aprobada es terreno estéril salvo razón nueva; sin explorar es una apuesta con información cero.",
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En btcusd 4h, cobrar el desapalancamiento forzado o la barra de capitulación (provisión de liquidez, reversión de una barra) no sobrevive: el perpetuo cotiza 24h y la cascada se prolonga en la barra siguiente; DSR 0.25 en 25 ensayos con 41% del bruto en costes, o la señal nunca dispara.",
+      "scope": {
+        "symbol": "btcusd",
+        "timeframe": "4h"
+      },
+      "n_support": 2,
+      "n_contradict": 13,
+      "session_added": 425
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En xauusd 1h, la prima o provisión de liquidez anclada al traspaso Nueva York-Asia o al barrido de stops bajo el mínimo del día previo no sobrevive: el oro cotiza en continuo, los costes se llevan 50% del bruto (Sharpe -0.00 con costes x2) y solo 8 de 10 vecinos superan el piso.",
+      "scope": {
+        "symbol": "xauusd",
+        "timeframe": "1h"
+      },
+      "n_support": 2,
+      "n_contradict": 19,
+      "session_added": 425
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En aapl y msft 30min, la reversión del hueco o desequilibrio de apertura no sobrevive: el hueco ya descuenta la noticia nocturna, el retroceso deja 11-34% del bruto en costes y con solo 70-80 operaciones el DSR cae a 0.17-0.51 en 25 ensayos, con meseta 33-81%.",
+      "scope": {
+        "symbol": "aapl",
+        "timeframe": "30min"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 425
+    }
+  ],
+  "admitidas": [
+    {
+      "kind": "sterile",
+      "pattern": "En btcusd 4h, cobrar el desapalancamiento forzado o la barra de capitulación (provisión de liquidez, reversión de una barra) no sobrevive: el perpetuo cotiza 24h y la cascada se prolonga en la barra siguiente; DSR 0.25 en 25 ensayos con 41% del bruto en costes, o la señal nunca dispara.",
+      "scope": {
+        "symbol": "btcusd",
+        "timeframe": "4h"
+      },
+      "n_support": 2,
+      "n_contradict": 13,
+      "session_added": 425
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En xauusd 1h, la prima o provisión de liquidez anclada al traspaso Nueva York-Asia o al barrido de stops bajo el mínimo del día previo no sobrevive: el oro cotiza en continuo, los costes se llevan 50% del bruto (Sharpe -0.00 con costes x2) y solo 8 de 10 vecinos superan el piso.",
+      "scope": {
+        "symbol": "xauusd",
+        "timeframe": "1h"
+      },
+      "n_support": 2,
+      "n_contradict": 19,
+      "session_added": 425
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En aapl y msft 30min, la reversión del hueco o desequilibrio de apertura no sobrevive: el hueco ya descuenta la noticia nocturna, el retroceso deja 11-34% del bruto en costes y con solo 70-80 operaciones el DSR cae a 0.17-0.51 en 25 ensayos, con meseta 33-81%.",
+      "scope": {
+        "symbol": "aapl",
+        "timeframe": "30min"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 425
+    }
+  ],
+  "desalojadas": [
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En gdaxi 1h, la prima overnight (compra del cierre de contado europeo y venta en la reapertura) no sobrevive pese a 96-842 operaciones ni acota: el futuro nocturno cotiza en continuo, así que la prima ya está en precio y el óptimo de session_start_hour se escapa del límite buscando muestra.",
+        "scope": {
+          "symbol": "gdaxi",
+          "timeframe": "1h"
+        },
+        "n_support": 5,
+        "n_contradict": 9,
+        "session_added": 74
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En gdaxi, ni225 y xauusd 1h-2h, los patrones de día de la semana aplicados a la prima overnight no producen configuraciones rentables ni estables: en 25 ensayos ninguna es rentable o solo 2-4 de 3-6 vecinos superan el piso, porque el corte por día parte la muestra sin aislar prima.",
+        "scope": {
+          "symbol": "gdaxi",
+          "timeframe": "1h"
+        },
+        "n_support": 5,
+        "n_contradict": 9,
+        "session_added": 74
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En pares de megacaps acc/acc (amzn-msft, amzn-aapl, msft-amzn) en 1h-4h, la reversión del spread por z-score muere en evaluación aunque muestre meseta 92-100% y Sharpe 1.4-2.0: los costes se llevan 6-22% del bruto y el DSR no sobrevive a 25 ensayos.",
+        "scope": {
+          "symbol": "amzn-msft"
+        },
+        "n_support": 1,
+        "n_contradict": 5,
+        "session_added": 421
+      },
+      "motivo": "neta"
+    }
+  ],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

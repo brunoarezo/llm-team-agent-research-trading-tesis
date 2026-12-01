@@ -1,0 +1,122 @@
+{
+  "team": "claude-mesa",
+  "session": 23,
+  "memory_mode": "v2",
+  "terreno": "MAPA DEL TERRENO (recuentos de lo ya enviado: el equipo de control hasta su sesión 416, más las sesiones propias hasta la 22; no son órdenes)\n  Por familia y timeframe — envíos→aprobadas\n    pares        4h 729→13 · 2h 643→10 · 1h 975→18 · 30min 279→0 · 15min 86→0\n    reversion    4h 370→43 · 2h 237→6 · 1h 567→8 · 30min 140→2 · 15min 52→0\n    primas       4h 302→7 · 2h 181→4 · 1h 606→36 · 30min 15→1 · 15min 11→0\n    tendencia    4h 640→90 · 2h 178→23 · 1h 128→12 · 30min 22→0 · 15min 10→1\n    volatilidad  4h 291→20 · 2h 282→13 · 1h 239→9 · 30min 56→2 · 15min 21→2\n    calendario   4h 327→18 · 2h 121→4 · 1h 371→12 · 30min 20→0 · 15min 14→0\n    intradia     4h 44→3 · 2h 45→1 · 1h 502→10 · 30min 182→1 · 15min 50→0\n    liquidez     4h 14→0 · 2h 35→0 · 1h 407→5 · 30min 89→2 · 15min 120→0\n    ruptura      4h 212→32 · 2h 114→15 · 1h 93→3 · 30min 27→0 · 15min 10→0\n    otros        4h 33→8 · 2h 8→2 · 1h 41→2 · 30min 6→0 · 15min 3→0\n  Celdas más probadas — envíos→aprobadas; dónde mueren (% de los envíos)\n    pares 2h par:fx/fx         520→10         coder 1 · optimizador 29 · evaluación 68\n    pares 4h par:fx/fx         478→11         coder 1 · optimizador 40 · evaluación 56\n    pares 1h par:fx/fx         412→2          coder 2 · optimizador 32 · evaluación 65\n    pares 1h par:acc/acc       235→16         coder 5 · optimizador 22 · evaluación 66\n    tendencia 4h xauusd        193→54         coder 2 · optimizador 23 · evaluación 47\n    pares 4h par:idx/idx       120→0          coder 3 · optimizador 13 · evaluación 83\n    pares 1h par:idx/idx       112→0          coder 5 · optimizador 21 · evaluación 73\n    pares 1h par:cri/cri       94→0           coder 0 · optimizador 65 · evaluación 35\n    pares 30min par:fx/fx      93→0           coder 1 · optimizador 47 · evaluación 52\n    ruptura 4h xauusd          90→25          coder 4 · optimizador 30 · evaluación 38\n    reversion 4h ndx           85→28          coder 1 · optimizador 20 · evaluación 46\n    primas 1h sp500            74→4           coder 8 · optimizador 35 · evaluación 51\n    pares 4h par:ene/ene       68→0           coder 3 · optimizador 43 · evaluación 54\n    primas 1h xauusd           66→14          coder 6 · optimizador 20 · evaluación 53\n    intradia 1h xauusd         65→1           coder 12 · optimizador 29 · evaluación 57\n    calendario 4h xauusd       64→0           coder 6 · optimizador 36 · evaluación 58\n    tendencia 4h xtiusd        63→1           coder 0 · optimizador 29 · evaluación 70\n    pares 2h par:idx/idx       62→0           coder 0 · optimizador 11 · evaluación 89\n    volatilidad 4h xauusd      60→3           coder 7 · optimizador 30 · evaluación 58\n    pares 1h par:ene/ene       59→0           coder 14 · optimizador 34 · evaluación 53\n  Poco o nada explorado (<= 4 envíos)\n    15min: aapl, nzdusd, uk100, us30, xbrusd, audusd, jpm, ni225, ...\n    30min: bnbusd, msft, uk100, eurjpy, ltcusd, aapl, usdcad, eurgbp, ...\n    1h: bnbusd\n    2h: adausd, bnbusd, aapl, ltcusd, jpm, solusd, xrpusd, tsla, ...\n    4h: adausd, bnbusd, solusd, jpm, ltcusd, xrpusd, aapl, msft, ...\nLéelo como un mapa: muchos envíos y ninguna aprobada es terreno estéril salvo razón nueva; sin explorar es una apuesta con información cero.",
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En xauusd 4h, fijar fuera de la rejilla los discriminadores del mecanismo (banda de tolerancia, conjunto de horas, umbral de atribución de sesión) deja libres solo ventana y tenencia: la meseta se llena con la misma muestra remuestreada y se mide deriva, no el nivel.",
+      "scope": {
+        "symbol": "xauusd",
+        "timeframe": "4h"
+      },
+      "n_support": 3,
+      "n_contradict": 91,
+      "session_added": 23
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En gbpjpy 4h, las largas sobre techos de n jornadas no cubren coste: con ~17 bps por barra y tenencia corta el doble coste se lleva 13-44% del bruto por operación y Sharpe 0.42-0.74 cae a DSR 0.48-0.49, sea el colchón de confirmación o el motor de liquidación el disparador.",
+      "scope": {
+        "symbol": "gbpjpy",
+        "timeframe": "4h"
+      },
+      "n_support": 2,
+      "n_contradict": 0,
+      "session_added": 23
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En uk100 2h, la ruptura al alza de techos rodantes o de jornada, ratificada o no por el horario del contado, no deja ni bruto rentable: 0 de 25 configuraciones con muestra fueron rentables antes de coste, el índice revierte tras el quiebre.",
+      "scope": {
+        "symbol": "uk100",
+        "timeframe": "2h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 23
+    }
+  ],
+  "admitidas": [
+    {
+      "kind": "sterile",
+      "pattern": "En xauusd 4h, fijar fuera de la rejilla los discriminadores del mecanismo (banda de tolerancia, conjunto de horas, umbral de atribución de sesión) deja libres solo ventana y tenencia: la meseta se llena con la misma muestra remuestreada y se mide deriva, no el nivel.",
+      "scope": {
+        "symbol": "xauusd",
+        "timeframe": "4h"
+      },
+      "n_support": 3,
+      "n_contradict": 91,
+      "session_added": 23
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En gbpjpy 4h, las largas sobre techos de n jornadas no cubren coste: con ~17 bps por barra y tenencia corta el doble coste se lleva 13-44% del bruto por operación y Sharpe 0.42-0.74 cae a DSR 0.48-0.49, sea el colchón de confirmación o el motor de liquidación el disparador.",
+      "scope": {
+        "symbol": "gbpjpy",
+        "timeframe": "4h"
+      },
+      "n_support": 2,
+      "n_contradict": 0,
+      "session_added": 23
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En uk100 2h, la ruptura al alza de techos rodantes o de jornada, ratificada o no por el horario del contado, no deja ni bruto rentable: 0 de 25 configuraciones con muestra fueron rentables antes de coste, el índice revierte tras el quiebre.",
+      "scope": {
+        "symbol": "uk100",
+        "timeframe": "2h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 23
+    }
+  ],
+  "desalojadas": [
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En btcusd y ethusd 4h, escalar el objetivo de salida a la amplitud de la propia barra de señal deja ese eje como interruptor: el objetivo cae bajo el ruido de una barra, se sale al cierre siguiente, la tenencia queda inerte y la meseta sale 100% midiendo deriva.",
+        "scope": {
+          "symbol": "btcusd",
+          "timeframe": "4h"
+        },
+        "n_support": 5,
+        "n_contradict": 29,
+        "session_added": 19
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En btcusd 2h, la tendencia solo-largo con entrada por cuantil de fracción fija sobre cierres no discrimina: el umbral dispara una fracción constante de barras sea cual sea la ventana, la ocupación llena el tramo (meseta 100%, DSR 0.99) y lo medido es la deriva, no el disparador.",
+        "scope": {
+          "symbol": "btcusd",
+          "timeframe": "2h"
+        },
+        "n_support": 1,
+        "n_contradict": 7,
+        "session_added": 14
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En xauusd 4h, declarar hold_cycles o n_days sin tope ligado al horizonte deja el óptimo fuera del borde: el optimizador compra Sharpe alargando la posición y mide el límite de la rejilla, no un mecanismo de fixing ni de nivel.",
+        "scope": {
+          "symbol": "xauusd",
+          "timeframe": "4h"
+        },
+        "n_support": 4,
+        "n_contradict": 91,
+        "session_added": 19
+      },
+      "motivo": "neta"
+    }
+  ],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

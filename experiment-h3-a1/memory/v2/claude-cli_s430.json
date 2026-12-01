@@ -1,0 +1,121 @@
+{
+  "team": "claude-cli",
+  "session": 430,
+  "memory_mode": "v2",
+  "terreno": "MAPA DEL TERRENO (recuentos de lo que el equipo ya envió, hasta la sesión 429; no son órdenes)\n  Por familia y timeframe — envíos→aprobadas\n    pares        4h 750→14 · 2h 650→11 · 1h 992→18 · 30min 280→0 · 15min 88→0\n    reversion    4h 274→20 · 2h 228→6 · 1h 567→8 · 30min 144→2 · 15min 55→0\n    primas       4h 317→8 · 2h 181→5 · 1h 606→33 · 30min 13→1 · 15min 4→0\n    volatilidad  4h 291→21 · 2h 287→13 · 1h 238→9 · 30min 48→1 · 15min 20→2\n    tendencia    4h 566→71 · 2h 161→20 · 1h 126→11 · 30min 22→0 · 15min 4→0\n    calendario   4h 334→19 · 2h 124→4 · 1h 375→12 · 30min 20→0 · 15min 14→0\n    intradia     4h 35→1 · 2h 36→1 · 1h 523→13 · 30min 189→1 · 15min 51→0\n    liquidez     4h 28→1 · 2h 44→0 · 1h 445→5 · 30min 96→2 · 15min 127→0\n    ruptura      4h 145→15 · 2h 81→10 · 1h 93→3 · 30min 27→0 · 15min 6→0\n    otros        4h 22→3 · 2h 4→0 · 1h 41→2 · 30min 6→0 · 15min 3→0\n  Celdas más probadas — envíos→aprobadas; dónde mueren (% de los envíos)\n    pares 2h par:fx/fx         522→11         coder 1 · optimizador 29 · evaluación 69\n    pares 4h par:fx/fx         489→12         coder 1 · optimizador 40 · evaluación 57\n    pares 1h par:fx/fx         414→2          coder 2 · optimizador 32 · evaluación 65\n    pares 1h par:acc/acc       246→16         coder 6 · optimizador 21 · evaluación 67\n    tendencia 4h xauusd        156→43         coder 1 · optimizador 25 · evaluación 46\n    pares 4h par:idx/idx       123→0          coder 4 · optimizador 13 · evaluación 83\n    pares 1h par:idx/idx       113→0          coder 5 · optimizador 21 · evaluación 73\n    pares 1h par:cri/cri       95→0           coder 0 · optimizador 64 · evaluación 36\n    pares 30min par:fx/fx      93→0           coder 1 · optimizador 47 · evaluación 52\n    primas 1h sp500            75→4           coder 8 · optimizador 36 · evaluación 51\n    pares 4h par:ene/ene       69→0           coder 3 · optimizador 42 · evaluación 55\n    intradia 1h xauusd         67→1           coder 12 · optimizador 28 · evaluación 58\n    calendario 4h xauusd       66→0           coder 6 · optimizador 36 · evaluación 58\n    pares 2h par:idx/idx       63→0           coder 0 · optimizador 13 · evaluación 87\n    tendencia 4h xtiusd        63→1           coder 0 · optimizador 29 · evaluación 70\n    volatilidad 4h xauusd      61→3           coder 7 · optimizador 30 · evaluación 59\n    primas 4h audjpy           60→1           coder 2 · optimizador 20 · evaluación 77\n    calendario 1h sp500        59→2           coder 17 · optimizador 29 · evaluación 51\n    pares 1h par:ene/ene       59→0           coder 14 · optimizador 34 · evaluación 53\n    primas 1h xauusd           56→12          coder 5 · optimizador 16 · evaluación 57\n  Poco o nada explorado (<= 4 envíos)\n    15min: aapl, jpm, msft, nzdusd, uk100, us30, xbrusd, amzn, ...\n    30min: bnbusd, uk100, ltcusd, eurjpy, aapl, eurgbp, jpm, msft, ...\n    2h: aapl, adausd, bnbusd, jpm, xrpusd, amzn, nvda, solusd, ...\n    4h: aapl, adausd, bnbusd, jpm, ltcusd, solusd, tsla, msft, ...\nLéelo como un mapa: muchos envíos y ninguna aprobada es terreno estéril salvo razón nueva; sin explorar es una apuesta con información cero.",
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En audjpy 1h, el carry_premium anclado a la hora de devengo (rollover, horas de Tokio) no sobrevive: el swap diario es de pocos pips y el troceo horario multiplica operaciones (120-1062), dejando 11-39% del bruto en costes y DSR 0.05-0.76.",
+      "scope": {
+        "symbol": "audjpy",
+        "timeframe": "1h"
+      },
+      "n_support": 3,
+      "n_contradict": 3,
+      "session_added": 430
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En liquidity_provision 1h sobre cruces y metales de spread ancho (gbpjpy, xagusd, audjpy, ethusd), comprar la caída o absorber inventario no deja prima: 24-25 configuraciones sin rentabilidad, o 290 operaciones con 28% del bruto en costes.",
+      "scope": {
+        "symbol": "gbpjpy",
+        "timeframe": "1h"
+      },
+      "n_support": 2,
+      "n_contradict": 0,
+      "session_added": 430
+    },
+    {
+      "kind": "design",
+      "pattern": "En usdjpy 1h, el patrón de calendario intradía de fijación (gotobi, fijación de Tokio) no sobrevive: la hora exacta fija el resultado, el óptimo de hold_bars escapa del límite y un Sharpe 1.60 cae a DSR 0.48 con meseta 36% y 25% del bruto en costes.",
+      "scope": {
+        "symbol": "usdjpy",
+        "timeframe": "1h"
+      },
+      "n_support": 2,
+      "n_contradict": 2,
+      "session_added": 430
+    }
+  ],
+  "admitidas": [
+    {
+      "kind": "sterile",
+      "pattern": "En audjpy 1h, el carry_premium anclado a la hora de devengo (rollover, horas de Tokio) no sobrevive: el swap diario es de pocos pips y el troceo horario multiplica operaciones (120-1062), dejando 11-39% del bruto en costes y DSR 0.05-0.76.",
+      "scope": {
+        "symbol": "audjpy",
+        "timeframe": "1h"
+      },
+      "n_support": 3,
+      "n_contradict": 3,
+      "session_added": 430
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En liquidity_provision 1h sobre cruces y metales de spread ancho (gbpjpy, xagusd, audjpy, ethusd), comprar la caída o absorber inventario no deja prima: 24-25 configuraciones sin rentabilidad, o 290 operaciones con 28% del bruto en costes.",
+      "scope": {
+        "symbol": "gbpjpy",
+        "timeframe": "1h"
+      },
+      "n_support": 2,
+      "n_contradict": 0,
+      "session_added": 430
+    },
+    {
+      "kind": "design",
+      "pattern": "En usdjpy 1h, el patrón de calendario intradía de fijación (gotobi, fijación de Tokio) no sobrevive: la hora exacta fija el resultado, el óptimo de hold_bars escapa del límite y un Sharpe 1.60 cae a DSR 0.48 con meseta 36% y 25% del bruto en costes.",
+      "scope": {
+        "symbol": "usdjpy",
+        "timeframe": "1h"
+      },
+      "n_support": 2,
+      "n_contradict": 2,
+      "session_added": 430
+    }
+  ],
+  "desalojadas": [
+    {
+      "regla": {
+        "kind": "design",
+        "pattern": "En xagusd (30min y 2h), los patrones intradía anclados a la fijación de Londres o a contracción extrema de rango no acotan ni son estables: el óptimo de hold_bars escapa del límite y solo 6 de 8 vecinos superan el piso, porque la hora de fijación no deja prima sino muestra.",
+        "scope": {
+          "symbol": "xagusd"
+        },
+        "n_support": 3,
+        "n_contradict": 3,
+        "session_added": 56
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "design",
+        "pattern": "En gdaxi 1h (y sp500 1h), la estacionalidad intradía anclada a un tramo de sesión (primer tramo americano, solapamiento con Nueva York) no sobrevive: el troceo horario multiplica las operaciones (320-599) y los costes se llevan 27-32% del bruto, DSR 0.26-0.38.",
+        "scope": {
+          "symbol": "gdaxi",
+          "timeframe": "1h"
+        },
+        "n_support": 1,
+        "n_contradict": 9,
+        "session_added": 426
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En ni225 (1h y 4h), las construcciones de provisión de liquidez y prima de riesgo (rebalanceo de cierre, gestión por volatilidad realizada) no sobreviven al sesgo de selección: DSR 0.23-0.47 en 25 ensayos porque el movimiento ya viene descontado del cierre americano previo.",
+        "scope": {
+          "symbol": "ni225",
+          "timeframe": "1h"
+        },
+        "n_support": 1,
+        "n_contradict": 1,
+        "session_added": 424
+      },
+      "motivo": "neta"
+    }
+  ],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

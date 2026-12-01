@@ -1,0 +1,45 @@
+{
+  "team": "claude-cli",
+  "session": 391,
+  "memory_mode": "completa",
+  "terreno": null,
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En aapl-msft, aapl-amzn y ndx-qqq 1h-30min, la reversión del spread por z-score entre megacaps/índice-ETF no sobrevive al sesgo de selección (DSR 0.31-0.71) y los costes se llevan 9-91% del beneficio bruto: el residuo entre dos activos del mismo beta tecnológico no cubre el doble spread.",
+      "scope": {
+        "symbol": "aapl-msft",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 2,
+      "session_added": 391
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En solusd-ethusd y ltcusd-btcusd 15min, la reversión del spread cripto por z-score cae al doblar costes (Sharpe 1.11→0.21 y 0.79→0.29; los costes se comen 31-55% del bruto): a 15min el residuo entre dos cripto correlacionadas es menor que el doble cruce de ambas patas.",
+      "scope": {
+        "symbol": "solusd-ethusd",
+        "timeframe": "15min"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 391
+    },
+    {
+      "kind": "design",
+      "pattern": "En audjpy, eurjpy y usdcad-usdchf 4h, la prima de carry construida como compra de retroceso o reversión no sobrevive: el carry se devenga por financiación, no por el retroceso, así que el Sharpe queda en 0.47-1.17 con DSR 0.41-0.81 y meseta del 14-36%.",
+      "scope": {
+        "symbol": "audjpy",
+        "timeframe": "4h"
+      },
+      "n_support": 1,
+      "n_contradict": 2,
+      "session_added": 391
+    }
+  ],
+  "admitidas": [],
+  "desalojadas": [],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

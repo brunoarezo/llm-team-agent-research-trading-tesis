@@ -1,0 +1,72 @@
+{
+  "team": "claude-cli",
+  "session": 407,
+  "memory_mode": "completa",
+  "terreno": null,
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En qqq 1h, las construcciones de prima/provisión de liquidez ancladas a la apertura, el cierre de subasta o la reposición de inventario no sobreviven: el ETF replica un futuro continuo, el corte horario deja <50 operaciones en 25 ensayos o la condición de sesión en curso introduce datos futuros.",
+      "scope": {
+        "symbol": "qqq",
+        "timeframe": "1h"
+      },
+      "n_support": 3,
+      "n_contradict": 0,
+      "session_added": 407
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En megacaps estadounidenses (nvda, jpm, amzn) a 1h, la prima de iliquidez de cierre de subasta o cierre semanal no supera el sesgo de selección: con 25 ensayos el DSR cae a 0.53-0.70 y los costes se llevan 9-31% del beneficio bruto, porque el libro absorbe el desequilibrio en la propia subasta.",
+      "scope": {
+        "symbol": "nvda",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 4,
+      "session_added": 407
+    },
+    {
+      "kind": "design",
+      "pattern": "En índices (sp500, ndx, gdaxi, uk100) a 30min-1h, los patrones intradía de absorción de la segunda prueba del extremo de sesión y la estacionalidad por día de la semana no sobreviven al sesgo de selección: DSR 0.15-0.45 con 102-454 operaciones, el Sharpe alto es el máximo de 25 ensayos.",
+      "scope": {
+        "symbol": "sp500",
+        "timeframe": "30min"
+      },
+      "n_support": 1,
+      "n_contradict": 2,
+      "session_added": 407
+    }
+  ],
+  "admitidas": [
+    {
+      "kind": "sterile",
+      "pattern": "En qqq 1h, las construcciones de prima/provisión de liquidez ancladas a la apertura, el cierre de subasta o la reposición de inventario no sobreviven: el ETF replica un futuro continuo, el corte horario deja <50 operaciones en 25 ensayos o la condición de sesión en curso introduce datos futuros.",
+      "scope": {
+        "symbol": "qqq",
+        "timeframe": "1h"
+      },
+      "n_support": 3,
+      "n_contradict": 0,
+      "session_added": 407
+    }
+  ],
+  "desalojadas": [
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En xagusd (1h y 2h), la venta de prima de volatilidad y la reversión contra banda tras cierre de pánico son inestables: solo 3-5 de 8-9 vecinos superan el piso, porque el resultado cuelga del umbral exacto de rango y la plata prolonga la expansión en vez de revertirla.",
+        "scope": {
+          "symbol": "xagusd",
+          "timeframe": "1h"
+        },
+        "n_support": 2,
+        "n_contradict": 0,
+        "session_added": 40
+      },
+      "motivo": "neta"
+    }
+  ],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

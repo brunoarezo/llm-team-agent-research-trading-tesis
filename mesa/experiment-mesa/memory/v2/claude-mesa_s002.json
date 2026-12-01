@@ -1,0 +1,158 @@
+{
+  "team": "claude-mesa",
+  "session": 2,
+  "memory_mode": "v2",
+  "terreno": "MAPA DEL TERRENO (recuentos de lo ya enviado: el equipo de control hasta su sesión 416, más las sesiones propias hasta la 1; no son órdenes)\n  Por familia y timeframe — envíos→aprobadas\n    pares        4h 728→13 · 2h 640→10 · 1h 973→18 · 30min 279→0 · 15min 86→0\n    reversion    4h 268→21 · 2h 226→6 · 1h 563→8 · 30min 140→2 · 15min 52→0\n    primas       4h 301→7 · 2h 177→4 · 1h 591→32 · 30min 13→1 · 15min 3→0\n    tendencia    4h 559→70 · 2h 159→20 · 1h 124→11 · 30min 22→0 · 15min 9→1\n    volatilidad  4h 275→20 · 2h 280→12 · 1h 236→9 · 30min 48→1 · 15min 19→2\n    calendario   4h 326→18 · 2h 120→4 · 1h 371→12 · 30min 20→0 · 15min 14→0\n    intradia     4h 35→1 · 2h 35→1 · 1h 501→10 · 30min 182→1 · 15min 50→0\n    liquidez     4h 14→0 · 2h 35→0 · 1h 406→5 · 30min 89→2 · 15min 120→0\n    ruptura      4h 144→15 · 2h 79→10 · 1h 89→3 · 30min 27→0 · 15min 10→0\n    otros        4h 15→0 · 2h 4→0 · 1h 41→2 · 30min 6→0 · 15min 3→0\n  Celdas más probadas — envíos→aprobadas; dónde mueren (% de los envíos)\n    pares 2h par:fx/fx         517→10         coder 1 · optimizador 29 · evaluación 68\n    pares 4h par:fx/fx         477→11         coder 1 · optimizador 40 · evaluación 56\n    pares 1h par:fx/fx         412→2          coder 2 · optimizador 32 · evaluación 65\n    pares 1h par:acc/acc       233→16         coder 5 · optimizador 22 · evaluación 66\n    tendencia 4h xauusd        155→44         coder 1 · optimizador 25 · evaluación 46\n    pares 4h par:idx/idx       120→0          coder 3 · optimizador 13 · evaluación 83\n    pares 1h par:idx/idx       112→0          coder 5 · optimizador 21 · evaluación 73\n    pares 1h par:cri/cri       94→0           coder 0 · optimizador 65 · evaluación 35\n    pares 30min par:fx/fx      93→0           coder 1 · optimizador 47 · evaluación 52\n    primas 1h sp500            74→4           coder 8 · optimizador 35 · evaluación 51\n    pares 4h par:ene/ene       68→0           coder 3 · optimizador 43 · evaluación 54\n    intradia 1h xauusd         65→1           coder 12 · optimizador 29 · evaluación 57\n    calendario 4h xauusd       64→0           coder 6 · optimizador 36 · evaluación 58\n    tendencia 4h xtiusd        63→1           coder 0 · optimizador 29 · evaluación 70\n    pares 2h par:idx/idx       62→0           coder 0 · optimizador 11 · evaluación 89\n    pares 1h par:ene/ene       59→0           coder 14 · optimizador 34 · evaluación 53\n    volatilidad 4h xauusd      59→3           coder 7 · optimizador 29 · evaluación 59\n    calendario 1h sp500        57→2           coder 18 · optimizador 28 · evaluación 51\n    primas 1h xauusd           57→12          coder 5 · optimizador 16 · evaluación 58\n    pares 30min par:ene/ene    55→0           coder 18 · optimizador 33 · evaluación 49\n  Poco o nada explorado (<= 4 envíos)\n    15min: aapl, jpm, msft, nzdusd, uk100, us30, xbrusd, amzn, ...\n    30min: bnbusd, msft, uk100, eurjpy, ltcusd, aapl, us30, usdcad, ...\n    1h: bnbusd\n    2h: aapl, adausd, bnbusd, jpm, msft, nvda, solusd, tsla, ...\n    4h: aapl, adausd, amzn, bnbusd, jpm, ltcusd, nvda, qqq, ...\nLéelo como un mapa: muchos envíos y ninguna aprobada es terreno estéril salvo razón nueva; sin explorar es una apuesta con información cero.",
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En xauusd y ndx 2h-4h, las rupturas con filtro escalar añadido (toques previos al nivel, fracción del canal, rechazo de la sesión previa) no aportan selección: el óptimo huye al extremo laxo y lo medido vuelve a ser el quiebre desnudo, con DSR 0.39-0.48 tras 25 ensayos.",
+      "scope": {
+        "symbol": "xauusd",
+        "timeframe": "2h"
+      },
+      "n_support": 3,
+      "n_contradict": 12,
+      "session_added": 2
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En msft y amzn 15min, la prima nocturna condicionada (presión vendedora o ausencia de información en el cierre) no sobrevive al coste: los costes se llevan 20-26% del bruto por operación y el Sharpe 1.26-1.47 cae a DSR 0.24-0.73 tras 25 ensayos.",
+      "scope": {
+        "symbol": "msft",
+        "timeframe": "15min"
+      },
+      "n_support": 3,
+      "n_contradict": 0,
+      "session_added": 2
+    },
+    {
+      "kind": "design",
+      "pattern": "En msft, amzn y jpm 15min, los carry de flujo obligado del tramo de cierre (indexado, ETF apalancados, provisión de liquidez) no llegan a medirse: exigen condiciones de sesión en curso que se contradicen y la señal nunca dispara, o introducen datos futuros.",
+      "scope": {
+        "symbol": "msft",
+        "timeframe": "15min"
+      },
+      "n_support": 3,
+      "n_contradict": 0,
+      "session_added": 2
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En ndx y btcusd 4h, el seguimiento de tendencia solo-largo con filtro de proximidad al máximo o pendiente de media mide beta del tramo: meseta 100% con DSR 0.88-0.98 indica que ningún eje discrimina porque el ancho del filtro converge al valor más laxo.",
+      "scope": {
+        "symbol": "ndx",
+        "timeframe": "4h"
+      },
+      "n_support": 2,
+      "n_contradict": 23,
+      "session_added": 2
+    }
+  ],
+  "admitidas": [
+    {
+      "kind": "sterile",
+      "pattern": "En xauusd y ndx 2h-4h, las rupturas con filtro escalar añadido (toques previos al nivel, fracción del canal, rechazo de la sesión previa) no aportan selección: el óptimo huye al extremo laxo y lo medido vuelve a ser el quiebre desnudo, con DSR 0.39-0.48 tras 25 ensayos.",
+      "scope": {
+        "symbol": "xauusd",
+        "timeframe": "2h"
+      },
+      "n_support": 3,
+      "n_contradict": 12,
+      "session_added": 2
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En msft y amzn 15min, la prima nocturna condicionada (presión vendedora o ausencia de información en el cierre) no sobrevive al coste: los costes se llevan 20-26% del bruto por operación y el Sharpe 1.26-1.47 cae a DSR 0.24-0.73 tras 25 ensayos.",
+      "scope": {
+        "symbol": "msft",
+        "timeframe": "15min"
+      },
+      "n_support": 3,
+      "n_contradict": 0,
+      "session_added": 2
+    },
+    {
+      "kind": "design",
+      "pattern": "En msft, amzn y jpm 15min, los carry de flujo obligado del tramo de cierre (indexado, ETF apalancados, provisión de liquidez) no llegan a medirse: exigen condiciones de sesión en curso que se contradicen y la señal nunca dispara, o introducen datos futuros.",
+      "scope": {
+        "symbol": "msft",
+        "timeframe": "15min"
+      },
+      "n_support": 3,
+      "n_contradict": 0,
+      "session_added": 2
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En ndx y btcusd 4h, el seguimiento de tendencia solo-largo con filtro de proximidad al máximo o pendiente de media mide beta del tramo: meseta 100% con DSR 0.88-0.98 indica que ningún eje discrimina porque el ancho del filtro converge al valor más laxo.",
+      "scope": {
+        "symbol": "ndx",
+        "timeframe": "4h"
+      },
+      "n_support": 2,
+      "n_contradict": 23,
+      "session_added": 2
+    }
+  ],
+  "desalojadas": [
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En gdaxi 1h, las construcciones de calendario sobre cortes de baja frecuencia (reapertura del lunes, fin de mes, sesión asiática previa) no sobreviven: el corte deja menos de 50 operaciones o un desplazamiento de pocos ticks frente al spread, con 94-175 operaciones fallidas.",
+        "scope": {
+          "symbol": "gdaxi",
+          "timeframe": "1h"
+        },
+        "n_support": 3,
+        "n_contradict": 9,
+        "session_added": 15
+      },
+      "motivo": "dormida"
+    },
+    {
+      "regla": {
+        "kind": "design",
+        "pattern": "En gdaxi 1h, cualquier construcción anclada al cierre o cierre extremo de la sesión europea (reversión intradía, compra del cierre débil, fade de contracción) no acota: el óptimo de hora_cierre/hold_bars se escapa del límite y ninguna de 24 configuraciones es rentable.",
+        "scope": {
+          "symbol": "gdaxi",
+          "timeframe": "1h"
+        },
+        "n_support": 3,
+        "n_contradict": 9,
+        "session_added": 17
+      },
+      "motivo": "dormida"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En gdaxi 1h, la prima overnight (compra del cierre de contado europeo y venta en la reapertura) no sobrevive pese a 96-842 operaciones ni acota: el futuro nocturno cotiza en continuo, así que la prima ya está en precio y el óptimo de session_start_hour se escapa del límite buscando muestra.",
+        "scope": {
+          "symbol": "gdaxi",
+          "timeframe": "1h"
+        },
+        "n_support": 5,
+        "n_contradict": 9,
+        "session_added": 74
+      },
+      "motivo": "dormida"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En gdaxi, ni225 y xauusd 1h-2h, los patrones de día de la semana aplicados a la prima overnight no producen configuraciones rentables ni estables: en 25 ensayos ninguna es rentable o solo 2-4 de 3-6 vecinos superan el piso, porque el corte por día parte la muestra sin aislar prima.",
+        "scope": {
+          "symbol": "gdaxi",
+          "timeframe": "1h"
+        },
+        "n_support": 5,
+        "n_contradict": 9,
+        "session_added": 74
+      },
+      "motivo": "dormida"
+    }
+  ],
+  "dormidas_vigentes": 29,
+  "reglas_en_memoria": 40
+}

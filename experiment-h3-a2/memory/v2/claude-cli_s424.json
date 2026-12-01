@@ -1,0 +1,117 @@
+{
+  "team": "claude-cli",
+  "session": 424,
+  "memory_mode": "v2",
+  "terreno": "MAPA DEL TERRENO (recuentos de lo que el equipo ya envió, hasta la sesión 423; no son órdenes)\n  Por familia y timeframe — envíos→aprobadas\n    pares        4h 735→14 · 2h 641→10 · 1h 981→18 · 30min 280→0 · 15min 87→0\n    reversion    4h 268→21 · 2h 226→6 · 1h 566→8 · 30min 141→2 · 15min 52→0\n    primas       4h 304→7 · 2h 178→5 · 1h 598→32 · 30min 15→1 · 15min 3→0\n    tendencia    4h 566→71 · 2h 164→21 · 1h 127→11 · 30min 22→0 · 15min 4→0\n    volatilidad  4h 281→20 · 2h 282→12 · 1h 236→9 · 30min 48→1 · 15min 22→2\n    calendario   4h 328→18 · 2h 122→4 · 1h 371→12 · 30min 20→0 · 15min 15→0\n    intradia     4h 35→1 · 2h 35→1 · 1h 510→11 · 30min 186→1 · 15min 50→0\n    liquidez     4h 16→0 · 2h 36→0 · 1h 426→5 · 30min 92→2 · 15min 126→0\n    ruptura      4h 147→16 · 2h 84→10 · 1h 89→3 · 30min 27→0 · 15min 6→0\n    otros        4h 15→0 · 2h 4→0 · 1h 42→2 · 30min 6→0 · 15min 3→0\n  Celdas más probadas — envíos→aprobadas; dónde mueren (% de los envíos)\n    pares 2h par:fx/fx         517→10         coder 1 · optimizador 29 · evaluación 68\n    pares 4h par:fx/fx         481→12         coder 1 · optimizador 40 · evaluación 56\n    pares 1h par:fx/fx         414→2          coder 2 · optimizador 32 · evaluación 65\n    pares 1h par:acc/acc       237→16         coder 5 · optimizador 22 · evaluación 67\n    tendencia 4h xauusd        152→43         coder 1 · optimizador 24 · evaluación 46\n    pares 4h par:idx/idx       120→0          coder 3 · optimizador 13 · evaluación 83\n    pares 1h par:idx/idx       113→0          coder 5 · optimizador 21 · evaluación 73\n    pares 1h par:cri/cri       95→0           coder 0 · optimizador 64 · evaluación 36\n    pares 30min par:fx/fx      93→0           coder 1 · optimizador 47 · evaluación 52\n    primas 1h sp500            74→4           coder 8 · optimizador 35 · evaluación 51\n    pares 4h par:ene/ene       69→0           coder 3 · optimizador 42 · evaluación 55\n    intradia 1h xauusd         67→1           coder 12 · optimizador 28 · evaluación 58\n    calendario 4h xauusd       65→0           coder 6 · optimizador 37 · evaluación 57\n    pares 2h par:idx/idx       63→0           coder 0 · optimizador 13 · evaluación 87\n    tendencia 4h xtiusd        63→1           coder 0 · optimizador 29 · evaluación 70\n    volatilidad 4h xauusd      60→3           coder 7 · optimizador 28 · evaluación 60\n    pares 1h par:ene/ene       59→0           coder 14 · optimizador 34 · evaluación 53\n    calendario 1h sp500        57→2           coder 18 · optimizador 28 · evaluación 51\n    primas 1h xauusd           56→12          coder 5 · optimizador 16 · evaluación 57\n    primas 4h audjpy           56→1           coder 2 · optimizador 21 · evaluación 75\n  Poco o nada explorado (<= 4 envíos)\n    15min: aapl, jpm, msft, nzdusd, uk100, amzn, ni225, tsla, ...\n    30min: bnbusd, uk100, ltcusd, msft, aapl, eurjpy, us30, usdcad, ...\n    1h: bnbusd\n    2h: aapl, adausd, bnbusd, msft, nvda, solusd, xrpusd, amzn, ...\n    4h: aapl, adausd, amzn, bnbusd, ltcusd, nvda, qqq, tsla, ...\nLéelo como un mapa: muchos envíos y ninguna aprobada es terreno estéril salvo razón nueva; sin explorar es una apuesta con información cero.",
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En uk100 30min y amzn 15min-2h, el carry de cinta tranquila y el momentum/ruptura intradía con 300-700 operaciones no dejan ventaja: el Sharpe de ajuste es alto pero los costes se llevan 15-21% del beneficio bruto por operación, así que la supuesta prima es fricción impaga.",
+      "scope": {
+        "symbol": "uk100",
+        "timeframe": "30min"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 424
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En ndx (2h y 4h), la ruptura de canal normalizada por rango verdadero y la reversión al pullback con 56-72 operaciones no sobreviven al sesgo de selección: Sharpe 0.98-1.04 se deflacta a DSR 0.64-0.69 tras 25 ensayos; la muestra no sostiene la búsqueda.",
+      "scope": {
+        "symbol": "ndx"
+      },
+      "n_support": 2,
+      "n_contradict": 61,
+      "session_added": 424
+    },
+    {
+      "kind": "design",
+      "pattern": "En btcusd (2h y 4h) y adausd 1h, no declarar en PARAM_SPACE parámetros de stop o permanencia mínima (stop_mult, salida_min_barras) ni pasar de 5: la salida son señales booleanas y el dimensionamiento no forma parte, así que no mueven ninguna entrada ni salida.",
+      "scope": {
+        "symbol": "btcusd"
+      },
+      "n_support": 5,
+      "n_contradict": 26,
+      "session_added": 424
+    }
+  ],
+  "admitidas": [
+    {
+      "kind": "sterile",
+      "pattern": "En uk100 30min y amzn 15min-2h, el carry de cinta tranquila y el momentum/ruptura intradía con 300-700 operaciones no dejan ventaja: el Sharpe de ajuste es alto pero los costes se llevan 15-21% del beneficio bruto por operación, así que la supuesta prima es fricción impaga.",
+      "scope": {
+        "symbol": "uk100",
+        "timeframe": "30min"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 424
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En ndx (2h y 4h), la ruptura de canal normalizada por rango verdadero y la reversión al pullback con 56-72 operaciones no sobreviven al sesgo de selección: Sharpe 0.98-1.04 se deflacta a DSR 0.64-0.69 tras 25 ensayos; la muestra no sostiene la búsqueda.",
+      "scope": {
+        "symbol": "ndx"
+      },
+      "n_support": 2,
+      "n_contradict": 61,
+      "session_added": 424
+    },
+    {
+      "kind": "design",
+      "pattern": "En btcusd (2h y 4h) y adausd 1h, no declarar en PARAM_SPACE parámetros de stop o permanencia mínima (stop_mult, salida_min_barras) ni pasar de 5: la salida son señales booleanas y el dimensionamiento no forma parte, así que no mueven ninguna entrada ni salida.",
+      "scope": {
+        "symbol": "btcusd"
+      },
+      "n_support": 5,
+      "n_contradict": 26,
+      "session_added": 424
+    }
+  ],
+  "desalojadas": [
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En btcusd (1h, 2h y 4h), los cortes de calendario cripto (funding de fin de semana, día de la semana, cascada de liquidaciones) no acotan: el mercado opera 24/7 sin cierre real, así que el corte solo parte la muestra y deja <50 operaciones o 5-7 de 9 vecinos sobre el piso.",
+        "scope": {
+          "symbol": "btcusd"
+        },
+        "n_support": 4,
+        "n_contradict": 26,
+        "session_added": 301
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "design",
+        "pattern": "La ruptura de volatilidad y la continuación de rango en xauusd 1h son inestables: el óptimo depende del umbral exacto de expansión y solo 2-3 de 6 vecinos superan el piso, señal de sobreajuste al parámetro, no de un efecto real.",
+        "scope": {
+          "symbol": "xauusd",
+          "timeframe": "1h"
+        },
+        "n_support": 3,
+        "n_contradict": 19,
+        "session_added": 9
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En xauusd 1h, los patrones intradía anclados a una sesión (primera hora europea, arrastre americano, sobreextensión en ventana horaria) no sobreviven: con 243-335 operaciones el desplazamiento por hora es de ticks, o las condiciones combinadas se contradicen y la señal nunca dispara.",
+        "scope": {
+          "symbol": "xauusd",
+          "timeframe": "1h"
+        },
+        "n_support": 4,
+        "n_contradict": 19,
+        "session_added": 45
+      },
+      "motivo": "neta"
+    }
+  ],
+  "dormidas_vigentes": 1,
+  "reglas_en_memoria": 40
+}

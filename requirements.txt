@@ -1,0 +1,27 @@
+# Versiones con las que se corrió el experimento (Python 3.12).
+
+# Datos y análisis
+pandas==3.0.5
+numpy==2.5.2
+pyarrow==25.0.1
+scipy==1.18.0
+scikit-learn==1.9.0
+matplotlib==3.11.1
+pydantic==2.13.4
+python-dotenv==1.2.3
+
+# Laboratorio de validación
+vectorbt==1.1.0
+optuna==4.9.0
+
+# Clientes de modelos de lenguaje (el experimento llamó a Claude por el CLI de Claude Code 2.1)
+anthropic==1.0.0
+openai==3.3.1
+
+# Mesa autónoma: servidor MCP con las herramientas del laboratorio
+mcp==2.2.0
+uvicorn==0.52.4
+anyio==4.14.2
+
+# Verificación de las aprobadas en MetaTrader 5 (solo Windows)
+MetaTrader5==5.0.6147; sys_platform == "win32"

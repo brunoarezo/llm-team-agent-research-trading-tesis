@@ -1,0 +1,372 @@
+{
+  "team": "claude-mesa",
+  "session": 14,
+  "memory_mode": "v2",
+  "terreno": "MAPA DEL TERRENO (recuentos de lo ya enviado: el equipo de control hasta su sesión 416, más las sesiones propias hasta la 13; no son órdenes)\n  Por familia y timeframe — envíos→aprobadas\n    pares        4h 728→13 · 2h 642→10 · 1h 974→18 · 30min 279→0 · 15min 86→0\n    reversion    4h 338→41 · 2h 233→6 · 1h 565→8 · 30min 140→2 · 15min 52→0\n    primas       4h 301→7 · 2h 177→4 · 1h 598→35 · 30min 13→1 · 15min 11→0\n    tendencia    4h 617→84 · 2h 171→21 · 1h 125→12 · 30min 22→0 · 15min 9→1\n    volatilidad  4h 281→20 · 2h 280→12 · 1h 237→9 · 30min 48→1 · 15min 19→2\n    calendario   4h 327→18 · 2h 120→4 · 1h 371→12 · 30min 20→0 · 15min 14→0\n    intradia     4h 41→3 · 2h 37→1 · 1h 501→10 · 30min 182→1 · 15min 50→0\n    liquidez     4h 14→0 · 2h 35→0 · 1h 406→5 · 30min 89→2 · 15min 120→0\n    ruptura      4h 186→25 · 2h 93→11 · 1h 92→3 · 30min 27→0 · 15min 10→0\n    otros        4h 15→0 · 2h 4→0 · 1h 41→2 · 30min 6→0 · 15min 3→0\n  Celdas más probadas — envíos→aprobadas; dónde mueren (% de los envíos)\n    pares 2h par:fx/fx         519→10         coder 1 · optimizador 29 · evaluación 68\n    pares 4h par:fx/fx         477→11         coder 1 · optimizador 40 · evaluación 56\n    pares 1h par:fx/fx         412→2          coder 2 · optimizador 32 · evaluación 65\n    pares 1h par:acc/acc       234→16         coder 5 · optimizador 22 · evaluación 66\n    tendencia 4h xauusd        182→52         coder 2 · optimizador 23 · evaluación 46\n    pares 4h par:idx/idx       120→0          coder 3 · optimizador 13 · evaluación 83\n    pares 1h par:idx/idx       112→0          coder 5 · optimizador 21 · evaluación 73\n    pares 1h par:cri/cri       94→0           coder 0 · optimizador 65 · evaluación 35\n    pares 30min par:fx/fx      93→0           coder 1 · optimizador 47 · evaluación 52\n    primas 1h sp500            74→4           coder 8 · optimizador 35 · evaluación 51\n    ruptura 4h xauusd          74→20          coder 3 · optimizador 32 · evaluación 38\n    pares 4h par:ene/ene       68→0           coder 3 · optimizador 43 · evaluación 54\n    reversion 4h ndx           66→27          coder 2 · optimizador 12 · evaluación 45\n    intradia 1h xauusd         65→1           coder 12 · optimizador 29 · evaluación 57\n    calendario 4h xauusd       64→0           coder 6 · optimizador 36 · evaluación 58\n    primas 1h xauusd           63→14          coder 5 · optimizador 17 · evaluación 56\n    tendencia 4h xtiusd        63→1           coder 0 · optimizador 29 · evaluación 70\n    pares 2h par:idx/idx       62→0           coder 0 · optimizador 11 · evaluación 89\n    volatilidad 4h xauusd      60→3           coder 7 · optimizador 30 · evaluación 58\n    pares 1h par:ene/ene       59→0           coder 14 · optimizador 34 · evaluación 53\n  Poco o nada explorado (<= 4 envíos)\n    15min: aapl, nzdusd, uk100, us30, xbrusd, audusd, jpm, ni225, ...\n    30min: bnbusd, msft, uk100, eurjpy, ltcusd, aapl, us30, usdcad, ...\n    1h: bnbusd\n    2h: adausd, bnbusd, aapl, jpm, ltcusd, msft, tsla, nvda, ...\n    4h: adausd, bnbusd, solusd, jpm, ltcusd, xrpusd, aapl, msft, ...\nLéelo como un mapa: muchos envíos y ninguna aprobada es terreno estéril salvo razón nueva; sin explorar es una apuesta con información cero.",
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En sp500 4h, declarar el disparador como estadístico de orden (máximo ordinal de mechas o cierres) con la posición expresada en conteo absoluto sobre una ventana cuya longitud también se optimiza acopla laxitud y tamaño: el óptimo huye fuera del tope del grid y el rango queda mal especificado.",
+      "scope": {
+        "symbol": "sp500",
+        "timeframe": "4h"
+      },
+      "n_support": 3,
+      "n_contradict": 29,
+      "session_added": 14
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En ndx 2h-4h, el canal/techo por estadístico de orden sin filtros (umbral anidado, salida simétrica, ciclo constante) muere en evaluación aunque el óptimo sea interior y el DSR llegue a 0.84-0.86: con meseta 100% el ordinal solo reetiqueta la deriva larga del índice.",
+      "scope": {
+        "symbol": "ndx",
+        "timeframe": "2h"
+      },
+      "n_support": 1,
+      "n_contradict": 21,
+      "session_added": 14
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En btcusd 2h, la tendencia solo-largo con entrada por cuantil de fracción fija sobre cierres no discrimina: el umbral dispara una fracción constante de barras sea cual sea la ventana, la ocupación llena el tramo (meseta 100%, DSR 0.99) y lo medido es la deriva, no el disparador.",
+      "scope": {
+        "symbol": "btcusd",
+        "timeframe": "2h"
+      },
+      "n_support": 1,
+      "n_contradict": 5,
+      "session_added": 14
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En ndx 4h, la reversión definida como banda acotada por arriba y por abajo del residuo contra su propia media, sin exigir primer cruce, no añade entradas al margen: el parámetro reasigna la entrada a otra barra del mismo episodio y 3 de 6 vecinos caen bajo el piso.",
+      "scope": {
+        "symbol": "ndx",
+        "timeframe": "4h"
+      },
+      "n_support": 2,
+      "n_contradict": 38,
+      "session_added": 14
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En msft 2h, las rupturas del máximo de n sesiones de bróker ya cerradas no definen región robusta: la jornada de la megacap da pocos niveles independientes, el óptimo es un pico y siempre un vecino de 4 cae bajo el piso sin que refinar la grilla lo ensanche.",
+      "scope": {
+        "symbol": "msft",
+        "timeframe": "2h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 14
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En audjpy 2h, la ruptura del techo rodante del cruce de financiación no sobrevive al sesgo de selección: acelerar la salida multiplica las operaciones a 189 y los costes se llevan 20% del bruto, y con salida lenta el Sharpe 0.80 no pasa de DSR 0.70-0.75 tras 25 ensayos.",
+      "scope": {
+        "symbol": "audjpy",
+        "timeframe": "2h"
+      },
+      "n_support": 2,
+      "n_contradict": 0,
+      "session_added": 14
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En jpm 2h, el solo-largo por acumulación en máximo de ventana con filtro de distancia al nivel mide la deriva de la megacap bancaria: Sharpe 1.81 colapsa a DSR 0.43 tras 25 ensayos porque el filtro no selecciona y queda el estado de precio desnudo.",
+      "scope": {
+        "symbol": "jpm",
+        "timeframe": "2h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 14
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En nzdusd 4h, medir la compresión previa por rango ordinal en vez de por dispersión escalada no estabiliza la ruptura de volatilidad: la meseta cae a 12% y 2 de 8 vecinos quedan bajo el piso porque el ordinal no distingue compresión real de ventana estrecha.",
+      "scope": {
+        "symbol": "nzdusd",
+        "timeframe": "4h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 14
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En eurusd 4h, la conquista del máximo ordinal de mechas no deja ninguna configuración rentable (0% de meseta en 23 con muestra): la mecha del par más líquido es ruido de ejecución y el nivel que marca no sobrevive al doble cruce.",
+      "scope": {
+        "symbol": "eurusd",
+        "timeframe": "4h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 14
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En ndx 1h, la prima nocturna construida como tramo sin contado comprado al creador de mercado cae en evaluación pese a 379 operaciones y meseta 100%: Sharpe 1.06 baja a DSR 0.82 porque la meseta plena indica que el disparador no condiciona nada y solo se mide el hueco.",
+      "scope": {
+        "symbol": "ndx",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 15,
+      "session_added": 14
+    }
+  ],
+  "admitidas": [
+    {
+      "kind": "sterile",
+      "pattern": "En sp500 4h, declarar el disparador como estadístico de orden (máximo ordinal de mechas o cierres) con la posición expresada en conteo absoluto sobre una ventana cuya longitud también se optimiza acopla laxitud y tamaño: el óptimo huye fuera del tope del grid y el rango queda mal especificado.",
+      "scope": {
+        "symbol": "sp500",
+        "timeframe": "4h"
+      },
+      "n_support": 3,
+      "n_contradict": 29,
+      "session_added": 14
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En ndx 2h-4h, el canal/techo por estadístico de orden sin filtros (umbral anidado, salida simétrica, ciclo constante) muere en evaluación aunque el óptimo sea interior y el DSR llegue a 0.84-0.86: con meseta 100% el ordinal solo reetiqueta la deriva larga del índice.",
+      "scope": {
+        "symbol": "ndx",
+        "timeframe": "2h"
+      },
+      "n_support": 1,
+      "n_contradict": 21,
+      "session_added": 14
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En btcusd 2h, la tendencia solo-largo con entrada por cuantil de fracción fija sobre cierres no discrimina: el umbral dispara una fracción constante de barras sea cual sea la ventana, la ocupación llena el tramo (meseta 100%, DSR 0.99) y lo medido es la deriva, no el disparador.",
+      "scope": {
+        "symbol": "btcusd",
+        "timeframe": "2h"
+      },
+      "n_support": 1,
+      "n_contradict": 5,
+      "session_added": 14
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En ndx 4h, la reversión definida como banda acotada por arriba y por abajo del residuo contra su propia media, sin exigir primer cruce, no añade entradas al margen: el parámetro reasigna la entrada a otra barra del mismo episodio y 3 de 6 vecinos caen bajo el piso.",
+      "scope": {
+        "symbol": "ndx",
+        "timeframe": "4h"
+      },
+      "n_support": 2,
+      "n_contradict": 38,
+      "session_added": 14
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En msft 2h, las rupturas del máximo de n sesiones de bróker ya cerradas no definen región robusta: la jornada de la megacap da pocos niveles independientes, el óptimo es un pico y siempre un vecino de 4 cae bajo el piso sin que refinar la grilla lo ensanche.",
+      "scope": {
+        "symbol": "msft",
+        "timeframe": "2h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 14
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En audjpy 2h, la ruptura del techo rodante del cruce de financiación no sobrevive al sesgo de selección: acelerar la salida multiplica las operaciones a 189 y los costes se llevan 20% del bruto, y con salida lenta el Sharpe 0.80 no pasa de DSR 0.70-0.75 tras 25 ensayos.",
+      "scope": {
+        "symbol": "audjpy",
+        "timeframe": "2h"
+      },
+      "n_support": 2,
+      "n_contradict": 0,
+      "session_added": 14
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En jpm 2h, el solo-largo por acumulación en máximo de ventana con filtro de distancia al nivel mide la deriva de la megacap bancaria: Sharpe 1.81 colapsa a DSR 0.43 tras 25 ensayos porque el filtro no selecciona y queda el estado de precio desnudo.",
+      "scope": {
+        "symbol": "jpm",
+        "timeframe": "2h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 14
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En nzdusd 4h, medir la compresión previa por rango ordinal en vez de por dispersión escalada no estabiliza la ruptura de volatilidad: la meseta cae a 12% y 2 de 8 vecinos quedan bajo el piso porque el ordinal no distingue compresión real de ventana estrecha.",
+      "scope": {
+        "symbol": "nzdusd",
+        "timeframe": "4h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 14
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En eurusd 4h, la conquista del máximo ordinal de mechas no deja ninguna configuración rentable (0% de meseta en 23 con muestra): la mecha del par más líquido es ruido de ejecución y el nivel que marca no sobrevive al doble cruce.",
+      "scope": {
+        "symbol": "eurusd",
+        "timeframe": "4h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 14
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En ndx 1h, la prima nocturna construida como tramo sin contado comprado al creador de mercado cae en evaluación pese a 379 operaciones y meseta 100%: Sharpe 1.06 baja a DSR 0.82 porque la meseta plena indica que el disparador no condiciona nada y solo se mide el hueco.",
+      "scope": {
+        "symbol": "ndx",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 15,
+      "session_added": 14
+    }
+  ],
+  "desalojadas": [
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En uk100 1h, la provisión de liquidez al desplome intradía (compra de capitulación o cierre extremo) no sobrevive: el índice de menor capitalización tiene spread ancho y el rebote tras la caída no cubre el doble cruce; 25 configuraciones sin rentabilidad y 65 operaciones caídas en evaluación.",
+        "scope": {
+          "symbol": "uk100",
+          "timeframe": "1h"
+        },
+        "n_support": 3,
+        "n_contradict": 0,
+        "session_added": 334
+      },
+      "motivo": "dormida"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En jpm 1h, la prima de liquidez/iliquidez anclada al cierre de subasta o al desplome intradía no sobrevive: el libro de la megacap bancaria absorbe el desequilibrio en la propia subasta, la señal nunca dispara o solo 7 de 10 vecinos superan el piso.",
+        "scope": {
+          "symbol": "jpm",
+          "timeframe": "1h"
+        },
+        "n_support": 3,
+        "n_contradict": 0,
+        "session_added": 337
+      },
+      "motivo": "dormida"
+    },
+    {
+      "regla": {
+        "kind": "design",
+        "pattern": "En solusd 15min, las construcciones sobre liquidación forzada (provisión de liquidez, rebote de reversión, ruptura de volatilidad) no disparan o caen en evaluación: la cascada exige condiciones simultáneas de volumen y caída que se contradicen en el timeframe.",
+        "scope": {
+          "symbol": "solusd",
+          "timeframe": "15min"
+        },
+        "n_support": 3,
+        "n_contradict": 0,
+        "session_added": 337
+      },
+      "motivo": "dormida"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En adausd (15min y 1h), la prima de iliquidez por ventana de calendario (mediodía americano, madrugada europea, hueco de fin de semana) no sobrevive: la altcoin cotiza 24/7 sin cierre, el corte solo parte la muestra y en 19-23 configuraciones ninguna es rentable.",
+        "scope": {
+          "symbol": "adausd",
+          "timeframe": "15min"
+        },
+        "n_support": 3,
+        "n_contradict": 0,
+        "session_added": 370
+      },
+      "motivo": "dormida"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En qqq 1h, las construcciones de prima/provisión de liquidez ancladas a la apertura, el cierre de subasta o la reposición de inventario no sobreviven: el ETF replica un futuro continuo, el corte horario deja <50 operaciones en 25 ensayos o la condición de sesión en curso introduce datos futuros.",
+        "scope": {
+          "symbol": "qqq",
+          "timeframe": "1h"
+        },
+        "n_support": 3,
+        "n_contradict": 0,
+        "session_added": 407
+      },
+      "motivo": "dormida"
+    },
+    {
+      "regla": {
+        "kind": "design",
+        "pattern": "Condicionar la entrada a agregados de sesión (retorno, volumen, tics, cierre extremo) sobre la sesión en curso genera señal que nunca dispara, datos futuros o tipos no booleanos: cerrar la sesión previa y materializar la condición antes de combinarla.",
+        "scope": {
+          "timeframe": "1h"
+        },
+        "n_support": 11,
+        "n_contradict": 113,
+        "session_added": 12
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "design",
+        "pattern": "En ndx y xauusd 2h-4h, las rupturas y reconquistas de canal con rotación alta (>300 operaciones en el tramo) caen en evaluación porque los costes se llevan 10-14% del bruto por operación: el edge por operación no cubre la ida y vuelta aunque el Sharpe ajustado pase de 1.2.",
+        "scope": {
+          "symbol": "ndx"
+        },
+        "n_support": 2,
+        "n_contradict": 76,
+        "session_added": 3
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "design",
+        "pattern": "En xauusd 4h, añadir a la ruptura del techo un atributo del nivel mismo (edad de la barra que lo imprimió, compresión previa, máximo de cierres de la jornada) no selecciona: queda el quiebre desnudo con DSR 0.60-0.76 tras 25 ensayos y 2 de 6 vecinos bajo el piso.",
+        "scope": {
+          "symbol": "xauusd",
+          "timeframe": "4h"
+        },
+        "n_support": 4,
+        "n_contradict": 78,
+        "session_added": 7
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "design",
+        "pattern": "En xauusd 4h, exigir una pausa o ausencia de retroceso deduciéndola de la propia condición de ruptura (segunda conquista del techo de cierres sin devolución intermedia) deja el ancla colapsada en la barra mínima: el filtro no selecciona nada y el parámetro de espera queda inerte.",
+        "scope": {
+          "symbol": "xauusd",
+          "timeframe": "4h"
+        },
+        "n_support": 5,
+        "n_contradict": 78,
+        "session_added": 6
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En xauusd 4h, el acuerdo entre medias o horizontes geométricos solapados no añade información sobre el horizonte corto que lo domina: con umbral exigente no hay muestra y con umbral laxo el Sharpe 1.0-1.5 cae a DSR 0.71-0.79 y los costes se llevan 4-11% del bruto.",
+        "scope": {
+          "symbol": "xauusd",
+          "timeframe": "4h"
+        },
+        "n_support": 5,
+        "n_contradict": 78,
+        "session_added": 10
+      },
+      "motivo": "neta"
+    }
+  ],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

@@ -1,0 +1,12 @@
+== 1. Descomposición por celda (xauusd, btcusd y ndx a 4h) ==
+mesa: envíos a las celdas 348/690 (50.4%); tasa dentro 29.0%, fuera 8.2%
+control: envíos a las celdas 35/689 (5.1%); tasa dentro 22.9%, fuera 3.2%
+  dentro de las celdas: OR=1.38 p=0.557
+  fuera de las celdas: OR=2.69 p=0.000995
+  tasa que tendría el control con el reparto de la mesa: 13.1% -> el reparto explica 62% de la brecha
+  historia del control hasta S0 (sesión 416): celdas 94/532 (17.7%), resto 254/8962 (2.8%)
+
+== 2. Número efectivo de estrategias independientes ==
+== 3. Contra comprar y mantener y contra la referencia sin habilidad ==
+mesa: N=129, N efectivo=13.9; tiempo en mercado mediano 0.23; Sharpe OOS > comprar y mantener 33%; > referencia sin habilidad 99% (exceso mediano 0.53)
+control: N=29, N efectivo=14.6; tiempo en mercado mediano 0.20; Sharpe OOS > comprar y mantener 38%; > referencia sin habilidad 100% (exceso mediano 0.56)

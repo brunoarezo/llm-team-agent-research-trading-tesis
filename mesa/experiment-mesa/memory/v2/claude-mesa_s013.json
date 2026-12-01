@@ -1,0 +1,122 @@
+{
+  "team": "claude-mesa",
+  "session": 13,
+  "memory_mode": "v2",
+  "terreno": "MAPA DEL TERRENO (recuentos de lo ya enviado: el equipo de control hasta su sesión 416, más las sesiones propias hasta la 12; no son órdenes)\n  Por familia y timeframe — envíos→aprobadas\n    pares        4h 728→13 · 2h 640→10 · 1h 973→18 · 30min 279→0 · 15min 86→0\n    reversion    4h 331→40 · 2h 233→6 · 1h 564→8 · 30min 140→2 · 15min 52→0\n    primas       4h 301→7 · 2h 177→4 · 1h 598→35 · 30min 13→1 · 15min 11→0\n    tendencia    4h 614→84 · 2h 170→21 · 1h 125→12 · 30min 22→0 · 15min 9→1\n    volatilidad  4h 280→20 · 2h 280→12 · 1h 237→9 · 30min 48→1 · 15min 19→2\n    calendario   4h 327→18 · 2h 120→4 · 1h 371→12 · 30min 20→0 · 15min 14→0\n    intradia     4h 41→3 · 2h 37→1 · 1h 501→10 · 30min 182→1 · 15min 50→0\n    liquidez     4h 14→0 · 2h 35→0 · 1h 406→5 · 30min 89→2 · 15min 120→0\n    ruptura      4h 182→25 · 2h 90→11 · 1h 92→3 · 30min 27→0 · 15min 10→0\n    otros        4h 15→0 · 2h 4→0 · 1h 41→2 · 30min 6→0 · 15min 3→0\n  Celdas más probadas — envíos→aprobadas; dónde mueren (% de los envíos)\n    pares 2h par:fx/fx         517→10         coder 1 · optimizador 29 · evaluación 68\n    pares 4h par:fx/fx         477→11         coder 1 · optimizador 40 · evaluación 56\n    pares 1h par:fx/fx         412→2          coder 2 · optimizador 32 · evaluación 65\n    pares 1h par:acc/acc       233→16         coder 5 · optimizador 22 · evaluación 66\n    tendencia 4h xauusd        181→52         coder 2 · optimizador 23 · evaluación 46\n    pares 4h par:idx/idx       120→0          coder 3 · optimizador 13 · evaluación 83\n    pares 1h par:idx/idx       112→0          coder 5 · optimizador 21 · evaluación 73\n    pares 1h par:cri/cri       94→0           coder 0 · optimizador 65 · evaluación 35\n    pares 30min par:fx/fx      93→0           coder 1 · optimizador 47 · evaluación 52\n    primas 1h sp500            74→4           coder 8 · optimizador 35 · evaluación 51\n    ruptura 4h xauusd          73→20          coder 3 · optimizador 33 · evaluación 37\n    pares 4h par:ene/ene       68→0           coder 3 · optimizador 43 · evaluación 54\n    intradia 1h xauusd         65→1           coder 12 · optimizador 29 · evaluación 57\n    calendario 4h xauusd       64→0           coder 6 · optimizador 36 · evaluación 58\n    primas 1h xauusd           63→14          coder 5 · optimizador 17 · evaluación 56\n    reversion 4h ndx           63→26          coder 2 · optimizador 13 · evaluación 44\n    tendencia 4h xtiusd        63→1           coder 0 · optimizador 29 · evaluación 70\n    pares 2h par:idx/idx       62→0           coder 0 · optimizador 11 · evaluación 89\n    volatilidad 4h xauusd      60→3           coder 7 · optimizador 30 · evaluación 58\n    pares 1h par:ene/ene       59→0           coder 14 · optimizador 34 · evaluación 53\n  Poco o nada explorado (<= 4 envíos)\n    15min: aapl, nzdusd, uk100, us30, xbrusd, audusd, jpm, ni225, ...\n    30min: bnbusd, msft, uk100, eurjpy, ltcusd, aapl, us30, usdcad, ...\n    1h: bnbusd\n    2h: adausd, bnbusd, aapl, jpm, ltcusd, msft, tsla, nvda, ...\n    4h: adausd, bnbusd, solusd, jpm, ltcusd, xrpusd, aapl, msft, ...\nLéelo como un mapa: muchos envíos y ninguna aprobada es terreno estéril salvo razón nueva; sin explorar es una apuesta con información cero.",
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En índices 4h fuera de ndx (gdaxi 1h, ni225 4h, us30 4h, sp500 4h), el reajuste diario obligado de los ETF apalancados da Sharpe de ajuste 0.89-1.25 y DSR 0.66-0.71: el flujo obligado escala con el tamaño absoluto del complejo, no con el índice.",
+      "scope": {
+        "symbol": "ni225",
+        "timeframe": "4h"
+      },
+      "n_support": 1,
+      "n_contradict": 5,
+      "session_added": 13
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En pares 1h-2h de alta correlación (msft-amzn, nzdusd-audusd, btcusd 2h), exigir divergencia grande y cierre rápido deja 62-176 operaciones con 27-30% del bruto comido por costes: el umbral que da bruto por operación vacía la muestra y el Sharpe 2.6 cae a DSR 0.68.",
+      "scope": {
+        "symbol": "msft-amzn",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 5,
+      "session_added": 13
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En breakout 2h-4h (gbpjpy, usdcad, nzdusd), declarar la tenencia (hold, w_in, n_dn) sin tope ligado al horizonte deja el óptimo fuera del borde o meseta 16-24%: el optimizador compra Sharpe alargando la posición y mide el tope de la rejilla.",
+      "scope": {
+        "symbol": "gbpjpy",
+        "timeframe": "2h"
+      },
+      "n_support": 2,
+      "n_contradict": 0,
+      "session_added": 13
+    }
+  ],
+  "admitidas": [
+    {
+      "kind": "sterile",
+      "pattern": "En índices 4h fuera de ndx (gdaxi 1h, ni225 4h, us30 4h, sp500 4h), el reajuste diario obligado de los ETF apalancados da Sharpe de ajuste 0.89-1.25 y DSR 0.66-0.71: el flujo obligado escala con el tamaño absoluto del complejo, no con el índice.",
+      "scope": {
+        "symbol": "ni225",
+        "timeframe": "4h"
+      },
+      "n_support": 1,
+      "n_contradict": 5,
+      "session_added": 13
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En pares 1h-2h de alta correlación (msft-amzn, nzdusd-audusd, btcusd 2h), exigir divergencia grande y cierre rápido deja 62-176 operaciones con 27-30% del bruto comido por costes: el umbral que da bruto por operación vacía la muestra y el Sharpe 2.6 cae a DSR 0.68.",
+      "scope": {
+        "symbol": "msft-amzn",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 5,
+      "session_added": 13
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En breakout 2h-4h (gbpjpy, usdcad, nzdusd), declarar la tenencia (hold, w_in, n_dn) sin tope ligado al horizonte deja el óptimo fuera del borde o meseta 16-24%: el optimizador compra Sharpe alargando la posición y mide el tope de la rejilla.",
+      "scope": {
+        "symbol": "gbpjpy",
+        "timeframe": "2h"
+      },
+      "n_support": 2,
+      "n_contradict": 0,
+      "session_added": 13
+    }
+  ],
+  "desalojadas": [
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En tsla 1h, la reversión intradía por contracción o expansión de actividad de tics (agotamiento vendedor, hueco de apertura, absorción) no sobrevive: el flujo de la megacap de mayor rotación prolonga el desequilibrio en vez de revertirlo, y con 99 operaciones cae en evaluación.",
+        "scope": {
+          "symbol": "tsla",
+          "timeframe": "1h"
+        },
+        "n_support": 4,
+        "n_contradict": 1,
+        "session_added": 318
+      },
+      "motivo": "dormida"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En btcusd-ethusd 1h, la reversión del spread por z-score no sobrevive en ninguna variante (dislocación, bases, capitalización): ambas cripto comparten el mismo beta de mercado y el residuo no cubre el doble spread; 23-25 configuraciones sin rentabilidad o sin 50 operaciones.",
+        "scope": {
+          "symbol": "btcusd-ethusd",
+          "timeframe": "1h"
+        },
+        "n_support": 3,
+        "n_contradict": 0,
+        "session_added": 319
+      },
+      "motivo": "dormida"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En qqq 1h, la prima overnight y de fin de semana (compra del cierre débil, venta en la apertura) no sobrevive ni es estable: con 1034 operaciones cae en evaluación y solo 5 de 7 vecinos superan el piso, porque el ETF replica un futuro que cotiza en continuo y el hueco ya está en precio.",
+        "scope": {
+          "symbol": "qqq",
+          "timeframe": "1h"
+        },
+        "n_support": 3,
+        "n_contradict": 0,
+        "session_added": 328
+      },
+      "motivo": "dormida"
+    }
+  ],
+  "dormidas_vigentes": 5,
+  "reglas_en_memoria": 40
+}

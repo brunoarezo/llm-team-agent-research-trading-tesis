@@ -1,0 +1,69 @@
+{
+  "n_estrategias": 5743,
+  "n_efectivo": {
+    "n": 5743,
+    "n_grupos_silueta": 1430,
+    "silueta": 0.08366334788010228,
+    "participacion_autovalores": 121.38457738056229
+  },
+  "varas": {
+    "t_bonferroni": 3.976523572274224,
+    "t_individual": 1.6448536269514729
+  },
+  "mezcla": {
+    "pi0": 0.5059113513202829,
+    "m": 0.7599696410229962,
+    "s": 0.8628412933376814
+  },
+  "por_brazo": [
+    {
+      "brazo": "control",
+      "solo_h1": false,
+      "aprobadas": 323,
+      "t_mediano": 1.826993447429341,
+      "pasan_t2": 125,
+      "pasan_bonferroni": 3,
+      "pasan_holm": 3,
+      "pasan_bhy": 4,
+      "reales_esperadas": 232.23834271638964,
+      "fraccion_real": 0.7190041570166862
+    },
+    {
+      "brazo": "control",
+      "solo_h1": true,
+      "aprobadas": 29,
+      "t_mediano": 1.7566180906069477,
+      "pasan_t2": 14,
+      "pasan_bonferroni": 1,
+      "pasan_holm": 1,
+      "pasan_bhy": 1,
+      "reales_esperadas": 20.46634713855584,
+      "fraccion_real": 0.7057361082260635
+    },
+    {
+      "brazo": "mesa",
+      "solo_h1": false,
+      "aprobadas": 10,
+      "t_mediano": 1.3479741113116521,
+      "pasan_t2": 4,
+      "pasan_bonferroni": 0,
+      "pasan_holm": 0,
+      "pasan_bhy": 0,
+      "reales_esperadas": 6.810579157898785,
+      "fraccion_real": 0.6810579157898785
+    },
+    {
+      "brazo": "mesa",
+      "solo_h1": true,
+      "aprobadas": 129,
+      "t_mediano": 2.0438996057584737,
+      "pasan_t2": 67,
+      "pasan_bonferroni": 1,
+      "pasan_holm": 1,
+      "pasan_bhy": 1,
+      "reales_esperadas": 97.59228046646072,
+      "fraccion_real": 0.756529305941556
+    }
+  ],
+  "prediccion": "Cada aprobada tiene una probabilidad p_real de Sharpe verdadero > 0; B2 contrasta la suma (reales esperadas) contra la cantidad de aprobadas con Sharpe hacia adelante > 0, y la correlaci\u00f3n entre p_real y el Sharpe hacia adelante."
+}

@@ -1,0 +1,120 @@
+{
+  "team": "claude-mesa",
+  "session": 6,
+  "memory_mode": "v2",
+  "terreno": "MAPA DEL TERRENO (recuentos de lo ya enviado: el equipo de control hasta su sesión 416, más las sesiones propias hasta la 5; no son órdenes)\n  Por familia y timeframe — envíos→aprobadas\n    pares        4h 728→13 · 2h 640→10 · 1h 973→18 · 30min 279→0 · 15min 86→0\n    reversion    4h 287→28 · 2h 228→6 · 1h 563→8 · 30min 140→2 · 15min 52→0\n    primas       4h 301→7 · 2h 177→4 · 1h 596→33 · 30min 13→1 · 15min 11→0\n    tendencia    4h 577→78 · 2h 169→21 · 1h 125→12 · 30min 22→0 · 15min 9→1\n    volatilidad  4h 279→20 · 2h 280→12 · 1h 237→9 · 30min 48→1 · 15min 19→2\n    calendario   4h 326→18 · 2h 120→4 · 1h 371→12 · 30min 20→0 · 15min 14→0\n    intradia     4h 35→1 · 2h 35→1 · 1h 501→10 · 30min 182→1 · 15min 50→0\n    liquidez     4h 14→0 · 2h 35→0 · 1h 406→5 · 30min 89→2 · 15min 120→0\n    ruptura      4h 159→20 · 2h 87→11 · 1h 89→3 · 30min 27→0 · 15min 10→0\n    otros        4h 15→0 · 2h 4→0 · 1h 41→2 · 30min 6→0 · 15min 3→0\n  Celdas más probadas — envíos→aprobadas; dónde mueren (% de los envíos)\n    pares 2h par:fx/fx         517→10         coder 1 · optimizador 29 · evaluación 68\n    pares 4h par:fx/fx         477→11         coder 1 · optimizador 40 · evaluación 56\n    pares 1h par:fx/fx         412→2          coder 2 · optimizador 32 · evaluación 65\n    pares 1h par:acc/acc       233→16         coder 5 · optimizador 22 · evaluación 66\n    tendencia 4h xauusd        165→50         coder 2 · optimizador 23 · evaluación 45\n    pares 4h par:idx/idx       120→0          coder 3 · optimizador 13 · evaluación 83\n    pares 1h par:idx/idx       112→0          coder 5 · optimizador 21 · evaluación 73\n    pares 1h par:cri/cri       94→0           coder 0 · optimizador 65 · evaluación 35\n    pares 30min par:fx/fx      93→0           coder 1 · optimizador 47 · evaluación 52\n    primas 1h sp500            74→4           coder 8 · optimizador 35 · evaluación 51\n    pares 4h par:ene/ene       68→0           coder 3 · optimizador 43 · evaluación 54\n    intradia 1h xauusd         65→1           coder 12 · optimizador 29 · evaluación 57\n    calendario 4h xauusd       64→0           coder 6 · optimizador 36 · evaluación 58\n    tendencia 4h xtiusd        63→1           coder 0 · optimizador 29 · evaluación 70\n    pares 2h par:idx/idx       62→0           coder 0 · optimizador 11 · evaluación 89\n    primas 1h xauusd           62→13          coder 5 · optimizador 18 · evaluación 56\n    volatilidad 4h xauusd      60→3           coder 7 · optimizador 30 · evaluación 58\n    pares 1h par:ene/ene       59→0           coder 14 · optimizador 34 · evaluación 53\n    ruptura 4h xauusd          59→15          coder 2 · optimizador 36 · evaluación 37\n    calendario 1h sp500        57→2           coder 18 · optimizador 28 · evaluación 51\n  Poco o nada explorado (<= 4 envíos)\n    15min: aapl, nzdusd, uk100, us30, xbrusd, audusd, jpm, ni225, ...\n    30min: bnbusd, msft, uk100, eurjpy, ltcusd, aapl, us30, usdcad, ...\n    1h: bnbusd\n    2h: adausd, bnbusd, jpm, solusd, xrpusd, aapl, ltcusd, msft, ...\n    4h: aapl, adausd, bnbusd, jpm, ltcusd, nvda, solusd, tsla, ...\nLéelo como un mapa: muchos envíos y ninguna aprobada es terreno estéril salvo razón nueva; sin explorar es una apuesta con información cero.",
+  "propuestas": [
+    {
+      "kind": "design",
+      "pattern": "En xauusd 4h, exigir una pausa o ausencia de retroceso deduciéndola de la propia condición de ruptura (segunda conquista del techo de cierres sin devolución intermedia) deja el ancla colapsada en la barra mínima: el filtro no selecciona nada y el parámetro de espera queda inerte.",
+      "scope": {
+        "symbol": "xauusd",
+        "timeframe": "4h"
+      },
+      "n_support": 5,
+      "n_contradict": 72,
+      "session_added": 6
+    },
+    {
+      "kind": "design",
+      "pattern": "En btcusd 4h, las barridas de mínimos que exigen en la misma entrada un extremo inferior y su recuperación completa sobre ventanas largas solapadas vacían el conjunto: o la señal nunca dispara, o lo que queda es tendencia genérica con DSR 0.76-0.88.",
+      "scope": {
+        "symbol": "btcusd",
+        "timeframe": "4h"
+      },
+      "n_support": 3,
+      "n_contradict": 16,
+      "session_added": 6
+    },
+    {
+      "kind": "design",
+      "pattern": "En 4h, declarar grillas de salida (hold_max, w_exit) sin presupuesto de ciclo empuja el óptimo fuera del tope en sp500, aapl y xauusd: el optimizador maximiza Sharpe alargando la tenencia sin término de muestra, y el tope del grid acaba siendo la variable medida.",
+      "scope": {
+        "symbol": "sp500",
+        "timeframe": "4h"
+      },
+      "n_support": 2,
+      "n_contradict": 28,
+      "session_added": 6
+    }
+  ],
+  "admitidas": [
+    {
+      "kind": "design",
+      "pattern": "En xauusd 4h, exigir una pausa o ausencia de retroceso deduciéndola de la propia condición de ruptura (segunda conquista del techo de cierres sin devolución intermedia) deja el ancla colapsada en la barra mínima: el filtro no selecciona nada y el parámetro de espera queda inerte.",
+      "scope": {
+        "symbol": "xauusd",
+        "timeframe": "4h"
+      },
+      "n_support": 5,
+      "n_contradict": 72,
+      "session_added": 6
+    },
+    {
+      "kind": "design",
+      "pattern": "En btcusd 4h, las barridas de mínimos que exigen en la misma entrada un extremo inferior y su recuperación completa sobre ventanas largas solapadas vacían el conjunto: o la señal nunca dispara, o lo que queda es tendencia genérica con DSR 0.76-0.88.",
+      "scope": {
+        "symbol": "btcusd",
+        "timeframe": "4h"
+      },
+      "n_support": 3,
+      "n_contradict": 16,
+      "session_added": 6
+    },
+    {
+      "kind": "design",
+      "pattern": "En 4h, declarar grillas de salida (hold_max, w_exit) sin presupuesto de ciclo empuja el óptimo fuera del tope en sp500, aapl y xauusd: el optimizador maximiza Sharpe alargando la tenencia sin término de muestra, y el tope del grid acaba siendo la variable medida.",
+      "scope": {
+        "symbol": "sp500",
+        "timeframe": "4h"
+      },
+      "n_support": 2,
+      "n_contradict": 28,
+      "session_added": 6
+    }
+  ],
+  "desalojadas": [
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En eurusd 1h, toda reversión intradía anclada a un corte de sesión (arranque de Londres, desplazamiento asiático, día de la semana) es inestable: solo 2-4 de 6-8 vecinos superan el piso porque el resultado cuelga de la hora exacta del corte, no de una prima real.",
+        "scope": {
+          "symbol": "eurusd",
+          "timeframe": "1h"
+        },
+        "n_support": 4,
+        "n_contradict": 1,
+        "session_added": 18
+      },
+      "motivo": "dormida"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En audusd-nzdusd (30min y 1h), la reversión del spread por z-score o volatilidad realizada no sobrevive pese a 228-463 operaciones: ambas antípodas comparten el mismo driver de materias primas y el residuo es menor que el doble spread de las dos patas.",
+        "scope": {
+          "symbol": "audusd-nzdusd"
+        },
+        "n_support": 3,
+        "n_contradict": 0,
+        "session_added": 20
+      },
+      "motivo": "dormida"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En gbpjpy (2h y 4h), tanto la reversión del cierre semanal como la ruptura de Donchian con filtro superior caen: el cruce alterna arrastre nocturno del yen y expansión de rango de la libra, así que el óptimo cuelga del umbral y solo 3-8 de 9-10 vecinos superan el piso.",
+        "scope": {
+          "symbol": "gbpjpy"
+        },
+        "n_support": 3,
+        "n_contradict": 0,
+        "session_added": 41
+      },
+      "motivo": "dormida"
+    }
+  ],
+  "dormidas_vigentes": 17,
+  "reglas_en_memoria": 40
+}

@@ -1,0 +1,118 @@
+{
+  "team": "claude-cli",
+  "session": 423,
+  "memory_mode": "v2",
+  "terreno": "MAPA DEL TERRENO (recuentos de lo que el equipo ya envió, hasta la sesión 422; no son órdenes)\n  Por familia y timeframe — envíos→aprobadas\n    pares        4h 740→14 · 2h 643→10 · 1h 982→18 · 30min 280→0 · 15min 88→0\n    reversion    4h 266→19 · 2h 226→6 · 1h 566→8 · 30min 142→2 · 15min 55→0\n    primas       4h 307→7 · 2h 178→5 · 1h 600→32 · 30min 13→1 · 15min 4→0\n    volatilidad  4h 284→20 · 2h 282→12 · 1h 237→9 · 30min 48→1 · 15min 19→2\n    tendencia    4h 558→70 · 2h 159→20 · 1h 124→11 · 30min 22→0 · 15min 4→0\n    calendario   4h 330→18 · 2h 122→4 · 1h 372→12 · 30min 20→0 · 15min 14→0\n    intradia     4h 35→1 · 2h 35→1 · 1h 514→12 · 30min 188→1 · 15min 50→0\n    liquidez     4h 17→0 · 2h 37→0 · 1h 427→5 · 30min 94→2 · 15min 127→0\n    ruptura      4h 143→15 · 2h 77→10 · 1h 90→3 · 30min 27→0 · 15min 6→0\n    otros        4h 15→0 · 2h 4→0 · 1h 41→2 · 30min 6→0 · 15min 3→0\n  Celdas más probadas — envíos→aprobadas; dónde mueren (% de los envíos)\n    pares 2h par:fx/fx         518→10         coder 1 · optimizador 29 · evaluación 69\n    pares 4h par:fx/fx         482→12         coder 1 · optimizador 40 · evaluación 56\n    pares 1h par:fx/fx         414→2          coder 2 · optimizador 32 · evaluación 65\n    pares 1h par:acc/acc       238→16         coder 5 · optimizador 21 · evaluación 67\n    tendencia 4h xauusd        153→43         coder 1 · optimizador 25 · evaluación 46\n    pares 4h par:idx/idx       122→0          coder 4 · optimizador 13 · evaluación 83\n    pares 1h par:idx/idx       113→0          coder 5 · optimizador 21 · evaluación 73\n    pares 1h par:cri/cri       95→0           coder 0 · optimizador 64 · evaluación 36\n    pares 30min par:fx/fx      93→0           coder 1 · optimizador 47 · evaluación 52\n    primas 1h sp500            75→4           coder 8 · optimizador 36 · evaluación 51\n    pares 4h par:ene/ene       69→0           coder 3 · optimizador 42 · evaluación 55\n    intradia 1h xauusd         67→1           coder 12 · optimizador 28 · evaluación 58\n    calendario 4h xauusd       66→0           coder 6 · optimizador 36 · evaluación 58\n    pares 2h par:idx/idx       63→0           coder 0 · optimizador 13 · evaluación 87\n    tendencia 4h xtiusd        63→1           coder 0 · optimizador 29 · evaluación 70\n    volatilidad 4h xauusd      61→3           coder 7 · optimizador 30 · evaluación 59\n    pares 1h par:ene/ene       59→0           coder 14 · optimizador 34 · evaluación 53\n    calendario 1h sp500        58→2           coder 17 · optimizador 29 · evaluación 50\n    primas 4h audjpy           57→1           coder 2 · optimizador 21 · evaluación 75\n    primas 1h xauusd           56→12          coder 5 · optimizador 16 · evaluación 57\n  Poco o nada explorado (<= 4 envíos)\n    15min: aapl, jpm, msft, nzdusd, uk100, us30, xbrusd, amzn, ...\n    30min: bnbusd, uk100, ltcusd, aapl, eurjpy, msft, usdcad, eurgbp, ...\n    1h: bnbusd\n    2h: aapl, adausd, bnbusd, jpm, msft, solusd, tsla, xrpusd, ...\n    4h: aapl, adausd, amzn, bnbusd, jpm, ltcusd, nvda, qqq, ...\nLéelo como un mapa: muchos envíos y ninguna aprobada es terreno estéril salvo razón nueva; sin explorar es una apuesta con información cero.",
+  "propuestas": [
+    {
+      "kind": "design",
+      "pattern": "En cripto 1h-2h (solusd, ltcusd, btcusd), la provisión/prima de liquidez a cascadas de liquidación o desapalancamiento no sobrevive al sesgo de selección: DSR 0.25-0.64 en 25 ensayos porque el rebote cobrado deja 20-46% del bruto por operación en costes.",
+      "scope": {
+        "symbol": "solusd"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 423
+    },
+    {
+      "kind": "design",
+      "pattern": "En megacaps acc (nvda, msft, amzn) 1h-4h, la prima/provisión de liquidez anclada al hueco de apertura o a la barra de ejecución forzada no sobrevive: el libro absorbe el desequilibrio en la propia barra, DSR 0.35-0.86 o ningún ensayo llega a 50 operaciones.",
+      "scope": {
+        "symbol": "nvda"
+      },
+      "n_support": 1,
+      "n_contradict": 4,
+      "session_added": 423
+    },
+    {
+      "kind": "design",
+      "pattern": "En qqq y sp500 4h, cobrar el rebalanceo mecánico de fondos de control de volatilidad (prima de desapalancamiento, reapalancamiento) es frágil: solo 5-8 de 7-10 vecinos superan el piso porque el resultado cuelga del umbral exacto de volatilidad, no de una prima.",
+      "scope": {
+        "symbol": "qqq",
+        "timeframe": "4h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 423
+    }
+  ],
+  "admitidas": [
+    {
+      "kind": "design",
+      "pattern": "En cripto 1h-2h (solusd, ltcusd, btcusd), la provisión/prima de liquidez a cascadas de liquidación o desapalancamiento no sobrevive al sesgo de selección: DSR 0.25-0.64 en 25 ensayos porque el rebote cobrado deja 20-46% del bruto por operación en costes.",
+      "scope": {
+        "symbol": "solusd"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 423
+    },
+    {
+      "kind": "design",
+      "pattern": "En megacaps acc (nvda, msft, amzn) 1h-4h, la prima/provisión de liquidez anclada al hueco de apertura o a la barra de ejecución forzada no sobrevive: el libro absorbe el desequilibrio en la propia barra, DSR 0.35-0.86 o ningún ensayo llega a 50 operaciones.",
+      "scope": {
+        "symbol": "nvda"
+      },
+      "n_support": 1,
+      "n_contradict": 4,
+      "session_added": 423
+    },
+    {
+      "kind": "design",
+      "pattern": "En qqq y sp500 4h, cobrar el rebalanceo mecánico de fondos de control de volatilidad (prima de desapalancamiento, reapalancamiento) es frágil: solo 5-8 de 7-10 vecinos superan el piso porque el resultado cuelga del umbral exacto de volatilidad, no de una prima.",
+      "scope": {
+        "symbol": "qqq",
+        "timeframe": "4h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 423
+    }
+  ],
+  "desalojadas": [
+    {
+      "regla": {
+        "kind": "design",
+        "pattern": "En ndx 1h, las construcciones de calendario overnight parametrizadas por hora_cierre no acotan: el óptimo siempre mejora más allá del límite declarado porque no hay una hora con prima propia, solo una frontera de muestra que se desplaza con el rango declarado.",
+        "scope": {
+          "symbol": "ndx",
+          "timeframe": "1h"
+        },
+        "n_support": 3,
+        "n_contradict": 14,
+        "session_added": 32
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "open_frontier",
+        "pattern": "En ndx 1h, los patrones de calendario por día u hora (rebote de fin de semana, cierre del lunes) no acotan ni sobreviven: no hay una hora con prima propia, el óptimo de hora_entrada escapa del límite y las 71 operaciones caen en evaluación.",
+        "scope": {
+          "symbol": "ndx",
+          "timeframe": "1h"
+        },
+        "n_support": 4,
+        "n_contradict": 14,
+        "session_added": 60
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En gdaxi 1h, las construcciones sobre el gap de apertura europea (continuación o reversión contra el cierre de contado) no sobreviven: el hueco ya viene descontado por el futuro nocturno y al abrir la sesión el desplazamiento residual no cubre el spread ni genera 50 operaciones.",
+        "scope": {
+          "symbol": "gdaxi",
+          "timeframe": "1h"
+        },
+        "n_support": 3,
+        "n_contradict": 9,
+        "session_added": 12
+      },
+      "motivo": "neta"
+    }
+  ],
+  "dormidas_vigentes": 1,
+  "reglas_en_memoria": 40
+}

@@ -1,0 +1,122 @@
+{
+  "team": "claude-mesa",
+  "session": 33,
+  "memory_mode": "v2",
+  "terreno": "MAPA DEL TERRENO (recuentos de lo ya enviado: el equipo de control hasta su sesión 416, más las sesiones propias hasta la 32; no son órdenes)\n  Por familia y timeframe — envíos→aprobadas\n    pares        4h 729→13 · 2h 643→10 · 1h 975→18 · 30min 279→0 · 15min 86→0\n    reversion    4h 407→44 · 2h 242→6 · 1h 567→8 · 30min 140→2 · 15min 52→0\n    primas       4h 303→7 · 2h 187→4 · 1h 620→36 · 30min 15→1 · 15min 11→0\n    tendencia    4h 640→90 · 2h 178→23 · 1h 130→12 · 30min 22→0 · 15min 10→1\n    volatilidad  4h 297→20 · 2h 283→13 · 1h 240→9 · 30min 56→2 · 15min 21→2\n    calendario   4h 327→18 · 2h 125→4 · 1h 371→12 · 30min 20→0 · 15min 14→0\n    intradia     4h 46→3 · 2h 50→1 · 1h 502→10 · 30min 182→1 · 15min 50→0\n    liquidez     4h 14→0 · 2h 35→0 · 1h 407→5 · 30min 89→2 · 15min 120→0\n    ruptura      4h 257→46 · 2h 123→15 · 1h 100→3 · 30min 27→0 · 15min 10→0\n    otros        4h 91→19 · 2h 13→3 · 1h 48→3 · 30min 6→0 · 15min 3→0\n  Celdas más probadas — envíos→aprobadas; dónde mueren (% de los envíos)\n    pares 2h par:fx/fx         520→10         coder 1 · optimizador 29 · evaluación 68\n    pares 4h par:fx/fx         478→11         coder 1 · optimizador 40 · evaluación 56\n    pares 1h par:fx/fx         412→2          coder 2 · optimizador 32 · evaluación 65\n    pares 1h par:acc/acc       235→16         coder 5 · optimizador 22 · evaluación 66\n    tendencia 4h xauusd        193→54         coder 2 · optimizador 23 · evaluación 47\n    pares 4h par:idx/idx       120→0          coder 3 · optimizador 13 · evaluación 83\n    ruptura 4h xauusd          120→37         coder 4 · optimizador 28 · evaluación 37\n    pares 1h par:idx/idx       112→0          coder 5 · optimizador 21 · evaluación 73\n    reversion 4h ndx           106→29         coder 1 · optimizador 18 · evaluación 54\n    pares 1h par:cri/cri       94→0           coder 0 · optimizador 65 · evaluación 35\n    pares 30min par:fx/fx      93→0           coder 1 · optimizador 47 · evaluación 52\n    primas 1h sp500            74→4           coder 8 · optimizador 35 · evaluación 51\n    primas 1h xauusd           74→14          coder 5 · optimizador 26 · evaluación 50\n    reversion 4h sp500         72→11          coder 1 · optimizador 28 · evaluación 56\n    pares 4h par:ene/ene       68→0           coder 3 · optimizador 43 · evaluación 54\n    intradia 1h xauusd         65→1           coder 12 · optimizador 29 · evaluación 57\n    calendario 4h xauusd       64→0           coder 6 · optimizador 36 · evaluación 58\n    tendencia 4h xtiusd        63→1           coder 0 · optimizador 29 · evaluación 70\n    pares 2h par:idx/idx       62→0           coder 0 · optimizador 11 · evaluación 89\n    primas 1h ndx              61→9           coder 5 · optimizador 36 · evaluación 44\n  Poco o nada explorado (<= 4 envíos)\n    15min: aapl, nzdusd, uk100, us30, xbrusd, audusd, jpm, ni225, ...\n    30min: bnbusd, msft, uk100, eurjpy, ltcusd, aapl, usdcad, eurgbp, ...\n    1h: bnbusd\n    2h: adausd, bnbusd, ltcusd, xrpusd, solusd, jpm\n    4h: adausd, bnbusd, ltcusd, xrpusd, aapl, jpm, solusd, tsla, ...\nLéelo como un mapa: muchos envíos y ninguna aprobada es terreno estéril salvo razón nueva; sin explorar es una apuesta con información cero.",
+  "propuestas": [
+    {
+      "kind": "design",
+      "pattern": "En xauusd 4h, los disparadores de camino sin retroceso (ruptura del techo de cierres, avance con retroceso máximo acotado) no definen entorno robusto: el filtro de retroceso máximo es un mínimo muestral que depende de una sola barra y 1-2 de 6 vecinos caen bajo el piso.",
+      "scope": {
+        "symbol": "xauusd",
+        "timeframe": "4h"
+      },
+      "n_support": 3,
+      "n_contradict": 110,
+      "session_added": 33
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En 4h sobre xbrusd, audusd y us30, la absorción del inventario del creador de mercado (barras que no convierten recorrido en desplazamiento) no sobrevive a la evaluación: con meseta 92-100% y DSR 0.78-0.95 el umbral de cuerpo/rango solo recorta aforo y deja el estado de precio desnudo.",
+      "scope": {
+        "symbol": "xbrusd",
+        "timeframe": "4h"
+      },
+      "n_support": 2,
+      "n_contradict": 3,
+      "session_added": 33
+    },
+    {
+      "kind": "design",
+      "pattern": "En solusd 4h, la ruptura desde base de eficiencia direccional baja no sobrevive al sesgo de selección: con techo de grilla en o sobre 1/raíz(N) el umbral admite casi toda base, la meseta sale 100% artificial y el Sharpe 1.77-2.06 se deflacta a DSR 0.92-0.96.",
+      "scope": {
+        "symbol": "solusd",
+        "timeframe": "4h"
+      },
+      "n_support": 2,
+      "n_contradict": 0,
+      "session_added": 33
+    }
+  ],
+  "admitidas": [
+    {
+      "kind": "design",
+      "pattern": "En xauusd 4h, los disparadores de camino sin retroceso (ruptura del techo de cierres, avance con retroceso máximo acotado) no definen entorno robusto: el filtro de retroceso máximo es un mínimo muestral que depende de una sola barra y 1-2 de 6 vecinos caen bajo el piso.",
+      "scope": {
+        "symbol": "xauusd",
+        "timeframe": "4h"
+      },
+      "n_support": 3,
+      "n_contradict": 110,
+      "session_added": 33
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En 4h sobre xbrusd, audusd y us30, la absorción del inventario del creador de mercado (barras que no convierten recorrido en desplazamiento) no sobrevive a la evaluación: con meseta 92-100% y DSR 0.78-0.95 el umbral de cuerpo/rango solo recorta aforo y deja el estado de precio desnudo.",
+      "scope": {
+        "symbol": "xbrusd",
+        "timeframe": "4h"
+      },
+      "n_support": 2,
+      "n_contradict": 3,
+      "session_added": 33
+    },
+    {
+      "kind": "design",
+      "pattern": "En solusd 4h, la ruptura desde base de eficiencia direccional baja no sobrevive al sesgo de selección: con techo de grilla en o sobre 1/raíz(N) el umbral admite casi toda base, la meseta sale 100% artificial y el Sharpe 1.77-2.06 se deflacta a DSR 0.92-0.96.",
+      "scope": {
+        "symbol": "solusd",
+        "timeframe": "4h"
+      },
+      "n_support": 2,
+      "n_contradict": 0,
+      "session_added": 33
+    }
+  ],
+  "desalojadas": [
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En msft y amzn 15min, la prima nocturna condicionada (presión vendedora o ausencia de información en el cierre) no sobrevive al coste: los costes se llevan 20-26% del bruto por operación y el Sharpe 1.26-1.47 cae a DSR 0.24-0.73 tras 25 ensayos.",
+        "scope": {
+          "symbol": "msft",
+          "timeframe": "15min"
+        },
+        "n_support": 3,
+        "n_contradict": 0,
+        "session_added": 2
+      },
+      "motivo": "dormida"
+    },
+    {
+      "regla": {
+        "kind": "design",
+        "pattern": "En msft, amzn y jpm 15min, los carry de flujo obligado del tramo de cierre (indexado, ETF apalancados, provisión de liquidez) no llegan a medirse: exigen condiciones de sesión en curso que se contradicen y la señal nunca dispara, o introducen datos futuros.",
+        "scope": {
+          "symbol": "msft",
+          "timeframe": "15min"
+        },
+        "n_support": 3,
+        "n_contradict": 0,
+        "session_added": 2
+      },
+      "motivo": "dormida"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En xauusd 4h, las rupturas de techos memorizados o multitoque (techo bajista, techo recordado, techo corto compartido) no definen región robusta: 54-61 operaciones, 5 de 6 vecinos bajo el piso y DSR 0.54, porque una sola barra fija el nivel y no hay vecindad estable.",
+        "scope": {
+          "symbol": "xauusd",
+          "timeframe": "4h"
+        },
+        "n_support": 6,
+        "n_contradict": 110,
+        "session_added": 29
+      },
+      "motivo": "neta"
+    }
+  ],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

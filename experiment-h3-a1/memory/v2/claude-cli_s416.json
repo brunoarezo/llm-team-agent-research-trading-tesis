@@ -1,0 +1,45 @@
+{
+  "team": "claude-cli",
+  "session": 416,
+  "memory_mode": "completa",
+  "terreno": null,
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En xauusd (1h y 2h), las construcciones de prima de calendario o retroceso sobre el cierre del viernes/último tramo no sobreviven al sesgo de selección: DSR 0.33-0.48 en 25 ensayos o la señal no dispara, porque el oro cotiza en continuo y el cierre semanal no fija prima.",
+      "scope": {
+        "symbol": "xauusd",
+        "timeframe": "2h"
+      },
+      "n_support": 2,
+      "n_contradict": 12,
+      "session_added": 416
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En pairs_mean_reversion sobre patas casi idénticas (ndx-qqq, sp500-us30) en 1h-2h, la reversión del spread no sobrevive: con 178-261 operaciones los costes se llevan 302-409% del beneficio bruto, porque el residuo entre índices solapados es menor que el doble spread.",
+      "scope": {
+        "symbol": "ndx-qqq",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 416
+    },
+    {
+      "kind": "design",
+      "pattern": "En liquidity_provision sobre cripto y metales (ethusd 15min, xagusd 30min, xauusd 1h, msft 1h), comprar la purga/liquidación apalancada no sobrevive: los costes se llevan 37% del bruto, el óptimo de max_barras escapa del límite o la señal nunca dispara.",
+      "scope": {
+        "symbol": "ethusd",
+        "timeframe": "15min"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 416
+    }
+  ],
+  "admitidas": [],
+  "desalojadas": [],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

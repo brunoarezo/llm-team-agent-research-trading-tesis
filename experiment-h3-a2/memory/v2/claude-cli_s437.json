@@ -1,0 +1,120 @@
+{
+  "team": "claude-cli",
+  "session": 437,
+  "memory_mode": "v2",
+  "terreno": "MAPA DEL TERRENO (recuentos de lo que el equipo ya envió, hasta la sesión 436; no son órdenes)\n  Por familia y timeframe — envíos→aprobadas\n    pares        4h 735→14 · 2h 641→10 · 1h 986→18 · 30min 280→0 · 15min 87→0\n    reversion    4h 288→21 · 2h 227→6 · 1h 568→8 · 30min 141→2 · 15min 52→0\n    primas       4h 304→7 · 2h 180→5 · 1h 611→32 · 30min 19→1 · 15min 6→0\n    tendencia    4h 616→85 · 2h 214→30 · 1h 138→11 · 30min 22→0 · 15min 5→0\n    volatilidad  4h 290→20 · 2h 284→12 · 1h 237→9 · 30min 49→1 · 15min 28→2\n    calendario   4h 332→18 · 2h 126→4 · 1h 372→12 · 30min 21→0 · 15min 16→0\n    intradia     4h 38→1 · 2h 39→1 · 1h 512→11 · 30min 187→1 · 15min 50→0\n    liquidez     4h 17→0 · 2h 38→0 · 1h 426→5 · 30min 94→2 · 15min 126→0\n    ruptura      4h 181→21 · 2h 129→16 · 1h 92→3 · 30min 28→0 · 15min 6→0\n    otros        4h 23→3 · 2h 4→0 · 1h 42→2 · 30min 6→0 · 15min 3→0\n  Celdas más probadas — envíos→aprobadas; dónde mueren (% de los envíos)\n    pares 2h par:fx/fx         517→10         coder 1 · optimizador 29 · evaluación 68\n    pares 4h par:fx/fx         481→12         coder 1 · optimizador 40 · evaluación 56\n    pares 1h par:fx/fx         414→2          coder 2 · optimizador 32 · evaluación 65\n    pares 1h par:acc/acc       242→16         coder 5 · optimizador 22 · evaluación 66\n    tendencia 4h xauusd        152→43         coder 1 · optimizador 24 · evaluación 46\n    pares 4h par:idx/idx       120→0          coder 3 · optimizador 13 · evaluación 83\n    pares 1h par:idx/idx       113→0          coder 5 · optimizador 21 · evaluación 73\n    pares 1h par:cri/cri       95→0           coder 0 · optimizador 64 · evaluación 36\n    pares 30min par:fx/fx      93→0           coder 1 · optimizador 47 · evaluación 52\n    primas 1h sp500            77→4           coder 8 · optimizador 34 · evaluación 53\n    pares 4h par:ene/ene       69→0           coder 3 · optimizador 42 · evaluación 55\n    intradia 1h xauusd         67→1           coder 12 · optimizador 28 · evaluación 58\n    calendario 4h xauusd       65→0           coder 6 · optimizador 37 · evaluación 57\n    pares 2h par:idx/idx       63→0           coder 0 · optimizador 13 · evaluación 87\n    tendencia 4h xtiusd        63→1           coder 0 · optimizador 29 · evaluación 70\n    volatilidad 4h xauusd      60→3           coder 7 · optimizador 28 · evaluación 60\n    pares 1h par:ene/ene       59→0           coder 14 · optimizador 34 · evaluación 53\n    primas 1h xauusd           58→12          coder 7 · optimizador 16 · evaluación 57\n    calendario 1h sp500        57→2           coder 18 · optimizador 28 · evaluación 51\n    primas 4h audjpy           56→1           coder 2 · optimizador 21 · evaluación 75\n  Poco o nada explorado (<= 4 envíos)\n    15min: aapl, jpm, msft, uk100, ni225, nzdusd, tsla, usdcad, ...\n    30min: bnbusd, ltcusd, msft, uk100, aapl, us30, eurgbp, eurjpy, ...\n    1h: bnbusd\n    2h: aapl, msft, xrpusd, amzn, jpm, adausd, bnbusd\n    4h: ltcusd, aapl, nvda, qqq, xrpusd, tsla, adausd, amzn, ...\nLéelo como un mapa: muchos envíos y ninguna aprobada es terreno estéril salvo razón nueva; sin explorar es una apuesta con información cero.",
+  "propuestas": [
+    {
+      "kind": "design",
+      "pattern": "En btcusd 4h, el momentum absoluto con horizonte de tenencia fijo, acuerdo de dos horizontes o salida al primer cierre rentable da Sharpe 1.3-1.65 con meseta 100% y DSR 0.90-0.99 y cae en evaluación: sin umbral de salida la posición está dentro casi siempre y solo mide la deriva.",
+      "scope": {
+        "symbol": "btcusd",
+        "timeframe": "4h"
+      },
+      "n_support": 6,
+      "n_contradict": 35,
+      "session_added": 437
+    },
+    {
+      "kind": "design",
+      "pattern": "Comprar el pico de volatilidad o el inventario del creador de mercado para cobrar su normalización (nvda 30min, eurjpy 15min, ndx 15min) no deja ventaja: se entra cuando el spread está más ancho, los costes se llevan 31-54% del bruto y el Sharpe cae a -0.08 al doble.",
+      "scope": {
+        "symbol": "nvda",
+        "timeframe": "30min"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 437
+    },
+    {
+      "kind": "design",
+      "pattern": "En eurusd 1h y xauusd-xagusd 1h, el carry sintético construido como deriva lenta condicionada a baja volatilidad es frágil: 8 de 10 vecinos superan el piso y la meseta 12% muestra que el resultado cuelga del umbral de volatilidad, no de una prima de financiación observable.",
+      "scope": {
+        "symbol": "eurusd",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 2,
+      "session_added": 437
+    }
+  ],
+  "admitidas": [
+    {
+      "kind": "design",
+      "pattern": "En btcusd 4h, el momentum absoluto con horizonte de tenencia fijo, acuerdo de dos horizontes o salida al primer cierre rentable da Sharpe 1.3-1.65 con meseta 100% y DSR 0.90-0.99 y cae en evaluación: sin umbral de salida la posición está dentro casi siempre y solo mide la deriva.",
+      "scope": {
+        "symbol": "btcusd",
+        "timeframe": "4h"
+      },
+      "n_support": 6,
+      "n_contradict": 35,
+      "session_added": 437
+    },
+    {
+      "kind": "design",
+      "pattern": "Comprar el pico de volatilidad o el inventario del creador de mercado para cobrar su normalización (nvda 30min, eurjpy 15min, ndx 15min) no deja ventaja: se entra cuando el spread está más ancho, los costes se llevan 31-54% del bruto y el Sharpe cae a -0.08 al doble.",
+      "scope": {
+        "symbol": "nvda",
+        "timeframe": "30min"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 437
+    },
+    {
+      "kind": "design",
+      "pattern": "En eurusd 1h y xauusd-xagusd 1h, el carry sintético construido como deriva lenta condicionada a baja volatilidad es frágil: 8 de 10 vecinos superan el piso y la meseta 12% muestra que el resultado cuelga del umbral de volatilidad, no de una prima de financiación observable.",
+      "scope": {
+        "symbol": "eurusd",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 2,
+      "session_added": 437
+    }
+  ],
+  "desalojadas": [
+    {
+      "regla": {
+        "kind": "design",
+        "pattern": "En 2h, declarar en PARAM_SPACE ventanas de ruptura o rango (break_bars, range_bars) con tope bajo hace caer la idea en el optimizador: el óptimo sigue mejorando más allá del límite, señal de que el rango acota la búsqueda en vez de describir el mecanismo.",
+        "scope": {
+          "timeframe": "2h"
+        },
+        "n_support": 9,
+        "n_contradict": 84,
+        "session_added": 433
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En eurgbp 4h, la reversión intradía anclada a huecos de liquidez o barras de actividad mínima no deja ventaja pese a 801 operaciones: el rebote en el cruce de rango más estrecho del G10 es de pocos pips, los costes se llevan 62% del bruto y el Sharpe es -0.46 al doble.",
+        "scope": {
+          "symbol": "eurgbp",
+          "timeframe": "4h"
+        },
+        "n_support": 1,
+        "n_contradict": 1,
+        "session_added": 433
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En 2h, confirmar una ruptura de rango o canal con expansión de actividad, participación de cinta o libro fino recorta la muestra a 50-150 operaciones: el Sharpe 0.67-1.06 se deflacta a DSR 0.37-0.60 tras 25 ensayos, el filtro añade selección y no ventaja.",
+        "scope": {
+          "timeframe": "2h"
+        },
+        "n_support": 9,
+        "n_contradict": 84,
+        "session_added": 433
+      },
+      "motivo": "neta"
+    }
+  ],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

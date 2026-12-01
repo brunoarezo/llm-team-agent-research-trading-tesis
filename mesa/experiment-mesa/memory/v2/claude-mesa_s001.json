@@ -1,0 +1,122 @@
+{
+  "team": "claude-mesa",
+  "session": 1,
+  "memory_mode": "v2",
+  "terreno": "MAPA DEL TERRENO (recuentos de lo ya enviado: el equipo de control hasta su sesión 416, todavía sin sesiones propias; no son órdenes)\n  Por familia y timeframe — envíos→aprobadas\n    pares        4h 728→13 · 2h 640→10 · 1h 971→18 · 30min 279→0 · 15min 86→0\n    reversion    4h 265→19 · 2h 226→6 · 1h 563→8 · 30min 140→2 · 15min 52→0\n    primas       4h 301→7 · 2h 177→4 · 1h 590→32 · 30min 13→1 · 15min 3→0\n    tendencia    4h 554→69 · 2h 159→20 · 1h 124→11 · 30min 22→0 · 15min 4→0\n    volatilidad  4h 275→20 · 2h 280→12 · 1h 236→9 · 30min 48→1 · 15min 19→2\n    calendario   4h 326→18 · 2h 120→4 · 1h 371→12 · 30min 20→0 · 15min 14→0\n    intradia     4h 35→1 · 2h 35→1 · 1h 501→10 · 30min 182→1 · 15min 50→0\n    liquidez     4h 14→0 · 2h 35→0 · 1h 406→5 · 30min 89→2 · 15min 120→0\n    ruptura      4h 143→15 · 2h 77→10 · 1h 89→3 · 30min 27→0 · 15min 6→0\n    otros        4h 15→0 · 2h 4→0 · 1h 41→2 · 30min 6→0 · 15min 3→0\n  Celdas más probadas — envíos→aprobadas; dónde mueren (% de los envíos)\n    pares 2h par:fx/fx         517→10         coder 1 · optimizador 29 · evaluación 68\n    pares 4h par:fx/fx         477→11         coder 1 · optimizador 40 · evaluación 56\n    pares 1h par:fx/fx         412→2          coder 2 · optimizador 32 · evaluación 65\n    pares 1h par:acc/acc       231→16         coder 5 · optimizador 22 · evaluación 66\n    tendencia 4h xauusd        152→43         coder 1 · optimizador 24 · evaluación 46\n    pares 4h par:idx/idx       120→0          coder 3 · optimizador 13 · evaluación 83\n    pares 1h par:idx/idx       112→0          coder 5 · optimizador 21 · evaluación 73\n    pares 1h par:cri/cri       94→0           coder 0 · optimizador 65 · evaluación 35\n    pares 30min par:fx/fx      93→0           coder 1 · optimizador 47 · evaluación 52\n    primas 1h sp500            74→4           coder 8 · optimizador 35 · evaluación 51\n    pares 4h par:ene/ene       68→0           coder 3 · optimizador 43 · evaluación 54\n    intradia 1h xauusd         65→1           coder 12 · optimizador 29 · evaluación 57\n    calendario 4h xauusd       64→0           coder 6 · optimizador 36 · evaluación 58\n    tendencia 4h xtiusd        63→1           coder 0 · optimizador 29 · evaluación 70\n    pares 2h par:idx/idx       62→0           coder 0 · optimizador 11 · evaluación 89\n    pares 1h par:ene/ene       59→0           coder 14 · optimizador 34 · evaluación 53\n    volatilidad 4h xauusd      59→3           coder 7 · optimizador 29 · evaluación 59\n    calendario 1h sp500        57→2           coder 18 · optimizador 28 · evaluación 51\n    primas 1h xauusd           56→12          coder 5 · optimizador 16 · evaluación 57\n    pares 30min par:ene/ene    55→0           coder 18 · optimizador 33 · evaluación 49\n  Poco o nada explorado (<= 4 envíos)\n    15min: aapl, jpm, msft, nzdusd, uk100, us30, xbrusd, amzn, ...\n    30min: bnbusd, msft, uk100, eurjpy, ltcusd, aapl, us30, usdcad, ...\n    1h: bnbusd\n    2h: aapl, adausd, bnbusd, jpm, msft, nvda, solusd, tsla, ...\n    4h: aapl, adausd, amzn, bnbusd, jpm, ltcusd, nvda, qqq, ...\nLéelo como un mapa: muchos envíos y ninguna aprobada es terreno estéril salvo razón nueva; sin explorar es una apuesta con información cero.",
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En xauusd 15min, las construcciones que combinan compresión de rango con ruptura del máximo de jornada o cruce de momento normalizado nunca disparan: las condiciones de compresión y expansión se exigen a la vez y se contradicen sobre la misma barra.",
+      "scope": {
+        "symbol": "xauusd",
+        "timeframe": "15min"
+      },
+      "n_support": 4,
+      "n_contradict": 0,
+      "session_added": 1
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En msft-aapl 1h, la reversión del spread ponderada 50/50 o por volatilidad inversa infla el Sharpe (2.52 ajustado, 0.70 deflatado) con cola de huecos nocturnos y los costes se comen el 20% del bruto por operación: el residuo no cubre el doble cruce.",
+      "scope": {
+        "symbol": "msft-aapl",
+        "timeframe": "1h"
+      },
+      "n_support": 2,
+      "n_contradict": 3,
+      "session_added": 1
+    },
+    {
+      "kind": "design",
+      "pattern": "En ndx y btcusd 4h, condicionar el seguimiento de tendencia solo-largo al percentil de su propia volatilidad realizada no añade señal: con meseta 100% y DSR 0.94 el Sharpe mide la beta del tramo de ajuste, no un filtro de régimen estable.",
+      "scope": {
+        "symbol": "ndx",
+        "timeframe": "4h"
+      },
+      "n_support": 2,
+      "n_contradict": 23,
+      "session_added": 1
+    }
+  ],
+  "admitidas": [
+    {
+      "kind": "sterile",
+      "pattern": "En xauusd 15min, las construcciones que combinan compresión de rango con ruptura del máximo de jornada o cruce de momento normalizado nunca disparan: las condiciones de compresión y expansión se exigen a la vez y se contradicen sobre la misma barra.",
+      "scope": {
+        "symbol": "xauusd",
+        "timeframe": "15min"
+      },
+      "n_support": 4,
+      "n_contradict": 0,
+      "session_added": 1
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En msft-aapl 1h, la reversión del spread ponderada 50/50 o por volatilidad inversa infla el Sharpe (2.52 ajustado, 0.70 deflatado) con cola de huecos nocturnos y los costes se comen el 20% del bruto por operación: el residuo no cubre el doble cruce.",
+      "scope": {
+        "symbol": "msft-aapl",
+        "timeframe": "1h"
+      },
+      "n_support": 2,
+      "n_contradict": 3,
+      "session_added": 1
+    },
+    {
+      "kind": "design",
+      "pattern": "En ndx y btcusd 4h, condicionar el seguimiento de tendencia solo-largo al percentil de su propia volatilidad realizada no añade señal: con meseta 100% y DSR 0.94 el Sharpe mide la beta del tramo de ajuste, no un filtro de régimen estable.",
+      "scope": {
+        "symbol": "ndx",
+        "timeframe": "4h"
+      },
+      "n_support": 2,
+      "n_contradict": 23,
+      "session_added": 1
+    }
+  ],
+  "desalojadas": [
+    {
+      "regla": {
+        "kind": "design",
+        "pattern": "En ndx 1h, las construcciones de calendario overnight parametrizadas por hora_cierre no acotan: el óptimo siempre mejora más allá del límite declarado porque no hay una hora con prima propia, solo una frontera de muestra que se desplaza con el rango declarado.",
+        "scope": {
+          "symbol": "ndx",
+          "timeframe": "1h"
+        },
+        "n_support": 3,
+        "n_contradict": 14,
+        "session_added": 32
+      },
+      "motivo": "dormida"
+    },
+    {
+      "regla": {
+        "kind": "open_frontier",
+        "pattern": "En ndx 1h, los patrones de calendario por día u hora (rebote de fin de semana, cierre del lunes) no acotan ni sobreviven: no hay una hora con prima propia, el óptimo de hora_entrada escapa del límite y las 71 operaciones caen en evaluación.",
+        "scope": {
+          "symbol": "ndx",
+          "timeframe": "1h"
+        },
+        "n_support": 4,
+        "n_contradict": 14,
+        "session_added": 60
+      },
+      "motivo": "dormida"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En gdaxi 1h, las construcciones sobre el gap de apertura europea (continuación o reversión contra el cierre de contado) no sobreviven: el hueco ya viene descontado por el futuro nocturno y al abrir la sesión el desplazamiento residual no cubre el spread ni genera 50 operaciones.",
+        "scope": {
+          "symbol": "gdaxi",
+          "timeframe": "1h"
+        },
+        "n_support": 3,
+        "n_contradict": 9,
+        "session_added": 12
+      },
+      "motivo": "dormida"
+    }
+  ],
+  "dormidas_vigentes": 33,
+  "reglas_en_memoria": 40
+}

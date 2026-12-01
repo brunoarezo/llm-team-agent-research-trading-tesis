@@ -1,0 +1,22 @@
+{
+ "control_rechazadas": {
+  "n": 4853,
+  "esperadas_fwd_pos": 2550.7,
+  "fraccion": 0.526
+ },
+ "control_aprobadas": {
+  "n": 352,
+  "esperadas_fwd_pos": 204.9,
+  "fraccion": 0.582
+ },
+ "mesa_rechazadas": {
+  "n": 399,
+  "esperadas_fwd_pos": 217.0,
+  "fraccion": 0.544
+ },
+ "mesa_aprobadas": {
+  "n": 139,
+  "esperadas_fwd_pos": 81.6,
+  "fraccion": 0.587
+ }
+}

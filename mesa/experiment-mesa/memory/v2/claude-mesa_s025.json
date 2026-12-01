@@ -1,0 +1,122 @@
+{
+  "team": "claude-mesa",
+  "session": 25,
+  "memory_mode": "v2",
+  "terreno": "MAPA DEL TERRENO (recuentos de lo ya enviado: el equipo de control hasta su sesión 416, más las sesiones propias hasta la 24; no son órdenes)\n  Por familia y timeframe — envíos→aprobadas\n    pares        4h 729→13 · 2h 643→10 · 1h 975→18 · 30min 279→0 · 15min 86→0\n    reversion    4h 378→43 · 2h 237→6 · 1h 567→8 · 30min 140→2 · 15min 52→0\n    primas       4h 302→7 · 2h 181→4 · 1h 609→36 · 30min 15→1 · 15min 11→0\n    tendencia    4h 640→90 · 2h 178→23 · 1h 128→12 · 30min 22→0 · 15min 10→1\n    volatilidad  4h 291→20 · 2h 282→13 · 1h 239→9 · 30min 56→2 · 15min 21→2\n    calendario   4h 327→18 · 2h 121→4 · 1h 371→12 · 30min 20→0 · 15min 14→0\n    intradia     4h 44→3 · 2h 45→1 · 1h 502→10 · 30min 182→1 · 15min 50→0\n    liquidez     4h 14→0 · 2h 35→0 · 1h 407→5 · 30min 89→2 · 15min 120→0\n    ruptura      4h 223→35 · 2h 117→15 · 1h 93→3 · 30min 27→0 · 15min 10→0\n    otros        4h 45→10 · 2h 12→3 · 1h 46→3 · 30min 6→0 · 15min 3→0\n  Celdas más probadas — envíos→aprobadas; dónde mueren (% de los envíos)\n    pares 2h par:fx/fx         520→10         coder 1 · optimizador 29 · evaluación 68\n    pares 4h par:fx/fx         478→11         coder 1 · optimizador 40 · evaluación 56\n    pares 1h par:fx/fx         412→2          coder 2 · optimizador 32 · evaluación 65\n    pares 1h par:acc/acc       235→16         coder 5 · optimizador 22 · evaluación 66\n    tendencia 4h xauusd        193→54         coder 2 · optimizador 23 · evaluación 47\n    pares 4h par:idx/idx       120→0          coder 3 · optimizador 13 · evaluación 83\n    pares 1h par:idx/idx       112→0          coder 5 · optimizador 21 · evaluación 73\n    ruptura 4h xauusd          97→28          coder 5 · optimizador 29 · evaluación 37\n    pares 1h par:cri/cri       94→0           coder 0 · optimizador 65 · evaluación 35\n    pares 30min par:fx/fx      93→0           coder 1 · optimizador 47 · evaluación 52\n    reversion 4h ndx           89→28          coder 1 · optimizador 19 · evaluación 48\n    primas 1h sp500            74→4           coder 8 · optimizador 35 · evaluación 51\n    pares 4h par:ene/ene       68→0           coder 3 · optimizador 43 · evaluación 54\n    primas 1h xauusd           67→14          coder 6 · optimizador 21 · evaluación 52\n    intradia 1h xauusd         65→1           coder 12 · optimizador 29 · evaluación 57\n    calendario 4h xauusd       64→0           coder 6 · optimizador 36 · evaluación 58\n    tendencia 4h xtiusd        63→1           coder 0 · optimizador 29 · evaluación 70\n    pares 2h par:idx/idx       62→0           coder 0 · optimizador 11 · evaluación 89\n    reversion 4h sp500         60→11          coder 2 · optimizador 27 · evaluación 53\n    volatilidad 4h xauusd      60→3           coder 7 · optimizador 30 · evaluación 58\n  Poco o nada explorado (<= 4 envíos)\n    15min: aapl, nzdusd, uk100, us30, xbrusd, audusd, jpm, ni225, ...\n    30min: bnbusd, msft, uk100, eurjpy, ltcusd, aapl, usdcad, eurgbp, ...\n    1h: bnbusd\n    2h: adausd, bnbusd, ltcusd, jpm, solusd, xrpusd, aapl, amzn, ...\n    4h: adausd, bnbusd, solusd, ltcusd, xrpusd, aapl, jpm, tsla, ...\nLéelo como un mapa: muchos envíos y ninguna aprobada es terreno estéril salvo razón nueva; sin explorar es una apuesta con información cero.",
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En xagusd 2h, la conquista del techo del canal ratificada por ventana Londres/Nueva York da ajustes brillantes (Sharpe 1.50-1.65, meseta 96-100%) que mueren en evaluación: con ~0.28 de movimiento por barra el coste se lleva 15-20% del bruto y no queda borde al coste real.",
+      "scope": {
+        "symbol": "xagusd",
+        "timeframe": "2h"
+      },
+      "n_support": 2,
+      "n_contradict": 2,
+      "session_added": 25
+    },
+    {
+      "kind": "design",
+      "pattern": "En qqq 1h largo-solo (retroceso en ATR dentro de tendencia), dejar la tenencia libre convierte la permanencia en el eje: el optimizador la alarga y cosecha la deriva del ETF — Sharpe 2.2-3.2 con DSR 0.75-0.79 y 9-27% del bruto en costes. Acota hold al horizonte declarado.",
+      "scope": {
+        "symbol": "qqq",
+        "timeframe": "1h"
+      },
+      "n_support": 2,
+      "n_contradict": 0,
+      "session_added": 25
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En amzn 2h, el barrido del suelo de la sesión anterior recuperado en la apertura no define región robusta: con ~3 barras por sesión el evento da pocos casos independientes, el óptimo es un pico y 1-2 de 4-5 vecinos caen bajo el piso (meseta 28-44%).",
+      "scope": {
+        "symbol": "amzn",
+        "timeframe": "2h"
+      },
+      "n_support": 2,
+      "n_contradict": 0,
+      "session_added": 25
+    }
+  ],
+  "admitidas": [
+    {
+      "kind": "sterile",
+      "pattern": "En xagusd 2h, la conquista del techo del canal ratificada por ventana Londres/Nueva York da ajustes brillantes (Sharpe 1.50-1.65, meseta 96-100%) que mueren en evaluación: con ~0.28 de movimiento por barra el coste se lleva 15-20% del bruto y no queda borde al coste real.",
+      "scope": {
+        "symbol": "xagusd",
+        "timeframe": "2h"
+      },
+      "n_support": 2,
+      "n_contradict": 2,
+      "session_added": 25
+    },
+    {
+      "kind": "design",
+      "pattern": "En qqq 1h largo-solo (retroceso en ATR dentro de tendencia), dejar la tenencia libre convierte la permanencia en el eje: el optimizador la alarga y cosecha la deriva del ETF — Sharpe 2.2-3.2 con DSR 0.75-0.79 y 9-27% del bruto en costes. Acota hold al horizonte declarado.",
+      "scope": {
+        "symbol": "qqq",
+        "timeframe": "1h"
+      },
+      "n_support": 2,
+      "n_contradict": 0,
+      "session_added": 25
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En amzn 2h, el barrido del suelo de la sesión anterior recuperado en la apertura no define región robusta: con ~3 barras por sesión el evento da pocos casos independientes, el óptimo es un pico y 1-2 de 4-5 vecinos caen bajo el piso (meseta 28-44%).",
+      "scope": {
+        "symbol": "amzn",
+        "timeframe": "2h"
+      },
+      "n_support": 2,
+      "n_contradict": 0,
+      "session_added": 25
+    }
+  ],
+  "desalojadas": [
+    {
+      "regla": {
+        "kind": "design",
+        "pattern": "En btcusd 4h ruptura/tendencia, un ajuste con meseta 100% y DSR 0.96-0.99 cuyo óptimo se fuga por arriba en ventana k, colchón o hold_mult no mide el quiebre sino la deriva larga del tramo: declara k y hold con el candidato centrado y acota round(hold_mult*k) al horizonte.",
+        "scope": {
+          "symbol": "btcusd",
+          "timeframe": "4h"
+        },
+        "n_support": 5,
+        "n_contradict": 29,
+        "session_added": 21
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En índices 4h (ndx, sp500, gdaxi), la reversión que compra un descuento medido contra un ancla (mediana rodante, cierre semanal congelado, bloque sin contado) no halla nivel defendido: el umbral se fuga al extremo laxo y el Sharpe 0.50-0.85 no pasa DSR 0.28-0.61 tras 25 ensayos.",
+        "scope": {
+          "symbol": "ndx",
+          "timeframe": "4h"
+        },
+        "n_support": 3,
+        "n_contradict": 39,
+        "session_added": 21
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En índices 4h fuera de ndx (gdaxi 1h, ni225 4h, us30 4h, sp500 4h), el reajuste diario obligado de los ETF apalancados da Sharpe de ajuste 0.89-1.25 y DSR 0.66-0.71: el flujo obligado escala con el tamaño absoluto del complejo, no con el índice.",
+        "scope": {
+          "symbol": "ni225",
+          "timeframe": "4h"
+        },
+        "n_support": 1,
+        "n_contradict": 5,
+        "session_added": 13
+      },
+      "motivo": "neta"
+    }
+  ],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

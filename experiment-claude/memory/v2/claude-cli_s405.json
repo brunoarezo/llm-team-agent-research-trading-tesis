@@ -1,0 +1,45 @@
+{
+  "team": "claude-cli",
+  "session": 405,
+  "memory_mode": "completa",
+  "terreno": null,
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En ndx (1h y 2h), la ruptura de volatilidad tras compresión de rango y el retroceso en tendencia en la primera hora no sobreviven: con meseta amplia (72-96%) y 101 operaciones caen igual en evaluación, o el óptimo de hora_entrada escapa del límite porque no hay una hora con prima propia.",
+      "scope": {
+        "symbol": "ndx",
+        "timeframe": "2h"
+      },
+      "n_support": 1,
+      "n_contradict": 21,
+      "session_added": 405
+    },
+    {
+      "kind": "design",
+      "pattern": "En pares de spread sobre megacaps de EE.UU. (msft-aapl, nvda-aapl, amzn-aapl, jpm-amzn) en 1h-4h, la reversión por z-score no sobrevive al sesgo de selección: DSR 0.52-0.56 con Sharpe bruto 1.25-1.70, y solo 6-8 de 10 vecinos superan el piso.",
+      "scope": {
+        "symbol": "msft-aapl",
+        "timeframe": "4h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 405
+    },
+    {
+      "kind": "design",
+      "pattern": "En xauusd (1h y 4h), los cortes por franja horaria o día de la semana no dejan prima explotable: con 238-287 operaciones el DSR cae a 0.36-0.58 y los costes se comen 28-36% del beneficio bruto por operación, o solo 3 de 8 vecinos superan el piso.",
+      "scope": {
+        "symbol": "xauusd",
+        "timeframe": "1h"
+      },
+      "n_support": 2,
+      "n_contradict": 19,
+      "session_added": 405
+    }
+  ],
+  "admitidas": [],
+  "desalojadas": [],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

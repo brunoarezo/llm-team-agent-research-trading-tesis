@@ -1,0 +1,122 @@
+{
+  "team": "claude-cli",
+  "session": 439,
+  "memory_mode": "v2",
+  "terreno": "MAPA DEL TERRENO (recuentos de lo que el equipo ya envió, hasta la sesión 438; no son órdenes)\n  Por familia y timeframe — envíos→aprobadas\n    pares        4h 736→14 · 2h 641→10 · 1h 986→18 · 30min 280→0 · 15min 87→0\n    reversion    4h 288→21 · 2h 227→6 · 1h 568→8 · 30min 141→2 · 15min 52→0\n    primas       4h 304→7 · 2h 180→5 · 1h 614→32 · 30min 19→1 · 15min 7→0\n    tendencia    4h 625→86 · 2h 217→31 · 1h 140→11 · 30min 22→0 · 15min 6→0\n    volatilidad  4h 290→20 · 2h 284→12 · 1h 237→9 · 30min 50→1 · 15min 31→2\n    calendario   4h 332→18 · 2h 126→4 · 1h 372→12 · 30min 21→0 · 15min 16→0\n    intradia     4h 38→1 · 2h 39→1 · 1h 512→11 · 30min 187→1 · 15min 50→0\n    liquidez     4h 17→0 · 2h 38→0 · 1h 426→5 · 30min 94→2 · 15min 126→0\n    ruptura      4h 183→21 · 2h 134→16 · 1h 92→3 · 30min 28→0 · 15min 6→0\n    otros        4h 24→4 · 2h 4→0 · 1h 42→2 · 30min 6→0 · 15min 3→0\n  Celdas más probadas — envíos→aprobadas; dónde mueren (% de los envíos)\n    pares 2h par:fx/fx         517→10         coder 1 · optimizador 29 · evaluación 68\n    pares 4h par:fx/fx         481→12         coder 1 · optimizador 40 · evaluación 56\n    pares 1h par:fx/fx         414→2          coder 2 · optimizador 32 · evaluación 65\n    pares 1h par:acc/acc       242→16         coder 5 · optimizador 22 · evaluación 66\n    tendencia 4h xauusd        152→43         coder 1 · optimizador 24 · evaluación 46\n    pares 4h par:idx/idx       120→0          coder 3 · optimizador 13 · evaluación 83\n    pares 1h par:idx/idx       113→0          coder 5 · optimizador 21 · evaluación 73\n    pares 1h par:cri/cri       95→0           coder 0 · optimizador 64 · evaluación 36\n    pares 30min par:fx/fx      93→0           coder 1 · optimizador 47 · evaluación 52\n    primas 1h sp500            78→4           coder 8 · optimizador 35 · evaluación 53\n    pares 4h par:ene/ene       69→0           coder 3 · optimizador 42 · evaluación 55\n    intradia 1h xauusd         67→1           coder 12 · optimizador 28 · evaluación 58\n    calendario 4h xauusd       65→0           coder 6 · optimizador 37 · evaluación 57\n    pares 2h par:idx/idx       63→0           coder 0 · optimizador 13 · evaluación 87\n    tendencia 4h btcusd        63→25          coder 5 · optimizador 27 · evaluación 29\n    tendencia 4h xtiusd        63→1           coder 0 · optimizador 29 · evaluación 70\n    volatilidad 4h xauusd      60→3           coder 7 · optimizador 28 · evaluación 60\n    pares 1h par:ene/ene       59→0           coder 14 · optimizador 34 · evaluación 53\n    primas 1h xauusd           58→12          coder 7 · optimizador 16 · evaluación 57\n    calendario 1h sp500        57→2           coder 18 · optimizador 28 · evaluación 51\n  Poco o nada explorado (<= 4 envíos)\n    15min: aapl, jpm, msft, uk100, ni225, nzdusd, tsla, usdcad, ...\n    30min: bnbusd, ltcusd, msft, uk100, aapl, us30, eurgbp, eurjpy, ...\n    1h: bnbusd\n    2h: aapl, msft, xrpusd, amzn, jpm, adausd, bnbusd\n    4h: ltcusd, nvda, qqq, xrpusd, aapl, tsla, adausd, bnbusd, ...\nLéelo como un mapa: muchos envíos y ninguna aprobada es terreno estéril salvo razón nueva; sin explorar es una apuesta con información cero.",
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En ethusd 1h, la tendencia con salida por devolución en ATR (Chandelier) o filtro de eficiencia del camino deja la muestra seca: 0 de 25 ensayos alcanzan 50 operaciones porque el corte por devolución reinicia la posición y el filtro de eficiencia descarta casi todas las barras.",
+      "scope": {
+        "symbol": "ethusd",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 2,
+      "session_added": 439
+    },
+    {
+      "kind": "design",
+      "pattern": "En ndx y qqq 2h, comprar la deriva con un disparador de retroceso o filtro de cinta tranquila da Sharpe 1.2-2.5 con meseta 83-100% y DSR 0.73-0.92 y cae en evaluación: el disparador solo elige el punto de entrada dentro de una exposición casi permanente al índice.",
+      "scope": {
+        "symbol": "ndx",
+        "timeframe": "2h"
+      },
+      "n_support": 1,
+      "n_contradict": 21,
+      "session_added": 439
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En usdcad 1h y msft-aapl 1h, narrar el desequilibrio de inventario del creador de mercado con proxies de OHLC/volumen no aísla prima: o las condiciones se contradicen y la señal nunca dispara, o los costes se llevan 21% del bruto y el Sharpe 1.13 cae a DSR 0.49.",
+      "scope": {
+        "symbol": "usdcad",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 1,
+      "session_added": 439
+    }
+  ],
+  "admitidas": [
+    {
+      "kind": "sterile",
+      "pattern": "En ethusd 1h, la tendencia con salida por devolución en ATR (Chandelier) o filtro de eficiencia del camino deja la muestra seca: 0 de 25 ensayos alcanzan 50 operaciones porque el corte por devolución reinicia la posición y el filtro de eficiencia descarta casi todas las barras.",
+      "scope": {
+        "symbol": "ethusd",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 2,
+      "session_added": 439
+    },
+    {
+      "kind": "design",
+      "pattern": "En ndx y qqq 2h, comprar la deriva con un disparador de retroceso o filtro de cinta tranquila da Sharpe 1.2-2.5 con meseta 83-100% y DSR 0.73-0.92 y cae en evaluación: el disparador solo elige el punto de entrada dentro de una exposición casi permanente al índice.",
+      "scope": {
+        "symbol": "ndx",
+        "timeframe": "2h"
+      },
+      "n_support": 1,
+      "n_contradict": 21,
+      "session_added": 439
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En usdcad 1h y msft-aapl 1h, narrar el desequilibrio de inventario del creador de mercado con proxies de OHLC/volumen no aísla prima: o las condiciones se contradicen y la señal nunca dispara, o los costes se llevan 21% del bruto y el Sharpe 1.13 cae a DSR 0.49.",
+      "scope": {
+        "symbol": "usdcad",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 1,
+      "session_added": 439
+    }
+  ],
+  "desalojadas": [
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En btcusd-ethusd 1h, la reversión del spread por z-score no sobrevive en ninguna variante (dislocación, bases, capitalización): ambas cripto comparten el mismo beta de mercado y el residuo no cubre el doble spread; 23-25 configuraciones sin rentabilidad o sin 50 operaciones.",
+        "scope": {
+          "symbol": "btcusd-ethusd",
+          "timeframe": "1h"
+        },
+        "n_support": 3,
+        "n_contradict": 0,
+        "session_added": 319
+      },
+      "motivo": "dormida"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En btcusd 4h, la tendencia definida por una medida continua de pendiente (regresión, VWAP, semivarianza, retroceso superficial) es frágil: solo 4-6 de 7-10 vecinos superan el piso y la meseta 100% delata exposición casi permanente a la deriva, no ventaja propia.",
+        "scope": {
+          "symbol": "btcusd",
+          "timeframe": "4h"
+        },
+        "n_support": 5,
+        "n_contradict": 35,
+        "session_added": 434
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "design",
+        "pattern": "En acciones y ETF de megacap (aapl, msft, qqq) a 4h, apilar filtros de confirmación sobre la deriva (persistencia de cierres, doble media, banda ATR) mata la muestra o el entorno: 0 de 25 ensayos con 50 operaciones, 5-6 de 8 vecinos, o Sharpe 3.30 deflactado a DSR 0.58.",
+        "scope": {
+          "symbol": "aapl",
+          "timeframe": "4h"
+        },
+        "n_support": 1,
+        "n_contradict": 0,
+        "session_added": 427
+      },
+      "motivo": "neta"
+    }
+  ],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

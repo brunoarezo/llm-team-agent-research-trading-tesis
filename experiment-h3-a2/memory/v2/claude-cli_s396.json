@@ -1,0 +1,44 @@
+{
+  "team": "claude-cli",
+  "session": 396,
+  "memory_mode": "completa",
+  "terreno": null,
+  "propuestas": [
+    {
+      "kind": "open_frontier",
+      "pattern": "En usdchf 1h-4h, los cortes de calendario semanal (cierre de semana, día de la semana, barras del viernes) no acotan ni sobreviven: no hay una hora con prima propia, el óptimo de hora_entrada o barras_viernes escapa del límite declarado buscando muestra.",
+      "scope": {
+        "symbol": "usdchf"
+      },
+      "n_support": 3,
+      "n_contradict": 5,
+      "session_added": 396
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En pares de spread entre índices del mismo bloque (sp500-us30, sp500-ndx, gdaxi-sp500) en 1h, la reversión por z-score no sobrevive: comparten el mismo beta, el residuo se come 41% del bruto en costes o no deja 50 operaciones.",
+      "scope": {
+        "symbol": "sp500-us30",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 396
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En megacaps estadounidenses (msft, jpm, amzn, tsla) en 1h, la prima overnight o de subasta de cierre no sobrevive al sesgo de selección: DSR 0.41-0.52 con Sharpe bruto 1.4-2.5, o solo 4 de 5 vecinos sobre el piso.",
+      "scope": {
+        "symbol": "msft",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 2,
+      "session_added": 396
+    }
+  ],
+  "admitidas": [],
+  "desalojadas": [],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

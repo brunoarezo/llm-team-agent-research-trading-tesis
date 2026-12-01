@@ -1,0 +1,45 @@
+{
+  "team": "claude-cli",
+  "session": 393,
+  "memory_mode": "completa",
+  "terreno": null,
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En jpm 1h, la prima overnight por compra del último tramo de la sesión no sobrevive: con 527 operaciones el DSR cae a 0.21 y los costes se llevan 40% del beneficio bruto, porque el cierre del banco megacap ya descuenta el riesgo nocturno y solo quedan ticks.",
+      "scope": {
+        "symbol": "jpm",
+        "timeframe": "1h"
+      },
+      "n_support": 2,
+      "n_contradict": 0,
+      "session_added": 393
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En btcusd y ltcusd (15min y 4h), la provisión de liquidez a liquidaciones apalancadas no sobrevive: con 75-852 operaciones el DSR queda en 0.42-0.68, los costes se llevan 50% del bruto y solo 5 de 10 vecinos superan el piso.",
+      "scope": {
+        "symbol": "btcusd",
+        "timeframe": "15min"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 393
+    },
+    {
+      "kind": "design",
+      "pattern": "En amzn, amzn-aapl y aapl-nvda 1h, las construcciones sobre megacaps con cortes de sesión o spread por z-score fallan en diseño: la señal no dispara, hold_max no está declarado en PARAM_SPACE o su óptimo escapa del límite; declarar y acotar antes.",
+      "scope": {
+        "symbol": "amzn",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 2,
+      "session_added": 393
+    }
+  ],
+  "admitidas": [],
+  "desalojadas": [],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

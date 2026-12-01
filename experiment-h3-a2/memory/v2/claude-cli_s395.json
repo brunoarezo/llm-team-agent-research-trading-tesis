@@ -1,0 +1,45 @@
+{
+  "team": "claude-cli",
+  "session": 395,
+  "memory_mode": "completa",
+  "terreno": null,
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En pares de megacaps correlacionadas (nvda-aapl, msft-amzn, nvda-msft) en 1h, la reversión del spread por z-score no sobrevive al sesgo de selección: DSR 0.39-0.73 y los costes se llevan 13-32% del bruto porque el residuo tras la beta común es menor que el doble spread.",
+      "scope": {
+        "symbol": "nvda-aapl",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 395
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En cripto de menor capitalización (xrpusd 30min, btcusd 4h), la provisión de liquidez a cascadas de liquidación no sobrevive: el corte por caída extrema deja <60 operaciones y los costes se comen 27-48% del bruto, con DSR 0.05 tras 25 ensayos.",
+      "scope": {
+        "symbol": "xrpusd",
+        "timeframe": "30min"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 395
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En sp500 y gdaxi 1h, la provisión de liquidez o venta de volatilidad anclada al rebalanceo/cierre de la sesión no sobrevive: DSR 0.21-0.58 con 152-394 operaciones, porque la subasta de cierre del índice ya absorbe el desequilibrio y solo queda ruido.",
+      "scope": {
+        "symbol": "sp500",
+        "timeframe": "1h"
+      },
+      "n_support": 2,
+      "n_contradict": 15,
+      "session_added": 395
+    }
+  ],
+  "admitidas": [],
+  "desalojadas": [],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

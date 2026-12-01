@@ -1,0 +1,45 @@
+{
+  "team": "claude-cli",
+  "session": 412,
+  "memory_mode": "completa",
+  "terreno": null,
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En nvda 1h, las construcciones de liquidity premium / provisión de liquidez por reposición de inventario del dealer no sobreviven al sesgo de selección: DSR 0.46-0.65 en 25 ensayos y los costes se llevan 14-21% del beneficio bruto por operación.",
+      "scope": {
+        "symbol": "nvda",
+        "timeframe": "1h"
+      },
+      "n_support": 2,
+      "n_contradict": 4,
+      "session_added": 412
+    },
+    {
+      "kind": "sterile",
+      "pattern": "El liquidity premium por reposición de inventario del dealer en commodities 1h (xagusd, xtiusd, xbrusd) no sobrevive: o ninguna de 21 configuraciones es rentable, o solo 8 de 10 vecinos superan el piso, o el DSR cae a 0.65 — el ciclo de inventario no deja prima acotable.",
+      "scope": {
+        "symbol": "xtiusd",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 3,
+      "session_added": 412
+    },
+    {
+      "kind": "design",
+      "pattern": "El patrón intradía de hora del día sobre cruces del G10 en 1h (eurgbp, usdchf, usdjpy, usdcad) es inestable o no acota: solo 4-5 de 6-8 vecinos superan el piso, meseta 8-40% y el óptimo de hora_ini/ancho_ventana escapa del límite declarado.",
+      "scope": {
+        "symbol": "eurgbp",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 412
+    }
+  ],
+  "admitidas": [],
+  "desalojadas": [],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

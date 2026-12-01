@@ -1,0 +1,45 @@
+{
+  "team": "claude-cli",
+  "session": 400,
+  "memory_mode": "completa",
+  "terreno": null,
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En eurjpy (1h-4h) y audusd 1h, el carry intradía o el diferencial de financiación no deja prima explotable: el swap se devenga una vez al día mientras la entrada intradía paga spread en cada rotación, y los costes se llevan 29-41% del bruto por operación.",
+      "scope": {
+        "symbol": "eurjpy",
+        "timeframe": "4h"
+      },
+      "n_support": 1,
+      "n_contradict": 2,
+      "session_added": 400
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En msft-amzn 1h, la reversión del spread entre las dos megacaps de nube no sobrevive al sesgo de selección pese a 99-209 operaciones: ambas comparten el mismo factor de plataforma y el Sharpe alto del óptimo se desinfla a DSR 0.05-0.58 tras 25 ensayos.",
+      "scope": {
+        "symbol": "msft-amzn",
+        "timeframe": "1h"
+      },
+      "n_support": 2,
+      "n_contradict": 5,
+      "session_added": 400
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En ethusd (15min-1h), la provisión de liquidez a la liquidación forzada no sobrevive a costes: con 1165 operaciones el rebote por evento es menor que el doble cruce, los costes se llevan 57% del bruto y el Sharpe cae a -0.21 al duplicarlos.",
+      "scope": {
+        "symbol": "ethusd",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 2,
+      "session_added": 400
+    }
+  ],
+  "admitidas": [],
+  "desalojadas": [],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

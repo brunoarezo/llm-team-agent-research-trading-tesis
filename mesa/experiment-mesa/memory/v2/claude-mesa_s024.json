@@ -1,0 +1,122 @@
+{
+  "team": "claude-mesa",
+  "session": 24,
+  "memory_mode": "v2",
+  "terreno": "MAPA DEL TERRENO (recuentos de lo ya enviado: el equipo de control hasta su sesión 416, más las sesiones propias hasta la 23; no son órdenes)\n  Por familia y timeframe — envíos→aprobadas\n    pares        4h 729→13 · 2h 643→10 · 1h 975→18 · 30min 279→0 · 15min 86→0\n    reversion    4h 374→43 · 2h 237→6 · 1h 567→8 · 30min 140→2 · 15min 52→0\n    primas       4h 302→7 · 2h 181→4 · 1h 606→36 · 30min 15→1 · 15min 11→0\n    tendencia    4h 640→90 · 2h 178→23 · 1h 128→12 · 30min 22→0 · 15min 10→1\n    volatilidad  4h 291→20 · 2h 282→13 · 1h 239→9 · 30min 56→2 · 15min 21→2\n    calendario   4h 327→18 · 2h 121→4 · 1h 371→12 · 30min 20→0 · 15min 14→0\n    intradia     4h 44→3 · 2h 45→1 · 1h 502→10 · 30min 182→1 · 15min 50→0\n    liquidez     4h 14→0 · 2h 35→0 · 1h 407→5 · 30min 89→2 · 15min 120→0\n    ruptura      4h 219→34 · 2h 117→15 · 1h 93→3 · 30min 27→0 · 15min 10→0\n    otros        4h 41→9 · 2h 9→3 · 1h 41→2 · 30min 6→0 · 15min 3→0\n  Celdas más probadas — envíos→aprobadas; dónde mueren (% de los envíos)\n    pares 2h par:fx/fx         520→10         coder 1 · optimizador 29 · evaluación 68\n    pares 4h par:fx/fx         478→11         coder 1 · optimizador 40 · evaluación 56\n    pares 1h par:fx/fx         412→2          coder 2 · optimizador 32 · evaluación 65\n    pares 1h par:acc/acc       235→16         coder 5 · optimizador 22 · evaluación 66\n    tendencia 4h xauusd        193→54         coder 2 · optimizador 23 · evaluación 47\n    pares 4h par:idx/idx       120→0          coder 3 · optimizador 13 · evaluación 83\n    pares 1h par:idx/idx       112→0          coder 5 · optimizador 21 · evaluación 73\n    pares 1h par:cri/cri       94→0           coder 0 · optimizador 65 · evaluación 35\n    pares 30min par:fx/fx      93→0           coder 1 · optimizador 47 · evaluación 52\n    ruptura 4h xauusd          93→27          coder 4 · optimizador 29 · evaluación 38\n    reversion 4h ndx           87→28          coder 1 · optimizador 20 · evaluación 47\n    primas 1h sp500            74→4           coder 8 · optimizador 35 · evaluación 51\n    pares 4h par:ene/ene       68→0           coder 3 · optimizador 43 · evaluación 54\n    primas 1h xauusd           66→14          coder 6 · optimizador 20 · evaluación 53\n    intradia 1h xauusd         65→1           coder 12 · optimizador 29 · evaluación 57\n    calendario 4h xauusd       64→0           coder 6 · optimizador 36 · evaluación 58\n    tendencia 4h xtiusd        63→1           coder 0 · optimizador 29 · evaluación 70\n    pares 2h par:idx/idx       62→0           coder 0 · optimizador 11 · evaluación 89\n    volatilidad 4h xauusd      60→3           coder 7 · optimizador 30 · evaluación 58\n    pares 1h par:ene/ene       59→0           coder 14 · optimizador 34 · evaluación 53\n  Poco o nada explorado (<= 4 envíos)\n    15min: aapl, nzdusd, uk100, us30, xbrusd, audusd, jpm, ni225, ...\n    30min: bnbusd, msft, uk100, eurjpy, ltcusd, aapl, usdcad, eurgbp, ...\n    1h: bnbusd\n    2h: adausd, bnbusd, aapl, ltcusd, jpm, solusd, xrpusd, tsla, ...\n    4h: adausd, bnbusd, solusd, ltcusd, xrpusd, aapl, jpm, tsla, ...\nLéelo como un mapa: muchos envíos y ninguna aprobada es terreno estéril salvo razón nueva; sin explorar es una apuesta con información cero.",
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En aapl 2h, el desequilibrio de la subasta de apertura medido por volumen relativo (alto o bajo contra la mediana de su propia hora) no discrimina: el umbral se fuga al extremo laxo y queda el estado de precio intrabarra, con Sharpe 1.17 que cae a DSR 0.58 y meseta 89%.",
+      "scope": {
+        "symbol": "aapl",
+        "timeframe": "2h"
+      },
+      "n_support": 2,
+      "n_contradict": 0,
+      "session_added": 24
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En jpm 1h y tsla 2h, el valle de volumen del mediodía contra la mediana de su propia hora como ancla de reanudación no crea condición: o la señal nunca dispara, o deja meseta 100% con 25% del bruto comido por costes, porque el flujo cruzado de la megacap no deja hora desierta.",
+      "scope": {
+        "symbol": "jpm",
+        "timeframe": "1h"
+      },
+      "n_support": 3,
+      "n_contradict": 0,
+      "session_added": 24
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En xauusd 4h, la sequía de volumen durante la formación del techo no discrimina la ruptura que cede: el optimizador empuja su umbral al punto neutro y la anula (señal sin disparos o DSR 0.69 con meseta 94%), quedando ruptura con colchón que ya captura la compresión de rango.",
+      "scope": {
+        "symbol": "xauusd",
+        "timeframe": "4h"
+      },
+      "n_support": 4,
+      "n_contradict": 93,
+      "session_added": 24
+    }
+  ],
+  "admitidas": [
+    {
+      "kind": "sterile",
+      "pattern": "En aapl 2h, el desequilibrio de la subasta de apertura medido por volumen relativo (alto o bajo contra la mediana de su propia hora) no discrimina: el umbral se fuga al extremo laxo y queda el estado de precio intrabarra, con Sharpe 1.17 que cae a DSR 0.58 y meseta 89%.",
+      "scope": {
+        "symbol": "aapl",
+        "timeframe": "2h"
+      },
+      "n_support": 2,
+      "n_contradict": 0,
+      "session_added": 24
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En jpm 1h y tsla 2h, el valle de volumen del mediodía contra la mediana de su propia hora como ancla de reanudación no crea condición: o la señal nunca dispara, o deja meseta 100% con 25% del bruto comido por costes, porque el flujo cruzado de la megacap no deja hora desierta.",
+      "scope": {
+        "symbol": "jpm",
+        "timeframe": "1h"
+      },
+      "n_support": 3,
+      "n_contradict": 0,
+      "session_added": 24
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En xauusd 4h, la sequía de volumen durante la formación del techo no discrimina la ruptura que cede: el optimizador empuja su umbral al punto neutro y la anula (señal sin disparos o DSR 0.69 con meseta 94%), quedando ruptura con colchón que ya captura la compresión de rango.",
+      "scope": {
+        "symbol": "xauusd",
+        "timeframe": "4h"
+      },
+      "n_support": 4,
+      "n_contradict": 93,
+      "session_added": 24
+    }
+  ],
+  "desalojadas": [
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En primas 1h-2h sobre ndx y xbrusd, anclar la entrada a la concesión de un cruce de apertura o ventana de cierre deja el óptimo en un pico: 4 de 5-6 vecinos superan el piso y uno cae debajo, porque el evento solo paga en la esquina exacta del umbral en sigmas.",
+        "scope": {
+          "symbol": "ndx",
+          "timeframe": "1h"
+        },
+        "n_support": 2,
+        "n_contradict": 16,
+        "session_added": 20
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "design",
+        "pattern": "En trend_following 4h sobre btcusd, filtrar el momento con un cociente de volatilidad corta/larga o un colchón de ruptura cuyo extremo laxo degenera en cero no crea condición: meseta 92-100% y DSR 0.90-0.98 indican que el eje solo regula el tiempo dentro y lo medido es la deriva.",
+        "scope": {
+          "symbol": "btcusd",
+          "timeframe": "4h"
+        },
+        "n_support": 3,
+        "n_contradict": 29,
+        "session_added": 20
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "design",
+        "pattern": "En xauusd 4h, declarar exit_div, trail_n o cualquier eje de salida sin tope ligado al horizonte de la señal deja el óptimo fuera del límite declarado: el optimizador compra Sharpe estirando la salida y lo medido es el borde de la rejilla, no el nivel ni el fixing.",
+        "scope": {
+          "symbol": "xauusd",
+          "timeframe": "4h"
+        },
+        "n_support": 3,
+        "n_contradict": 93,
+        "session_added": 20
+      },
+      "motivo": "neta"
+    }
+  ],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

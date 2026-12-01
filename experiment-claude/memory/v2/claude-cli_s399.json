@@ -1,0 +1,56 @@
+{
+  "team": "claude-cli",
+  "session": 399,
+  "memory_mode": "completa",
+  "terreno": null,
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En nvda, jpm y amzn 1h, la prima overnight (compra del último tramo y venta en la apertura) no sobrevive: la megacap cotiza en preapertura y posmercado, así que el hueco ya está en precio y lo que queda se lo comen los costes (57% del bruto en jpm con 717 operaciones).",
+      "scope": {
+        "symbol": "jpm",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 399
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En spreads entre megacaps del mismo índice (nvda-msft, aapl-msft, sp500-us30) en 1h-2h, la reversión por z-score no sobrevive: ambas patas comparten el mismo beta y el residuo deja 32-63% del bruto en costes, con DSR 0.57-0.59 tras 25 ensayos.",
+      "scope": {
+        "symbol": "nvda-msft",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 399
+    },
+    {
+      "kind": "design",
+      "pattern": "En liquidity_provision sobre btcusd, ethusd y xauusd 1h, condicionar la entrada a caída y desapalancamiento simultáneos o no dispara nunca o deja la meseta en 8%: el umbral de cascada y el de caída se contradicen en la misma barra.",
+      "scope": {
+        "symbol": "btcusd",
+        "timeframe": "1h"
+      },
+      "n_support": 2,
+      "n_contradict": 4,
+      "session_added": 399
+    },
+    {
+      "kind": "open_frontier",
+      "pattern": "En trend_following sobre gdaxi y btcusd 4h, parametrizar la longitud de canal o salida (canal_bars, exit_len, slope_lag) deja el óptimo pegado al límite superior: el horizonte 4h necesita ventanas más largas que las declaradas, hay que ampliar el rango o fijarlo.",
+      "scope": {
+        "symbol": "gdaxi",
+        "timeframe": "4h"
+      },
+      "n_support": 1,
+      "n_contradict": 1,
+      "session_added": 399
+    }
+  ],
+  "admitidas": [],
+  "desalojadas": [],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

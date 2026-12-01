@@ -1,0 +1,121 @@
+{
+  "team": "claude-cli",
+  "session": 437,
+  "memory_mode": "v2",
+  "terreno": "MAPA DEL TERRENO (recuentos de lo que el equipo ya envió, hasta la sesión 436; no son órdenes)\n  Por familia y timeframe — envíos→aprobadas\n    pares        4h 756→15 · 2h 651→11 · 1h 999→18 · 30min 280→0 · 15min 88→0\n    reversion    4h 277→20 · 2h 234→7 · 1h 567→8 · 30min 146→2 · 15min 55→0\n    primas       4h 329→10 · 2h 186→5 · 1h 618→33 · 30min 13→1 · 15min 5→0\n    volatilidad  4h 303→24 · 2h 289→13 · 1h 240→9 · 30min 48→1 · 15min 20→2\n    tendencia    4h 569→71 · 2h 163→20 · 1h 127→11 · 30min 22→0 · 15min 4→0\n    calendario   4h 337→20 · 2h 126→4 · 1h 379→12 · 30min 20→0 · 15min 14→0\n    intradia     4h 35→1 · 2h 38→1 · 1h 541→15 · 30min 192→2 · 15min 52→0\n    liquidez     4h 35→1 · 2h 48→0 · 1h 465→8 · 30min 99→2 · 15min 130→0\n    ruptura      4h 150→16 · 2h 82→10 · 1h 96→4 · 30min 27→0 · 15min 6→0\n    otros        4h 27→5 · 2h 4→0 · 1h 41→2 · 30min 6→0 · 15min 3→0\n  Celdas más probadas — envíos→aprobadas; dónde mueren (% de los envíos)\n    pares 2h par:fx/fx         523→11         coder 1 · optimizador 28 · evaluación 69\n    pares 4h par:fx/fx         493→13         coder 1 · optimizador 40 · evaluación 56\n    pares 1h par:fx/fx         414→2          coder 2 · optimizador 32 · evaluación 65\n    pares 1h par:acc/acc       252→16         coder 6 · optimizador 21 · evaluación 67\n    tendencia 4h xauusd        156→43         coder 1 · optimizador 25 · evaluación 46\n    pares 4h par:idx/idx       123→0          coder 4 · optimizador 13 · evaluación 83\n    pares 1h par:idx/idx       113→0          coder 5 · optimizador 21 · evaluación 73\n    pares 1h par:cri/cri       95→0           coder 0 · optimizador 64 · evaluación 36\n    pares 30min par:fx/fx      93→0           coder 1 · optimizador 47 · evaluación 52\n    primas 1h sp500            78→4           coder 8 · optimizador 36 · evaluación 51\n    intradia 1h xauusd         69→1           coder 12 · optimizador 29 · evaluación 58\n    pares 4h par:ene/ene       69→0           coder 3 · optimizador 42 · evaluación 55\n    calendario 4h xauusd       66→0           coder 6 · optimizador 36 · evaluación 58\n    pares 2h par:idx/idx       63→0           coder 0 · optimizador 13 · evaluación 87\n    tendencia 4h xtiusd        63→1           coder 0 · optimizador 29 · evaluación 70\n    primas 4h audjpy           61→1           coder 2 · optimizador 20 · evaluación 77\n    volatilidad 4h xauusd      61→3           coder 7 · optimizador 30 · evaluación 59\n    calendario 1h sp500        59→2           coder 17 · optimizador 29 · evaluación 51\n    pares 1h par:ene/ene       59→0           coder 14 · optimizador 34 · evaluación 53\n    pares 4h par:met/met       56→0           coder 0 · optimizador 82 · evaluación 18\n  Poco o nada explorado (<= 4 envíos)\n    15min: aapl, jpm, msft, uk100, us30, xbrusd, amzn, nzdusd, ...\n    30min: bnbusd, uk100, ltcusd, eurjpy, aapl, jpm, msft, us30, ...\n    2h: aapl, bnbusd, xrpusd, adausd, solusd, amzn, jpm, ltcusd, ...\n    4h: adausd, bnbusd, ltcusd, solusd, aapl, jpm, msft, nvda, ...\nLéelo como un mapa: muchos envíos y ninguna aprobada es terreno estéril salvo razón nueva; sin explorar es una apuesta con información cero.",
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En pares de divisas que comparten la pata del dólar (usdjpy-usdchf, usdjpy-usdcad 2h, usdcad-usdchf 4h), la reversión del spread por z-score no sobrevive: el residuo es el cruce cruzado (chfjpy, cadchf) de pocos pips, los costes se llevan 11-31% del bruto y el DSR cae a 0.20-0.65.",
+      "scope": {
+        "symbol": "usdjpy-usdchf",
+        "timeframe": "2h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 437
+    },
+    {
+      "kind": "design",
+      "pattern": "En usdjpy y msft 1h, la prima de calendario anclada a un evento programado (rollover triple del miércoles, traspaso del riesgo de fin de semana) no sobrevive: la fecha es pública y ya está en precio, y el corte deja 58-120 operaciones, así que Sharpe 0.87-2.14 cae a DSR 0.30-0.59.",
+      "scope": {
+        "symbol": "usdjpy",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 3,
+      "session_added": 437
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En ni225 4h y amzn 2h, revertir o absorber el hueco de apertura (y la sobrerreacción del índice en calma) es estéril o se desinfla: la primera barra de 2-4h ya contiene el retroceso; 0 de 2-15 configuraciones rentables y DSR 0.84 cuando hay muestra.",
+      "scope": {
+        "symbol": "ni225",
+        "timeframe": "4h"
+      },
+      "n_support": 2,
+      "n_contradict": 5,
+      "session_added": 437
+    }
+  ],
+  "admitidas": [
+    {
+      "kind": "sterile",
+      "pattern": "En pares de divisas que comparten la pata del dólar (usdjpy-usdchf, usdjpy-usdcad 2h, usdcad-usdchf 4h), la reversión del spread por z-score no sobrevive: el residuo es el cruce cruzado (chfjpy, cadchf) de pocos pips, los costes se llevan 11-31% del bruto y el DSR cae a 0.20-0.65.",
+      "scope": {
+        "symbol": "usdjpy-usdchf",
+        "timeframe": "2h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 437
+    },
+    {
+      "kind": "design",
+      "pattern": "En usdjpy y msft 1h, la prima de calendario anclada a un evento programado (rollover triple del miércoles, traspaso del riesgo de fin de semana) no sobrevive: la fecha es pública y ya está en precio, y el corte deja 58-120 operaciones, así que Sharpe 0.87-2.14 cae a DSR 0.30-0.59.",
+      "scope": {
+        "symbol": "usdjpy",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 3,
+      "session_added": 437
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En ni225 4h y amzn 2h, revertir o absorber el hueco de apertura (y la sobrerreacción del índice en calma) es estéril o se desinfla: la primera barra de 2-4h ya contiene el retroceso; 0 de 2-15 configuraciones rentables y DSR 0.84 cuando hay muestra.",
+      "scope": {
+        "symbol": "ni225",
+        "timeframe": "4h"
+      },
+      "n_support": 2,
+      "n_contradict": 5,
+      "session_added": 437
+    }
+  ],
+  "desalojadas": [
+    {
+      "regla": {
+        "kind": "design",
+        "pattern": "En xagusd y gdaxi 4h, la ruptura de canal/Donchian con filtro de participación y arrastre no sobrevive: el filtro recorta la muestra a 67-71 operaciones, así que un Sharpe de 0.54-0.59 se desinfla a DSR 0.39-0.58 tras 25 ensayos pese a costes bajos.",
+        "scope": {
+          "symbol": "xagusd",
+          "timeframe": "4h"
+        },
+        "n_support": 1,
+        "n_contradict": 0,
+        "session_added": 426
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "design",
+        "pattern": "En triángulos de cruces del yen (eurjpy-audjpy, eurjpy-gbpjpy) a 4h, la reversión del residuo por z-score no sobrevive: al compartir la pata del yen el residuo es el cruce cruzado (euraud, eurgbp), de pocos pips, y los costes se llevan 13-48% del bruto (DSR 0.37).",
+        "scope": {
+          "symbol": "eurjpy-audjpy",
+          "timeframe": "4h"
+        },
+        "n_support": 1,
+        "n_contradict": 0,
+        "session_added": 426
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En xtiusd a 1h-4h, cobrar prima por el flujo obligado programado (settlement, ventana del informe de inventarios, percentil de volatilidad) es estéril o no sobrevive: el flujo se ejecuta en subasta y ya está en precio; 0 de 21 configuraciones rentables y DSR 0.31-0.52 con 71-206 operaciones.",
+        "scope": {
+          "symbol": "xtiusd"
+        },
+        "n_support": 3,
+        "n_contradict": 7,
+        "session_added": 433
+      },
+      "motivo": "neta"
+    }
+  ],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

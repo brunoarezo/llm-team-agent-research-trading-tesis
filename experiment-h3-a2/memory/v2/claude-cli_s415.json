@@ -1,0 +1,45 @@
+{
+  "team": "claude-cli",
+  "session": 415,
+  "memory_mode": "completa",
+  "terreno": null,
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En usdchf (30min) y usdjpy (30min), las construcciones de prima de iliquidez o estacionalidad por traspaso de sesión no sobreviven al doble de costes: los costes se llevan 51-67% del beneficio bruto y el Sharpe pasa a negativo, porque el desplazamiento en el traspaso es de pocos pips.",
+      "scope": {
+        "symbol": "usdchf",
+        "timeframe": "30min"
+      },
+      "n_support": 2,
+      "n_contradict": 0,
+      "session_added": 415
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En nvda y tsla 1h, la provisión de liquidez al desequilibrio de inventario (cierre, apertura, tramo medio) es inestable: solo 1-3 de 5-7 vecinos superan el piso, porque el libro de la megacap absorbe el desequilibrio y el resultado cuelga del umbral exacto de tics.",
+      "scope": {
+        "symbol": "nvda",
+        "timeframe": "1h"
+      },
+      "n_support": 2,
+      "n_contradict": 4,
+      "session_added": 415
+    },
+    {
+      "kind": "design",
+      "pattern": "En eurjpy y gdaxi 1h, los patrones intradía de solapamiento o reversión del desequilibrio de sesión no superan el sesgo de selección: con 191-454 operaciones el DSR queda en 0.25-0.55 tras 25 ensayos, porque el Sharpe bruto sale de barrer horas de corte, no de una prima.",
+      "scope": {
+        "symbol": "eurjpy",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 1,
+      "session_added": 415
+    }
+  ],
+  "admitidas": [],
+  "desalojadas": [],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

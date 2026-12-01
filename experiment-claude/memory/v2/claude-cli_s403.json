@@ -1,0 +1,45 @@
+{
+  "team": "claude-cli",
+  "session": 403,
+  "memory_mode": "completa",
+  "terreno": null,
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En nvda, msft y jpm 1h, la provisión de liquidez o absorción del desequilibrio intradía (desplome de primera hora, hora de almuerzo, media sesión) no dispara o es frágil: el libro de la megacap absorbe el desequilibrio dentro de la propia barra y la condición de tamaño nunca se cumple.",
+      "scope": {
+        "symbol": "nvda",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 4,
+      "session_added": 403
+    },
+    {
+      "kind": "open_frontier",
+      "pattern": "En xauusd y btcusd (30min-1h), las construcciones de prima/estacionalidad horaria parametrizadas por hora_inicio y ventana_horas no acotan ni son estables: no hay una hora con prima propia, el óptimo escapa del límite buscando muestra y 5-6 de 8 vecinos superan el piso.",
+      "scope": {
+        "symbol": "xauusd",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 19,
+      "session_added": 403
+    },
+    {
+      "kind": "design",
+      "pattern": "En pares de spread sobre megacaps de distinto sector (nvda-msft) o índices de distinta plaza (gdaxi-uk100) en 1h-2h, la reversión por z-score no sobrevive al sesgo de selección: DSR 0.50-0.59 con 60-83 operaciones y 11-15% del bruto en costes, porque no hay cointegración real.",
+      "scope": {
+        "symbol": "nvda-msft",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 403
+    }
+  ],
+  "admitidas": [],
+  "desalojadas": [],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

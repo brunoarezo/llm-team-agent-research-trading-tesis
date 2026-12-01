@@ -1,0 +1,121 @@
+{
+  "team": "claude-mesa",
+  "session": 12,
+  "memory_mode": "v2",
+  "terreno": "MAPA DEL TERRENO (recuentos de lo ya enviado: el equipo de control hasta su sesión 416, más las sesiones propias hasta la 11; no son órdenes)\n  Por familia y timeframe — envíos→aprobadas\n    pares        4h 728→13 · 2h 640→10 · 1h 973→18 · 30min 279→0 · 15min 86→0\n    reversion    4h 323→38 · 2h 231→6 · 1h 563→8 · 30min 140→2 · 15min 52→0\n    primas       4h 301→7 · 2h 177→4 · 1h 596→33 · 30min 13→1 · 15min 11→0\n    tendencia    4h 609→83 · 2h 170→21 · 1h 125→12 · 30min 22→0 · 15min 9→1\n    volatilidad  4h 280→20 · 2h 280→12 · 1h 237→9 · 30min 48→1 · 15min 19→2\n    calendario   4h 327→18 · 2h 120→4 · 1h 371→12 · 30min 20→0 · 15min 14→0\n    intradia     4h 41→3 · 2h 37→1 · 1h 501→10 · 30min 182→1 · 15min 50→0\n    liquidez     4h 14→0 · 2h 35→0 · 1h 406→5 · 30min 89→2 · 15min 120→0\n    ruptura      4h 180→24 · 2h 90→11 · 1h 89→3 · 30min 27→0 · 15min 10→0\n    otros        4h 15→0 · 2h 4→0 · 1h 41→2 · 30min 6→0 · 15min 3→0\n  Celdas más probadas — envíos→aprobadas; dónde mueren (% de los envíos)\n    pares 2h par:fx/fx         517→10         coder 1 · optimizador 29 · evaluación 68\n    pares 4h par:fx/fx         477→11         coder 1 · optimizador 40 · evaluación 56\n    pares 1h par:fx/fx         412→2          coder 2 · optimizador 32 · evaluación 65\n    pares 1h par:acc/acc       233→16         coder 5 · optimizador 22 · evaluación 66\n    tendencia 4h xauusd        178→52         coder 2 · optimizador 23 · evaluación 46\n    pares 4h par:idx/idx       120→0          coder 3 · optimizador 13 · evaluación 83\n    pares 1h par:idx/idx       112→0          coder 5 · optimizador 21 · evaluación 73\n    pares 1h par:cri/cri       94→0           coder 0 · optimizador 65 · evaluación 35\n    pares 30min par:fx/fx      93→0           coder 1 · optimizador 47 · evaluación 52\n    primas 1h sp500            74→4           coder 8 · optimizador 35 · evaluación 51\n    ruptura 4h xauusd          71→19          coder 3 · optimizador 34 · evaluación 37\n    pares 4h par:ene/ene       68→0           coder 3 · optimizador 43 · evaluación 54\n    intradia 1h xauusd         65→1           coder 12 · optimizador 29 · evaluación 57\n    calendario 4h xauusd       64→0           coder 6 · optimizador 36 · evaluación 58\n    tendencia 4h xtiusd        63→1           coder 0 · optimizador 29 · evaluación 70\n    pares 2h par:idx/idx       62→0           coder 0 · optimizador 11 · evaluación 89\n    primas 1h xauusd           62→13          coder 5 · optimizador 18 · evaluación 56\n    volatilidad 4h xauusd      60→3           coder 7 · optimizador 30 · evaluación 58\n    pares 1h par:ene/ene       59→0           coder 14 · optimizador 34 · evaluación 53\n    reversion 4h ndx           59→24          coder 2 · optimizador 14 · evaluación 44\n  Poco o nada explorado (<= 4 envíos)\n    15min: aapl, nzdusd, uk100, us30, xbrusd, audusd, jpm, ni225, ...\n    30min: bnbusd, msft, uk100, eurjpy, ltcusd, aapl, us30, usdcad, ...\n    1h: bnbusd\n    2h: adausd, bnbusd, xrpusd, aapl, jpm, ltcusd, msft, tsla, ...\n    4h: adausd, bnbusd, solusd, jpm, ltcusd, xrpusd, aapl, msft, ...\nLéelo como un mapa: muchos envíos y ninguna aprobada es terreno estéril salvo razón nueva; sin explorar es una apuesta con información cero.",
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En sp500 4h, comprar la desviación negativa contra un ancla de media o VWAP de ventana libre no deja Sharpe separable: el optimizador alarga la ventana y baja el umbral hasta que la señal es 'índice bajo su media larga', con 64-90 operaciones y DSR 0.48-0.54 tras 25 ensayos.",
+      "scope": {
+        "symbol": "sp500",
+        "timeframe": "4h"
+      },
+      "n_support": 4,
+      "n_contradict": 29,
+      "session_added": 12
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En altcoins 1h-2h (adausd, ltcusd, xrpusd), la reversión al residuo de su propia ventana y las rupturas de una barra no cubren el coste: éste se lleva 22-54% del beneficio bruto por operación y el Sharpe 0.33-0.61 cae a DSR 0.39-0.64 tras 25 ensayos.",
+      "scope": {
+        "symbol": "adausd",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 12
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En audusd 1h, la ruptura del techo de n jornadas de bróker ya cerradas no define región robusta: el óptimo es un pico aislado y con 2-4 vecinos siempre uno cae bajo el piso, sin que refinar la grilla de jornadas o tenencia lo ensanche.",
+      "scope": {
+        "symbol": "audusd",
+        "timeframe": "1h"
+      },
+      "n_support": 2,
+      "n_contradict": 2,
+      "session_added": 12
+    }
+  ],
+  "admitidas": [
+    {
+      "kind": "sterile",
+      "pattern": "En sp500 4h, comprar la desviación negativa contra un ancla de media o VWAP de ventana libre no deja Sharpe separable: el optimizador alarga la ventana y baja el umbral hasta que la señal es 'índice bajo su media larga', con 64-90 operaciones y DSR 0.48-0.54 tras 25 ensayos.",
+      "scope": {
+        "symbol": "sp500",
+        "timeframe": "4h"
+      },
+      "n_support": 4,
+      "n_contradict": 29,
+      "session_added": 12
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En altcoins 1h-2h (adausd, ltcusd, xrpusd), la reversión al residuo de su propia ventana y las rupturas de una barra no cubren el coste: éste se lleva 22-54% del beneficio bruto por operación y el Sharpe 0.33-0.61 cae a DSR 0.39-0.64 tras 25 ensayos.",
+      "scope": {
+        "symbol": "adausd",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 12
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En audusd 1h, la ruptura del techo de n jornadas de bróker ya cerradas no define región robusta: el óptimo es un pico aislado y con 2-4 vecinos siempre uno cae bajo el piso, sin que refinar la grilla de jornadas o tenencia lo ensanche.",
+      "scope": {
+        "symbol": "audusd",
+        "timeframe": "1h"
+      },
+      "n_support": 2,
+      "n_contradict": 2,
+      "session_added": 12
+    }
+  ],
+  "desalojadas": [
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En eurusd-gbpusd 1h, la reversión del spread por z-score (con salida por decaimiento temporal o fade de apertura de Londres) no sobrevive pese a 361 operaciones: el residuo es eurgbp, cuyo rango de pocos pips no cubre el doble cruce de dos patas.",
+        "scope": {
+          "symbol": "eurusd-gbpusd",
+          "timeframe": "1h"
+        },
+        "n_support": 3,
+        "n_contradict": 0,
+        "session_added": 272
+      },
+      "motivo": "dormida"
+    },
+    {
+      "regla": {
+        "kind": "design",
+        "pattern": "En qqq 1h, la prima overnight y de cierre de semana construida con condiciones de debilidad relativa o cierre bajo umbral no llega a disparar ni a alinear formas: las condiciones se contradicen o se comparan arrays de distinta longitud entre activo y referencia.",
+        "scope": {
+          "symbol": "qqq",
+          "timeframe": "1h"
+        },
+        "n_support": 3,
+        "n_contradict": 0,
+        "session_added": 292
+      },
+      "motivo": "dormida"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En pares de spread sobre xbrusd-xtiusd (1h, 2h y 4h), la reversión por z-score no sobrevive en ningún horizonte ni normalización: ambos crudos comparten el mismo barril y el residuo de céntimos no cubre el doble spread de las dos patas.",
+        "scope": {
+          "symbol": "xbrusd-xtiusd"
+        },
+        "n_support": 3,
+        "n_contradict": 0,
+        "session_added": 314
+      },
+      "motivo": "dormida"
+    }
+  ],
+  "dormidas_vigentes": 8,
+  "reglas_en_memoria": 40
+}

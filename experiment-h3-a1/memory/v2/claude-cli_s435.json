@@ -1,0 +1,120 @@
+{
+  "team": "claude-cli",
+  "session": 435,
+  "memory_mode": "v2",
+  "terreno": "MAPA DEL TERRENO (recuentos de lo que el equipo ya envió, hasta la sesión 434; no son órdenes)\n  Por familia y timeframe — envíos→aprobadas\n    pares        4h 756→15 · 2h 651→11 · 1h 995→18 · 30min 280→0 · 15min 88→0\n    reversion    4h 276→20 · 2h 233→7 · 1h 567→8 · 30min 146→2 · 15min 55→0\n    primas       4h 327→9 · 2h 186→5 · 1h 616→33 · 30min 13→1 · 15min 4→0\n    volatilidad  4h 297→23 · 2h 288→13 · 1h 239→9 · 30min 48→1 · 15min 20→2\n    tendencia    4h 566→71 · 2h 161→20 · 1h 126→11 · 30min 22→0 · 15min 4→0\n    calendario   4h 337→20 · 2h 126→4 · 1h 378→12 · 30min 20→0 · 15min 14→0\n    intradia     4h 35→1 · 2h 38→1 · 1h 536→14 · 30min 192→2 · 15min 51→0\n    liquidez     4h 33→1 · 2h 48→0 · 1h 462→8 · 30min 98→2 · 15min 128→0\n    ruptura      4h 147→15 · 2h 81→10 · 1h 96→4 · 30min 27→0 · 15min 6→0\n    otros        4h 25→4 · 2h 4→0 · 1h 41→2 · 30min 6→0 · 15min 3→0\n  Celdas más probadas — envíos→aprobadas; dónde mueren (% de los envíos)\n    pares 2h par:fx/fx         523→11         coder 1 · optimizador 28 · evaluación 69\n    pares 4h par:fx/fx         493→13         coder 1 · optimizador 40 · evaluación 56\n    pares 1h par:fx/fx         414→2          coder 2 · optimizador 32 · evaluación 65\n    pares 1h par:acc/acc       249→16         coder 6 · optimizador 21 · evaluación 67\n    tendencia 4h xauusd        156→43         coder 1 · optimizador 25 · evaluación 46\n    pares 4h par:idx/idx       123→0          coder 4 · optimizador 13 · evaluación 83\n    pares 1h par:idx/idx       113→0          coder 5 · optimizador 21 · evaluación 73\n    pares 1h par:cri/cri       95→0           coder 0 · optimizador 64 · evaluación 36\n    pares 30min par:fx/fx      93→0           coder 1 · optimizador 47 · evaluación 52\n    primas 1h sp500            78→4           coder 8 · optimizador 36 · evaluación 51\n    intradia 1h xauusd         69→1           coder 12 · optimizador 29 · evaluación 58\n    pares 4h par:ene/ene       69→0           coder 3 · optimizador 42 · evaluación 55\n    calendario 4h xauusd       66→0           coder 6 · optimizador 36 · evaluación 58\n    pares 2h par:idx/idx       63→0           coder 0 · optimizador 13 · evaluación 87\n    tendencia 4h xtiusd        63→1           coder 0 · optimizador 29 · evaluación 70\n    volatilidad 4h xauusd      61→3           coder 7 · optimizador 30 · evaluación 59\n    primas 4h audjpy           60→1           coder 2 · optimizador 20 · evaluación 77\n    calendario 1h sp500        59→2           coder 17 · optimizador 29 · evaluación 51\n    pares 1h par:ene/ene       59→0           coder 14 · optimizador 34 · evaluación 53\n    pares 4h par:met/met       56→0           coder 0 · optimizador 82 · evaluación 18\n  Poco o nada explorado (<= 4 envíos)\n    15min: aapl, jpm, msft, uk100, us30, xbrusd, amzn, audusd, ...\n    30min: bnbusd, uk100, ltcusd, eurjpy, aapl, jpm, msft, us30, ...\n    2h: aapl, adausd, bnbusd, xrpusd, solusd, amzn, jpm, ltcusd, ...\n    4h: adausd, bnbusd, jpm, ltcusd, solusd, aapl, msft, nvda, ...\nLéelo como un mapa: muchos envíos y ninguna aprobada es terreno estéril salvo razón nueva; sin explorar es una apuesta con información cero.",
+  "propuestas": [
+    {
+      "kind": "design",
+      "pattern": "En xagusd (2h-4h), vender prima de volatilidad tras un shock o por normalización del percentil no deja ventaja: sin opciones solo se cobra reversión del rango, el umbral de volatilidad fija el punto de entrada (Sharpe 0.27, DSR 0.36) y los costes se llevan 32% del bruto.",
+      "scope": {
+        "symbol": "xagusd"
+      },
+      "n_support": 1,
+      "n_contradict": 3,
+      "session_added": 435
+    },
+    {
+      "kind": "design",
+      "pattern": "En sp500 4h (y ndx/nvda 2h), el retroceso en tendencia justificado por rebalanceo mecánico o reposición de fondos de volatilidad no aísla nada: meseta 87-100% con costes de 3-5% del bruto delata que lo cobrado es la deriva larga del índice; Sharpe 1.5-2.5 cae a DSR 0.77-0.91.",
+      "scope": {
+        "symbol": "sp500",
+        "timeframe": "4h"
+      },
+      "n_support": 1,
+      "n_contradict": 25,
+      "session_added": 435
+    },
+    {
+      "kind": "design",
+      "pattern": "En gdaxi 30min y audusd 15min, absorber el desplome apilando condiciones simultáneas (caída, actividad y tramo horario) sobre un libro intradía estrecho es frágil: 1-8 de 8-10 vecinos superan el piso y la meseta cae al 4-23%, el resultado cuelga del umbral exacto.",
+      "scope": {
+        "symbol": "gdaxi",
+        "timeframe": "30min"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 435
+    }
+  ],
+  "admitidas": [
+    {
+      "kind": "design",
+      "pattern": "En xagusd (2h-4h), vender prima de volatilidad tras un shock o por normalización del percentil no deja ventaja: sin opciones solo se cobra reversión del rango, el umbral de volatilidad fija el punto de entrada (Sharpe 0.27, DSR 0.36) y los costes se llevan 32% del bruto.",
+      "scope": {
+        "symbol": "xagusd"
+      },
+      "n_support": 1,
+      "n_contradict": 3,
+      "session_added": 435
+    },
+    {
+      "kind": "design",
+      "pattern": "En sp500 4h (y ndx/nvda 2h), el retroceso en tendencia justificado por rebalanceo mecánico o reposición de fondos de volatilidad no aísla nada: meseta 87-100% con costes de 3-5% del bruto delata que lo cobrado es la deriva larga del índice; Sharpe 1.5-2.5 cae a DSR 0.77-0.91.",
+      "scope": {
+        "symbol": "sp500",
+        "timeframe": "4h"
+      },
+      "n_support": 1,
+      "n_contradict": 25,
+      "session_added": 435
+    },
+    {
+      "kind": "design",
+      "pattern": "En gdaxi 30min y audusd 15min, absorber el desplome apilando condiciones simultáneas (caída, actividad y tramo horario) sobre un libro intradía estrecho es frágil: 1-8 de 8-10 vecinos superan el piso y la meseta cae al 4-23%, el resultado cuelga del umbral exacto.",
+      "scope": {
+        "symbol": "gdaxi",
+        "timeframe": "30min"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 435
+    }
+  ],
+  "desalojadas": [
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En xauusd 1h, los patrones de calendario intradía anclados al fix de la tarde de Londres (devolver o seguir el empujón del fix) son estériles: ninguna de las 21 configuraciones con operaciones suficientes resultó rentable porque el flujo del fix se ejecuta en subasta y ya está en el precio.",
+        "scope": {
+          "symbol": "xauusd",
+          "timeframe": "1h"
+        },
+        "n_support": 1,
+        "n_contradict": 21,
+        "session_added": 431
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "design",
+        "pattern": "En overnight_premium sobre megacaps de EE.UU. a 1h-2h (amzn, nvda), condicionar la prima a la debilidad del tramo diurno no la aísla: el óptimo de hold_bars escapa del límite declarado y con meseta 100% y DSR 0.95 lo cobrado es la deriva larga del activo, no el traspaso nocturno.",
+        "scope": {
+          "symbol": "amzn",
+          "timeframe": "1h"
+        },
+        "n_support": 1,
+        "n_contradict": 2,
+        "session_added": 431
+      },
+      "motivo": "neta"
+    },
+    {
+      "regla": {
+        "kind": "sterile",
+        "pattern": "En us30 (1h y 2h), la reversión intradía y la absorción de barra con filtro de actividad no sobreviven al sesgo de selección: DSR 0.29-0.42 en 25 ensayos porque el índice de 30 componentes tiene spread ancho y el retroceso cobrado no deja prima tras costes.",
+        "scope": {
+          "symbol": "us30",
+          "timeframe": "1h"
+        },
+        "n_support": 1,
+        "n_contradict": 0,
+        "session_added": 424
+      },
+      "motivo": "neta"
+    }
+  ],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

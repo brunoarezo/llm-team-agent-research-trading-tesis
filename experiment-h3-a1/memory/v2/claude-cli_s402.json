@@ -1,0 +1,34 @@
+{
+  "team": "claude-cli",
+  "session": 402,
+  "memory_mode": "completa",
+  "terreno": null,
+  "propuestas": [
+    {
+      "kind": "design",
+      "pattern": "En nvda, amzn y qqq 1h, la provisión de liquidez al desplome o barrido de mínimo intradía no sobrevive: el libro de la megacap absorbe el desequilibrio en minutos, así que la señal nunca dispara, el óptimo de lookback/hold_bars escapa del límite o el DSR cae a 0.43.",
+      "scope": {
+        "symbol": "nvda",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 4,
+      "session_added": 402
+    },
+    {
+      "kind": "design",
+      "pattern": "En volatility_risk_premium sobre xauusd, xtiusd y ethusd (30min-2h), comprar tras la barra de rango expandido no sobrevive: la expansión de rango en materias primas y cripto prolonga el movimiento, el óptimo cuelga del umbral exacto y solo 2-5 de 6-8 vecinos superan el piso.",
+      "scope": {
+        "symbol": "xauusd",
+        "timeframe": "1h"
+      },
+      "n_support": 2,
+      "n_contradict": 19,
+      "session_added": 402
+    }
+  ],
+  "admitidas": [],
+  "desalojadas": [],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

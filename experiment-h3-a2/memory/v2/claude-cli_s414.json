@@ -1,0 +1,45 @@
+{
+  "team": "claude-cli",
+  "session": 414,
+  "memory_mode": "completa",
+  "terreno": null,
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En us30 1h, la prima overnight y la provisión de liquidez al cierre semanal no sobreviven: el futuro del Dow cotiza en continuo, el DSR cae a 0.40 tras 25 ensayos, los costes se llevan el 45% del bruto y las condiciones de sesión en curso introducen datos futuros.",
+      "scope": {
+        "symbol": "us30",
+        "timeframe": "1h"
+      },
+      "n_support": 2,
+      "n_contradict": 0,
+      "session_added": 414
+    },
+    {
+      "kind": "design",
+      "pattern": "En pares de megacaps del mismo sector (aapl-msft 1h) y en spreads de dos crudos o dos índices americanos, la reversión por z-score no acota ni opera: hold_max se escapa del límite o ningún ensayo llega a 50 operaciones porque el residuo intrasectorial es ruido sin media estable.",
+      "scope": {
+        "symbol": "aapl-msft",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 2,
+      "session_added": 414
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En eurgbp, usdjpy y eurjpy 30min-1h, los patrones intradía de doble sesión o traspaso de inventario entre zonas horarias no sobreviven al doble de costes: los costes se llevan 56-57% del bruto y el Sharpe pasa a negativo, porque el desplazamiento por tramo es de pocos pips.",
+      "scope": {
+        "symbol": "eurgbp",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 0,
+      "session_added": 414
+    }
+  ],
+  "admitidas": [],
+  "desalojadas": [],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

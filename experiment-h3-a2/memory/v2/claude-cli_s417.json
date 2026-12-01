@@ -1,0 +1,42 @@
+{
+  "team": "claude-cli",
+  "session": 417,
+  "memory_mode": "completa",
+  "terreno": null,
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En eurjpy (1h y 4h), las construcciones de carry/persistencia del yen vía cruce triangular o filtro de cierres no sobreviven: el premio de tipos ya está en el forward, el Sharpe bruto 0.69-1.16 colapsa a DSR 0.38-0.48 y los costes se comen 10-21% del bruto.",
+      "scope": {
+        "symbol": "eurjpy"
+      },
+      "n_support": 2,
+      "n_contradict": 4,
+      "session_added": 417
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En xauusd (2h y 4h), vender o comprar la expansión/colapso de rango como prima de volatilidad es inestable o se diluye: solo 6 de 8 vecinos superan el piso y el único caso medible da Sharpe 0.71 con DSR 0.51, porque el rango del oro cuelga del umbral exacto de expansión.",
+      "scope": {
+        "symbol": "xauusd"
+      },
+      "n_support": 3,
+      "n_contradict": 90,
+      "session_added": 417
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En btcusd (15min, 1h y 4h), la provisión de liquidez a la purga de inventario exige condiciones simultáneas de volumen y caída que o no disparan nunca o dejan Sharpe 0.52-0.62 tras costes (12-15% del bruto): el libro perpetuo absorbe el desequilibrio sin pagar al proveedor.",
+      "scope": {
+        "symbol": "btcusd"
+      },
+      "n_support": 4,
+      "n_contradict": 22,
+      "session_added": 417
+    }
+  ],
+  "admitidas": [],
+  "desalojadas": [],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}

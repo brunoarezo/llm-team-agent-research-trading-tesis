@@ -1,0 +1,45 @@
+{
+  "team": "claude-cli",
+  "session": 419,
+  "memory_mode": "completa",
+  "terreno": null,
+  "propuestas": [
+    {
+      "kind": "sterile",
+      "pattern": "En nvda 1h, la prima de inmediatez anclada a la apertura o al cierre de subasta no sobrevive: el libro de la megacap de mayor rotación absorbe el desequilibrio en la propia barra y el Sharpe 1.30 con 264 operaciones se deflacta a 0.66 tras 25 ensayos.",
+      "scope": {
+        "symbol": "nvda",
+        "timeframe": "1h"
+      },
+      "n_support": 3,
+      "n_contradict": 4,
+      "session_added": 419
+    },
+    {
+      "kind": "design",
+      "pattern": "En liquidity_premium sobre cruces del G10 en 1h (usdchf, usdjpy, nzdusd), la ventana nocturna o de madrugada declarada como hora_ini>hora_fin incumple contrato o deja un desplazamiento de pips que se come 45% del bruto: el tramo ilíquido no deja prima, solo spread.",
+      "scope": {
+        "symbol": "usdjpy",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 2,
+      "session_added": 419
+    },
+    {
+      "kind": "sterile",
+      "pattern": "En intraday_pattern de continuación del desequilibrio de inventario (qqq/nvda 30min-1h, sp500/xauusd 1h), la construcción no acota: con 22-25 ensayos ninguna es rentable o <50 operaciones, y con 532-829 operaciones los costes se llevan 45-48% del bruto.",
+      "scope": {
+        "symbol": "sp500",
+        "timeframe": "1h"
+      },
+      "n_support": 1,
+      "n_contradict": 15,
+      "session_added": 419
+    }
+  ],
+  "admitidas": [],
+  "desalojadas": [],
+  "dormidas_vigentes": 0,
+  "reglas_en_memoria": 40
+}
