@@ -18,9 +18,12 @@ QUÉ HACE
        se calcula P(mu_i > 0 | t_i) para cada aprobada. La suma es la cantidad esperada de
        aprobadas con Sharpe verdadero positivo: la PREDICCIÓN que contrasta el test hacia
        adelante (B2).
+    5. Predictiva posterior: P(t hacia adelante > 0 | t) en una ventana de 50 días hábiles
+       (p_fwd_pos), la predicción que fija PREREG-FORWARD para el contraste 1.
 
 Uso: python analisis_tesis/deflacion_fabrica.py
-Escribe analisis_tesis/salida_h4/deflacion_*.csv y prediccion_b1.json.
+Escribe analisis_tesis/salida_h4/deflacion_*.csv, prediccion_b1.json y
+prediccion_hacia_adelante.json.
 """
 from __future__ import annotations
 
@@ -44,6 +47,7 @@ MESA_LIMPIAS = """select session_num from mesa_sessions m where termino='ok'
   and n_envios>=presupuesto and (select count(*) from strategies s where s.team='claude-mesa'
   and s.session_num=m.session_num)>=20"""
 SEMILLA = 20261129
+DIAS_ADELANTE = 50   # días hábiles de la ventana hacia adelante (PREREG-FORWARD, potencia)
 
 
 def cargar():
@@ -152,6 +156,22 @@ def p_positivo(t, par):
     return w1 * stats.norm.sf(0, mu_post, np.sqrt(v))
 
 
+def p_adelante_positivo(t, dias, par, dias_adelante=DIAS_ADELANTE):
+    """P(t hacia adelante > 0 | t), predictiva posterior bajo la mezcla ajustada.
+
+    El t de una ventana de dias_adelante días es mu * k + ruido N(0, 1), con
+    k = sqrt(dias_adelante / dias). Si mu = 0 la probabilidad es 0,5; si no, se integra
+    mu sobre su posterior normal.
+    """
+    pi0, m, s = par["pi0"], par["m"], par["s"]
+    f0 = stats.norm.pdf(t, 0, 1)
+    f1 = stats.norm.pdf(t, m, np.sqrt(1 + s * s))
+    w1 = (1 - pi0) * f1 / (pi0 * f0 + (1 - pi0) * f1)
+    v = 1 / (1 + 1 / (s * s)); mu_post = v * (t + m / (s * s))
+    k = np.sqrt(dias_adelante / np.asarray(dias, float))
+    return (1 - w1) * 0.5 + w1 * stats.norm.cdf(mu_post * k / np.sqrt(1 + v * k * k))
+
+
 def main():
     OUT.mkdir(exist_ok=True)
     df, series = cargar()
@@ -165,6 +185,7 @@ def main():
     df["pasa_bonferroni"] = df.t > v["t_bonferroni"]
     par = bayes_empirico(df.t.values)
     df["p_real"] = p_positivo(df.t.values, par)
+    df["p_fwd_pos"] = p_adelante_positivo(df.t.values, df.dias.values, par)
     print("varas:", v, "mezcla:", par)
 
     resumen = []
@@ -187,6 +208,15 @@ def main():
                            "p_real y el Sharpe hacia adelante.")}
     (OUT / "prediccion_b1.json").write_text(json.dumps(pred, indent=2, default=float),
                                             encoding="utf-8")
+    # Predicción que contrasta PREREG-FORWARD (contraste 1): fracción con retorno positivo
+    # en la ventana hacia adelante, por brazo y veredicto.
+    fwd = {f"{brazo}_{'aprobadas' if aprobada else 'rechazadas'}":
+           {"n": len(g), "esperadas_fwd_pos": round(float(g.p_fwd_pos.sum()), 1),
+            "fraccion": round(float(g.p_fwd_pos.mean()), 3)}
+           for (brazo, aprobada), g in df.groupby(["brazo", "aprobada"])}
+    print("predicción hacia adelante:", fwd)
+    (OUT / "prediccion_hacia_adelante.json").write_text(json.dumps(fwd, indent=1),
+                                                        encoding="utf-8")
 
 
 if __name__ == "__main__":

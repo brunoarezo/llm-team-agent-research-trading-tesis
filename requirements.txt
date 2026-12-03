@@ -12,6 +12,9 @@ python-dotenv==1.2.3
 
 # Laboratorio de validación
 vectorbt==1.1.0
+# plotly no lo usa el laboratorio, pero vectorbt lo importa al cargar y no fija versión:
+# plotly 7 quitó scattermapbox y vectorbt 1.1.0 falla al importarse.
+plotly==6.9.0
 optuna==4.9.0
 
 # Clientes de modelos de lenguaje (el experimento llamó a Claude por el CLI de Claude Code 2.1)
